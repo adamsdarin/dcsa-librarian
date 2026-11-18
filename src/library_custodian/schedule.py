@@ -14,9 +14,10 @@ import hashlib
 import re
 import urllib.parse
 from dataclasses import dataclass
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone, tzinfo
 from pathlib import Path
 from typing import Any
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 
 # GitHub Actions is deliberately absent. DCSA blocks GitHub's hosted runners,
@@ -52,6 +53,27 @@ class Schedule:
                 return candidate
         known = ", ".join(job.id for job in self.jobs)
         raise KeyError(f"no job {job_id!r} in the schedule; known jobs: {known}")
+
+
+def local_zone(schedule: "Schedule") -> tuple[tzinfo, str | None]:
+    """The schedule's time zone, and a note when it had to be approximated.
+
+    Windows Python ships without the IANA time zone database unless the
+    `tzdata` package is installed, and then every named zone, even "UTC",
+    raises ZoneInfoNotFoundError. Found 2026-11-18: that made every
+    `scheduled-scan` on this machine crash before it scanned anything. The
+    declaration already carries a fixed offset for exactly this rendering
+    problem, so a run uses it and says so instead of failing. Install `tzdata`
+    to get daylight saving time right.
+    """
+    if schedule.timezone_name == "UTC":
+        return timezone.utc, None
+    try:
+        return ZoneInfo(schedule.timezone_name), None
+    except ZoneInfoNotFoundError:
+        offset = timezone(timedelta(hours=schedule.utc_offset_hours))
+        return offset, (f"time zone data for {schedule.timezone_name} is not installed (pip install tzdata); "
+                        f"used the declared fixed offset UTC{schedule.utc_offset_hours:+d}, which ignores daylight saving time")
 
 
 def load_schedule(path: Path) -> Schedule:

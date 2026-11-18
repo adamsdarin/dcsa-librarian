@@ -7,6 +7,29 @@
     "delay_seconds": 0.75,
     "max_response_bytes": 104857600
   },
+  "scopes": {
+    "dod-security": {
+      "series": ["5200", "5205", "5210", "5220", "5230", "5240"],
+      "numbers": ["DoDD 5105.42", "DoDD 5143.01", "DoDI 1400.25 V731", "DoDI 5000.83", "DoDI 8500.01"],
+      "terms": ["personnel security", "security clearance", "vetting", "classified", "industrial security", "insider threat", "controlled unclassified information", "CUI", "counterintelligence", "special access program", "SAP", "SCI", "sensitive compartmented", "foreign disclosure", "information security"],
+      "exclude_terms": ["Range Clearance", "Classified Title"],
+      "note": "Series and watchlist from REQUIREMENTS.md section 3. A subject term alone pulls in an off-topic issuance now and then: add it to exclude_numbers or exclude_terms rather than narrowing the terms. Found 2026-11-18: 'Operational Range Clearance' (explosives) and the 'Classified Title' placeholder rows."
+    },
+    "odni-policy": {
+      "terms": ["ICD", "ICS", "ICPG", "Intelligence Community Directive", "Intelligence Community Standard", "Intelligence Community Policy", "ODNI Instruction", "Security Executive Agent", "SEAD", "personnel security", "insider threat", "security clearance", "vetting", "classification", "classified"],
+      "exclude_terms": ["FOIA", "Annual Report", "Press Kit", "Reasonable Accommodation", "No FEAR"]
+    },
+    "ncsc-vetting": {
+      "terms": ["insider threat", "personnel security", "vetting", "security clearance", "continuous evaluation", "continuous vetting", "Security Executive Agent", "SEAD", "NITTF", "maturity framework", "minimum standards"]
+    },
+    "oversight": {
+      "terms": ["DCSA", "Defense Counterintelligence and Security Agency", "National Industrial Security", "NISP", "industrial security", "personnel security", "personnel vetting", "security clearance", "background investigation", "suitability", "NBIS", "National Background Investigation Services", "continuous vetting", "continuous evaluation", "insider threat", "Trusted Workforce", "controlled unclassified information", "CUI", "classified information"],
+      "note": "First pass for reports, memos and notices (REQUIREMENTS.md R6): applied to the title and summary before anything is downloaded. What passes is read in full against config/triage_rubric.json."
+    },
+    "opm-vetting": {
+      "terms": ["suitability", "fitness", "credential", "credentialing", "vetting", "background investigation", "personnel security", "security clearance", "Trusted Workforce", "HSPD-12", "PIV", "national security position", "SF-86", "SF 86", "SF-85"]
+    }
+  },
   "sources": [
     {
       "id": "dcsa-nisp-tools",
@@ -110,22 +133,16 @@
       "authority_hint": "doha_case_research_not_controlling_policy"
     },
     {
-      "id": "ecfr-nispom",
+      "id": "ecfr-amendments",
       "enabled": true,
-      "url": "https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-D/part-117",
+      "kind": "ecfr_versions",
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json",
       "allowed_domains": ["ecfr.gov"],
-      "max_depth": 0,
-      "max_pages": 1,
-      "authority_hint": "controlling_regulation"
-    },
-    {
-      "id": "ecfr-cui",
-      "enabled": true,
-      "url": "https://www.ecfr.gov/current/title-32/subtitle-B/chapter-XX/part-2002",
-      "allowed_domains": ["ecfr.gov"],
-      "max_depth": 0,
-      "max_pages": 1,
-      "authority_hint": "controlling_regulation"
+      "title": 32,
+      "parts": ["117", "2001", "2002", "2004"],
+      "acquire": false,
+      "authority_hint": "controlling_regulation",
+      "note": "Detection only: the newest amendment date of each part from the eCFR versioner API. Replaces ecfr-nispom and ecfr-cui, which failed from 2026-11 on: eCFR sends scripted page requests to a block page (unblock.federalregister.gov). eCFR's robots.txt disallows its full-text API, so the text of an amendment is acquired from federal-register-api (the final rule) instead. Never try to get past the block page."
     },
     {
       "id": "nara-cui-policy",
@@ -137,31 +154,205 @@
       "authority_hint": "cui_executive_agent_guidance"
     },
     {
-      "id": "dod-issuances",
+      "id": "dod-issuances-dodd",
       "enabled": true,
-      "url": "https://www.esd.whs.mil/DD/DoD-Issuances/",
+      "kind": "issuance_table",
+      "url": "https://www.esd.whs.mil/Directives/issuances/dodd/",
       "allowed_domains": ["esd.whs.mil"],
-      "max_depth": 0,
-      "max_pages": 1,
-      "authority_hint": "dod_issuance"
+      "issuance_type": "D",
+      "scope": "dod-security",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_issuance",
+      "note": "DoD Directives: one document per row of the Directives Division table (number, issue date, subject, change number and date, PDF). The PDF address carries a ?ver= token that changes on every revision, so a row is tracked by its issuance number (listing_key). Replaces the landing-page source dod-issuances, which listed process files only. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "dod-issuances-dodi",
+      "enabled": true,
+      "kind": "issuance_table",
+      "url": "https://www.esd.whs.mil/Directives/issuances/dodi/",
+      "allowed_domains": ["esd.whs.mil"],
+      "issuance_type": "I",
+      "scope": "dod-security",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_issuance",
+      "note": "DoD Instructions: one document per row of the Directives Division table (number, issue date, subject, change number and date, PDF). The PDF address carries a ?ver= token that changes on every revision, so a row is tracked by its issuance number (listing_key). Replaces the landing-page source dod-issuances, which listed process files only. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "dod-issuances-dodm",
+      "enabled": true,
+      "kind": "issuance_table",
+      "url": "https://www.esd.whs.mil/Directives/issuances/dodm/",
+      "allowed_domains": ["esd.whs.mil"],
+      "issuance_type": "M",
+      "scope": "dod-security",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_issuance",
+      "note": "DoD Manuals: one document per row of the Directives Division table (number, issue date, subject, change number and date, PDF). The PDF address carries a ?ver= token that changes on every revision, so a row is tracked by its issuance number (listing_key). Replaces the landing-page source dod-issuances, which listed process files only. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "dod-issuances-dtm",
+      "enabled": true,
+      "kind": "issuance_table",
+      "url": "https://www.esd.whs.mil/Directives/issuances/dtm/",
+      "allowed_domains": ["esd.whs.mil"],
+      "scope": "dod-security",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_issuance",
+      "note": "Directive-type Memorandums: one document per row of the Directives Division table (number, issue date, subject, change number and date, PDF). The PDF address carries a ?ver= token that changes on every revision, so a row is tracked by its issuance number (listing_key). Replaces the landing-page source dod-issuances, which listed process files only. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
     },
     {
       "id": "odni-secea-personnel-vetting-policy",
       "enabled": true,
-      "url": "https://www.dni.gov/index.php/ncsc-how-we-work/ncsc-security-executive-agent/ncsc-policy",
-      "allowed_domains": ["dni.gov"],
+      "url": "https://archive.dni.gov/index.php/ncsc-how-we-work/ncsc-security-executive-agent/ncsc-policy",
+      "allowed_domains": ["dni.gov", "odni.gov"],
       "max_depth": 0,
       "max_pages": 1,
-      "authority_hint": "secea_federal_personnel_vetting_standard"
+      "watch_from_baseline": true,
+      "authority_hint": "secea_federal_personnel_vetting_standard",
+      "note": "The SEADs and SecEA policy guidance. Repointed 2026-11-18: www.dni.gov now redirects through www.odni.gov to archive.dni.gov, which says it is no longer updated but still holds these documents; the old entry failed with 'redirect outside official-source allowlist'. Watch odni-icd-policies for anything new."
+    },
+    {
+      "id": "odni-icd-policies",
+      "enabled": true,
+      "url": "https://www.odni.gov/accountability/",
+      "allowed_domains": ["odni.gov", "dni.gov"],
+      "max_depth": 0,
+      "max_pages": 1,
+      "document_path_patterns": ["^/download/\\d+/"],
+      "scope": "odni-policy",
+      "watch_from_baseline": true,
+      "authority_hint": "odni_policy",
+      "note": "Intelligence Community Directives and ODNI policies on the current ODNI site. Documents are served as /download/<id>/ and redirect to the file. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "odni-ncsc-resources",
+      "enabled": true,
+      "url": "https://www.odni.gov/about/mission-centers-directorates/ncsc/resources/",
+      "allowed_domains": ["odni.gov", "dni.gov"],
+      "max_depth": 0,
+      "max_pages": 1,
+      "document_path_patterns": ["^/download/\\d+/"],
+      "scope": "ncsc-vetting",
+      "watch_from_baseline": true,
+      "authority_hint": "ncsc_guidance",
+      "note": "NCSC publications; only insider threat and personnel security material is in scope. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
     },
     {
       "id": "federal-register-api",
       "enabled": true,
-      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=100&conditions%5Bagencies%5D%5B%5D=defense-counterintelligence-and-security-agency",
-      "allowed_domains": ["federalregister.gov"],
+      "kind": "federal_register",
+      "url": "https://www.federalregister.gov/api/v1/documents.json",
+      "allowed_domains": ["federalregister.gov", "govinfo.gov"],
+      "watch_from_baseline": true,
+      "authority_hint": "federal_register_notice",
+      "queries": [
+        {"label": "Rules and proposed rules amending 32 CFR Part 117 (NISPOM)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=117&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Rules and proposed rules amending 32 CFR Part 2001", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=2001&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Rules and proposed rules amending 32 CFR Part 2002 (CUI)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=2002&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Rules and proposed rules amending 32 CFR Part 2004 (NISP directive)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=2004&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Notices naming DCSA", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22Defense+Counterintelligence+and+Security+Agency%22", "scope": "oversight", "triage": true},
+        {"label": "Personnel Vetting Questionnaire", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22Personnel+Vetting+Questionnaire%22", "triage": true},
+        {"label": "Questionnaire for National Security Positions (SF-86)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22Questionnaire+for+National+Security+Positions%22", "triage": true},
+        {"label": "ODNI documents", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bagencies%5D%5B%5D=national-intelligence-office-of-the-national-director", "scope": "oversight", "triage": true}
+      ],
+      "note": "Each result's official PDF on govinfo.gov is the document. Fixed 2026-11-18: the old query named an agency the Federal Register does not have (defense-counterintelligence-and-security-agency) and got HTTP 400. Phrase and agency searches return unrelated notices, so they carry the oversight scope and their results are triaged (REQUIREMENTS.md R6-R11); the CFR-part searches need no filter."
+    },
+    {
+      "id": "dcsa-ncso",
+      "enabled": true,
+      "url": "https://www.dcsa.mil/Industrial-Security/NISP-Cybersecurity-Office-NCSO/",
+      "allowed_domains": ["dcsa.mil"],
+      "crawl_path_prefix": "/Industrial-Security/NISP-Cybersecurity-Office-NCSO/",
+      "max_depth": 1,
+      "max_pages": 25,
+      "watch_from_baseline": true,
+      "authority_hint": "dcsa_official_guidance_or_tool",
+      "note": "The NISP Cybersecurity Office, formerly the NISP Authorization Office (NAO). Its 'NAO Guidance & Job Aids' link and the old NAO address both landed on the general Industrial Security page on 2026-11-18, so where the DAAPM is published now is unconfirmed: do not guess its address. NAO documents sit under /Portals/128/Documents/CTP/NAO/. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "dcsa-personnel-vetting",
+      "enabled": true,
+      "url": "https://www.dcsa.mil/Personnel-Vetting/",
+      "allowed_domains": ["dcsa.mil"],
+      "crawl_path_prefix": "/Personnel-Vetting/",
+      "max_depth": 1,
+      "max_pages": 40,
+      "watch_from_baseline": true,
+      "authority_hint": "dcsa_official_guidance_or_tool",
+      "note": "DCSA personnel vetting: NBIS, eApp, continuous vetting and adjudications. The section page itself links almost no documents; they are on its subpages. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "isoo-nisppac",
+      "enabled": true,
+      "url": "https://www.archives.gov/isoo/oversight-groups/nisppac",
+      "allowed_domains": ["archives.gov"],
+      "crawl_path_prefix": "/isoo/oversight-groups/nisppac",
+      "max_depth": 1,
+      "max_pages": 25,
+      "watch_from_baseline": true,
+      "authority_hint": "isoo_oversight",
+      "note": "NISPPAC meeting minutes and presentations: DCSA often previews changes there first. Context, not authority. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "isoo-notices",
+      "enabled": true,
+      "url": "https://www.archives.gov/isoo/notices",
+      "allowed_domains": ["archives.gov"],
       "max_depth": 0,
       "max_pages": 1,
-      "authority_hint": "federal_register_notice"
+      "watch_from_baseline": true,
+      "authority_hint": "isoo_notice",
+      "note": "ISOO notices, including CUI notices. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "tw2-performance",
+      "enabled": true,
+      "url": "https://www.performance.gov/trusted-workforce/",
+      "allowed_domains": ["performance.gov"],
+      "max_depth": 0,
+      "max_pages": 1,
+      "verify_known": false,
+      "watch_from_baseline": true,
+      "authority_hint": "pac_personnel_vetting_reform",
+      "note": "Trusted Workforce 2.0 from the Performance Accountability Council: quarterly progress reports and fact sheets on assets.performance.gov. The documents themselves are on assets.performance.gov, whose robots.txt answered HTTP 403 on 2026-11-18, so the Librarian may not request them (policy unknown): a new document is detected here from the page and acquired with the browser fallback. verify_known is off because every probe there would fail. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "opm-chcoc-memos",
+      "enabled": true,
+      "url": "https://www.opm.gov/chcoc/latest-memos/",
+      "allowed_domains": ["opm.gov", "chcoc.gov"],
+      "max_depth": 0,
+      "max_pages": 1,
+      "document_path_patterns": ["^/chcoc/latest-memos/[^/]+/?$"],
+      "scope": "opm-vetting",
+      "triage": true,
+      "watch_from_baseline": true,
+      "authority_hint": "opm_memo_binds_federal_agencies",
+      "note": "OPM's CHCO Council memos. Most are about federal HR; only suitability, fitness, credentialing and vetting memos are in scope, and what passes is triaged. A memo is often a page, not a file: the page is the document. OPM memos bind federal agencies, not contractors. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "gao-reports",
+      "enabled": true,
+      "kind": "rss",
+      "url": "https://www.gao.gov/rss/reports.xml",
+      "allowed_domains": ["gao.gov"],
+      "document_pattern": "^/assets/gao-\\d{2}-\\d+\\.pdf$",
+      "scope": "oversight",
+      "triage": true,
+      "watch_from_baseline": true,
+      "authority_hint": "oversight_report_not_authority",
+      "note": "GAO's reports feed (all topics, newest 25 only, so poll at least daily). An item passing the first-pass scope has its report page read for the report PDF (not the highlights). Its report pages are built in the browser but carry the PDF links in the served HTML. Oversight: a report recommends, it never requires. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "dodig-reports",
+      "enabled": true,
+      "browser_only": true,
+      "url": "https://www.dodig.mil/reports.html/",
+      "allowed_domains": ["dodig.mil", "media.defense.gov"],
+      "scope": "oversight",
+      "triage": true,
+      "authority_hint": "oversight_report_not_authority",
+      "note": "DoD Inspector General reports. The list is built in the browser (the served page has no report links), so a direct scan skips this source and lists it as browser-only; capture it with the browser fallback and browser-import. Reports can name individuals: summaries never do. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
     },
     {
       "id": "official-reference-verification",

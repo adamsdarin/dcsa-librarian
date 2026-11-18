@@ -36,6 +36,79 @@
       "once_per_period": "month",
       "expect": "voi",
       "rationale": "DCSA targets month-end but slips: observed issues are dated 260130, 260227 and 260331, and the March issue surfaced around 2 April. The exact release date is not knowable in advance, so the window is polled rather than a single date scheduled. The window closes only on a finding matching `expect` - an unrelated document posted mid-window must not end the polling before the awaited issue is published. `expect` is `voi` rather than `voi newsletter` because DCSA has renamed this publication repeatedly: observed live on 2026-09-07 are `VOI_January_2016.pdf`, `Voice-of-Industry_June2023.pdf`, `260831 VOI Newsletter.pdf` and `251031 VOI Bulletin.pdf`. The substring `voi` matches all four (`Voice` begins with it) and matched 129 of the 166 documents on that page, all of them genuine issues."
+    },
+    {
+      "id": "policy-watch-dod",
+      "description": "DoD Directives, Instructions, Manuals and DTMs on security topics.",
+      "action": "discover",
+      "local_times": [
+        "05:10"
+      ],
+      "days_of_month": "*",
+      "sources": [
+        "dod-issuances-dodd",
+        "dod-issuances-dodi",
+        "dod-issuances-dodm",
+        "dod-issuances-dtm"
+      ],
+      "once_per_period": null,
+      "expect": null,
+      "rationale": "Issuances appear on any working day (14 in the four weeks to 2026-11-17). Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18. The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
+    },
+    {
+      "id": "policy-watch-odni",
+      "description": "ODNI and Security Executive Agent policy, and NCSC personnel security and insider threat publications.",
+      "action": "discover",
+      "local_times": [
+        "05:40"
+      ],
+      "days_of_month": "*",
+      "sources": [
+        "odni-secea-personnel-vetting-policy",
+        "odni-icd-policies",
+        "odni-ncsc-resources"
+      ],
+      "once_per_period": null,
+      "expect": null,
+      "rationale": "ODNI publishes rarely; weekly is enough. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18. The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
+    },
+    {
+      "id": "policy-watch-nisp",
+      "description": "DCSA guidance, ISOO and the NISPPAC, CFR amendments, Federal Register notices and Trusted Workforce 2.0.",
+      "action": "discover",
+      "local_times": [
+        "05:40"
+      ],
+      "days_of_month": "*",
+      "sources": [
+        "dcsa-niss-isls",
+        "dcsa-ncso",
+        "dcsa-personnel-vetting",
+        "isoo-nisppac",
+        "isoo-notices",
+        "ecfr-amendments",
+        "federal-register-api",
+        "tw2-performance"
+      ],
+      "once_per_period": null,
+      "expect": null,
+      "rationale": "dcsa-niss-isls is not watch_from_baseline (it predates Policy Watch) and keeps its own behaviour. The NISP Tools page stays with the VOI watch and is not scanned twice. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18. The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
+    },
+    {
+      "id": "policy-watch-oversight",
+      "description": "GAO reports and OPM CHCO memos, first-pass filtered; DoD Inspector General is browser-only and captured separately.",
+      "action": "discover",
+      "local_times": [
+        "05:50"
+      ],
+      "days_of_month": "*",
+      "sources": [
+        "gao-reports",
+        "opm-chcoc-memos"
+      ],
+      "once_per_period": null,
+      "expect": null,
+      "rationale": "GAO's feed holds only its newest 25 reports across every topic, so this job must run at least daily or a report can scroll off unseen. What it quarantines is triaged against config/triage_rubric.json before any intake. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18. The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
     }
   ]
 }

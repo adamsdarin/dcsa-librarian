@@ -30,6 +30,8 @@
     "source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
     "source_bytes": {"type": "integer", "minimum": 1},
     "proposed_collection": {"type": "string"},
+    "source_id": {"type": "string", "description": "The config/source_registry.json source that found the document."},
+    "listing_row": {"type": "object", "description": "What a structured official listing states about the document (a DoD issuance row, a Federal Register result, a feed item). A publisher's claim for the Archivist to check against the document itself, never a finding."},
     "producer_notes": {"type": "string"},
     "approval_state": {"const": "quarantined_unreviewed"}
   }

@@ -26,6 +26,67 @@ python custodian.py capture-listing --source dcsa-nisp-tools --output state/capt
 
 The first command quarantines any Voice of Industry the manifest lacks, with its original bytes, SHA-256 and `.intake.json` (`requested_source_uri` is the official address; `publisher_claim` is the link text, which carries the issue's month). The second saves the listing page in the capture format, which the guidance site's source-link import needs as evidence of what DCSA lists. Both go by direct request. Use the browser fallback below only when the direct request is refused, and say in the handoff which path was used. "The page was unreachable" and "the page lists no new issue" are different results: never report the first as the second.
 
+## Policy Watch sources
+
+Added 2026-11-18 for fsotools.ai/watch/ (requirements: fsotools-website
+`docs/policy-watch/REQUIREMENTS.md`; procedure: fsotools-website `agents/policy-watch.md`).
+Four scheduled jobs in `config/schedule.json` cover them: `policy-watch-dod`,
+`policy-watch-odni`, `policy-watch-nisp` and `policy-watch-oversight`.
+
+```
+python custodian.py scheduled-scan --job policy-watch-dod --library <library> --download
+python custodian.py preflight --source dod-issuances-dodi
+```
+
+What is new in the registry, all handled in `src/library_custodian/listings.py` and `discovery.py`:
+
+- **`kind`.** `links` (the default, as before), `issuance_table` (the DoD Directives
+  Division tables: one document per row, with number, dates and subject), `rss` (a feed
+  whose items are report pages; the page's own PDF is the document), `federal_register`
+  (API `queries`, each result's official PDF) and `ecfr_versions` (the newest amendment
+  date of each CFR part).
+- **`listing_row` and `listing_key`.** A structured row travels into the intake package
+  as `listing_row`: the publisher's claim, which the Archivist checks against the
+  document. The key (a DoD issuance number) identifies a document across scans although
+  its address changes: a DoD PDF's `?ver=` token changes on every revision. A changed row
+  is reported under `changed_since_previous_scan` with its `listing_key`; a row that left
+  the listing is listed under `removed_listing_keys_since_previous_scan`, which is never
+  read as a cancellation.
+- **`scope`.** Series, watchlist numbers, title terms and exclusions, named once under
+  the registry's top-level `scopes`. Out-of-scope documents are counted (`out_of_scope`,
+  with examples) and never downloaded or snapshotted. A feed is filtered on title and
+  summary before any report page is requested.
+- **`watch_from_baseline`.** The first scan of such a source only records what it lists
+  (`listed_before_watch` in the counts). Later scans report and download only what
+  appears or changes. `discover --backfill` offers the earlier documents too; a back-fill
+  is the owner's decision.
+- **`acquire: false`** (eCFR): detection only, no downloads and no header probes. eCFR's
+  robots.txt disallows its full-text API and its pages answer scripts with a block page;
+  never try to get past it. The amending rule's text comes from `federal-register-api`.
+- **`browser_only`** (DoD Inspector General): skipped by a scan and listed under
+  `browser_only_sources`, never reported as scanned. Capture it with the browser fallback
+  below and `browser-import`.
+- **`triage`.** GAO, DoD IG and OPM sources, and the Federal Register phrase and agency
+  queries, find documents that may only mention a subject. What they quarantine is read in
+  full against `config/triage_rubric.json` and kept, discarded or held before any
+  Archivist intake. A discard is recorded, never a silent delete:
+
+```
+python custodian.py exclude --url <official URL> --reason "<one checkable line>" --decided-by "<who>" --source <id> --quarantined <file>
+```
+
+  It adds the URL to `config/catalog_exclusions.json` (so later scans count it under
+  `excluded` and never offer it again) and removes the quarantined file and its
+  `.intake.json` only when the package names that same URL.
+
+Found 2026-11-18 and still true until someone acts on it: DCSA's ISL and personnel
+vetting pages link 15 documents that answer 404, so those sources report incomplete on
+every scan; assets.performance.gov answers its robots.txt with 403, so Trusted Workforce
+documents are detected from the page and acquired through the browser. On a machine
+whose Python lacks the `tzdata` package, `scheduled-scan` now uses the schedule's declared
+fixed offset and says so in `time_zone_note` instead of crashing; install `tzdata` to get
+daylight saving time right.
+
 ## Revision detection
 
 A manifest hit proves the library once held that URL. It is not evidence that

@@ -10,7 +10,6 @@ from __future__ import annotations
 
 from datetime import datetime, timezone
 from pathlib import Path
-from zoneinfo import ZoneInfo
 from typing import Any
 import hashlib
 import json
@@ -23,6 +22,7 @@ from .schedule import (
     Job,
     Schedule,
     load_schedule,
+    local_zone,
     period_key,
     period_satisfied,
     record_period_satisfied,
@@ -249,7 +249,8 @@ def run_scheduled_job(
     moment = now or datetime.now(timezone.utc)
     if moment.tzinfo is None:
         raise ValueError('Scheduled run time requires a timezone')
-    key = period_key(job, moment.astimezone(ZoneInfo(schedule.timezone_name)))
+    zone, zone_note = local_zone(schedule)
+    key = period_key(job, moment.astimezone(zone))
 
     if skip_if_satisfied and period_satisfied(state_dir, job, key, library_root, registry_path):
         # the issue this window was hunting has already been found; the
@@ -319,7 +320,11 @@ def run_scheduled_job(
         "library_root": str(library_root.resolve()) if library_root else None,
         "registry_sha256": hashlib.sha256(registry_path.read_bytes()).hexdigest(),
         "download_requested": download,
+        # not scanned directly; reached through browser-import (never counted as ok)
+        "browser_only_sources": report.get("browser_only_sources", []),
     }
+    if zone_note:
+        summary["time_zone_note"] = zone_note
     code = EXIT_SOURCE_ERROR if errored else (EXIT_FINDINGS if has_findings else EXIT_NO_FINDINGS)
     summary["report_path"] = str(write_reports(state_dir, summary, code))
     return summary, code
