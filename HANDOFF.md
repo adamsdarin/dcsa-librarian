@@ -1,6 +1,6 @@
 # HANDOFF - dcsa-librarian
 
-Last updated: 2026-11-18 by Claude (Policy Watch sources on branch feature/policy-watch, not merged)
+Last updated: 2026-12-01 by Claude (Policy Watch: separate ISOO and PAC PMO jobs on branch feature/policy-watch, not merged)
 
 ## Current State
 Librarian owns official-source discovery, integrity checks, provenance and quarantine intake. It never writes to or publishes the approved corpus.
@@ -18,7 +18,7 @@ The Oct 4 bounded retry of nine previously failed sources was interrupted during
 3. Continue review of the 73 quarantined packages through Archivist; do not build or publish until source coverage and every intake gate pass.
 4. Resume the verified VOI candidate only after full-source coverage and normal validation/retrieval evaluation.
 5. Keep the separate month-end VOI schedule unchanged.
-6. Policy Watch (branch `feature/policy-watch`, built on `claude/pending-work-2026-11-09`): merge both, then run each `policy-watch-*` job once without `--download` to record its baseline in the real `state/`. Owner to decide whether to back-fill (`discover --backfill`). Optional: `pip install tzdata` (scheduled-scan otherwise uses the fixed EST offset); record exclusions for the 15 dead DCSA links if they stay dead.
+6. Policy Watch (branch `feature/policy-watch`, built on `claude/pending-work-2026-11-09`): merge both, then run each `policy-watch-*` job once without `--download` to record its baseline in the real `state/` (six jobs since 2026-12-01: dod for WHS, odni, isoo, pac-pmo, nisp, oversight, each run by its own scheduled task). Owner to decide whether to back-fill (`discover --backfill`). Optional: `pip install tzdata` (scheduled-scan otherwise uses the fixed EST offset); record exclusions for the 15 dead DCSA links if they stay dead.
 
 ## Open Questions
 The 11 errored sources require later availability/verification retries. DTM 24-004 remains currency-unresolved as previously recorded.

@@ -74,7 +74,7 @@
     },
     {
       "id": "policy-watch-nisp",
-      "description": "DCSA guidance, ISOO and the NISPPAC, CFR amendments, Federal Register notices and Trusted Workforce 2.0.",
+      "description": "DCSA guidance, CFR amendments and Federal Register notices.",
       "action": "discover",
       "local_times": [
         "05:40"
@@ -84,15 +84,43 @@
         "dcsa-niss-isls",
         "dcsa-ncso",
         "dcsa-personnel-vetting",
-        "isoo-nisppac",
-        "isoo-notices",
         "ecfr-amendments",
-        "federal-register-api",
+        "federal-register-api"
+      ],
+      "once_per_period": null,
+      "expect": null,
+      "rationale": "dcsa-niss-isls is not watch_from_baseline (it predates Policy Watch) and keeps its own behaviour. The NISP Tools page stays with the VOI watch and is not scanned twice. ISOO and the PAC PMO's Trusted Workforce page moved to their own jobs on 2026-12-01 (owner: one task per source, each cancelled on its own). Policy Watch (fso-policy-watch docs/REQUIREMENTS.md), added 2026-11-18. The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
+    },
+    {
+      "id": "policy-watch-isoo",
+      "description": "ISOO notices and NISPPAC minutes and presentations (National Archives).",
+      "action": "discover",
+      "local_times": [
+        "05:10"
+      ],
+      "days_of_month": "*",
+      "sources": [
+        "isoo-notices",
+        "isoo-nisppac"
+      ],
+      "once_per_period": null,
+      "expect": null,
+      "rationale": "Owner, 2026-12-01: ISOO checked weekly by its own task (isoo-watch), cancelled on its own. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md). The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
+    },
+    {
+      "id": "policy-watch-pac-pmo",
+      "description": "Trusted Workforce 2.0 publications from the Performance Accountability Council Program Management Office (performance.gov).",
+      "action": "discover",
+      "local_times": [
+        "05:10"
+      ],
+      "days_of_month": "*",
+      "sources": [
         "tw2-performance"
       ],
       "once_per_period": null,
       "expect": null,
-      "rationale": "dcsa-niss-isls is not watch_from_baseline (it predates Policy Watch) and keeps its own behaviour. The NISP Tools page stays with the VOI watch and is not scanned twice. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18. The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
+      "rationale": "Owner, 2026-12-01: the PAC PMO checked weekly by its own task (pac-pmo-watch), cancelled on its own; the owner confirmed performance.gov/trusted-workforce/ as the page. Its documents are on assets.performance.gov, which refuses scripts in robots.txt, so a new one found here is acquired with the browser fallback. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md). The source is watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
     },
     {
       "id": "policy-watch-oversight",
