@@ -123,6 +123,27 @@
       "rationale": "Owner, 2026-12-01: the PAC PMO checked weekly by its own task (pac-pmo-watch), cancelled on its own; the owner confirmed performance.gov/trusted-workforce/ as the page. Its documents are on assets.performance.gov, which refuses scripts in robots.txt, so a new one found here is acquired with the browser fallback. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md). The source is watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
     },
     {
+      "id": "policy-watch-forms",
+      "description": "Security forms FSOs use, by form number: DD forms from the WHS DoD Forms Management Program, the GSA Standard Forms (SF 312, 328, 700, 701, 702, 714) and OPM's SF 86.",
+      "action": "discover",
+      "local_times": [
+        "05:10"
+      ],
+      "days_of_month": "*",
+      "sources": [
+        "dod-forms-dd0001-0499",
+        "dod-forms-dd1500-1999",
+        "dod-forms-dd2000-2499",
+        "dod-forms-dd2500-2999",
+        "dod-forms-dd3000-3499",
+        "gsa-forms-library",
+        "opm-standard-forms"
+      ],
+      "once_per_period": null,
+      "expect": null,
+      "rationale": "Owner, 2026-12-01: \"cover if and when DoD forms get updated\"; the owner accepted a watchlist of the security forms FSOs use (not every form), checked weekly by its own task (forms-watch), cancelled on its own. The watchlist is the registry scopes dod-security-forms, gsa-security-forms and opm-security-forms; nothing outside it is requested beyond the listing pages. A revision shows as a new edition or revision date on the listing, or a changed PDF. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md). The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
+    },
+    {
       "id": "policy-watch-oversight",
       "description": "GAO reports and OPM CHCO memos, first-pass filtered; DoD Inspector General is browser-only and captured separately.",
       "action": "discover",

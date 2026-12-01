@@ -1,6 +1,8 @@
 """Policy Watch sources (added 2026-11-18): structured listings, scope, baselines,
 detection-only sources, browser-only sources, recorded discards and the time zone
-fallback. Every page here is synthetic; no network and no real library is touched.
+fallback; and the forms watch (2026-12-01), read from saved synthetic fixtures under
+tests/fixtures/forms. Every page here is synthetic; no network and no real library
+is touched.
 """
 from __future__ import annotations
 
@@ -15,8 +17,11 @@ from library_custodian.discovery import discover, needs_review, quarantine_filen
 from library_custodian.exclusions import record_exclusion
 from library_custodian.listings import (
     ecfr_latest_amendment,
+    edition_date,
     federal_register_documents,
+    form_key,
     issuance_key,
+    parse_forms_table,
     parse_issuance_tables,
     parse_rss,
     scope_decision,
@@ -333,8 +338,182 @@ class ExclusionTests(unittest.TestCase):
         self.assertTrue(self.file.exists() and outside.exists())
 
 
+FORMS = PROJECT / "tests" / "fixtures" / "forms"
+WHS_LIST = "https://www.esd.whs.mil/Directives/forms/dd0001_0499/"
+WHS = "https://www.esd.whs.mil"
+GSA_LIST = "https://www.gsa.gov/forms-library"
+OPM_LIST = "https://www.opm.gov/forms/standard-forms/"
+
+
+def fixture(name: str) -> str:
+    return (FORMS / name).read_text(encoding="utf-8")
+
+
+class FormsParsingTests(unittest.TestCase):
+    """Forms watch (owner, 2026-12-01): the three publishers' listing tables, from saved synthetic fixtures."""
+
+    def test_whs_rows_link_the_form_page_and_carry_the_row(self) -> None:
+        rows = {row["form"]: row for row in parse_forms_table(fixture("whs-dd-forms-listing.html"), WHS_LIST)}
+        self.assertEqual(list(rows), ["DD 61", "DD 254", "DD 441", "DD 441-1", "DD 2501"], "a row with no link is skipped, the layout table ignored")
+        dd254 = rows["DD 254"]
+        self.assertEqual(dd254["link"], WHS + "/Directives/forms/dd0001_0499/DD254/", "the number cell's page, not the title's instructions")
+        self.assertEqual(dd254["listing"], {"number": "DD254", "form": "DD 254",
+                                            "title": "Department of Defense Contract Security Classification Specification (Instructions)",
+                                            "edition": "4/1/2018", "edition_date": "2018-04-01", "controlled": False, "opr": "DCSA"})
+        self.assertFalse(rows["DD 441-1"]["listing"]["controlled"])
+        self.assertTrue(rows["DD 2501"]["listing"]["controlled"])
+        self.assertEqual(rows["DD 2501"]["listing"]["opr"], "USW(I&S)")
+
+    def test_gsa_rows_link_the_title_and_read_a_revision_month(self) -> None:
+        rows = {row["form"]: row for row in parse_forms_table(fixture("gsa-forms-library.html"), GSA_LIST)}
+        self.assertEqual(rows["SF 312"]["link"], "https://www.gsa.gov/reference/forms/classified-information-nondisclosure-agreement-1")
+        self.assertEqual(rows["SF 312"]["listing"], {"number": "SF312", "form": "SF 312", "title": "Classified Information Nondisclosure Agreement",
+                                                     "edition": "12/2023", "edition_date": "2023-12"})
+        self.assertIsNone(rows["SF 86C"]["listing"]["edition_date"], "Obsolete is kept as stated, never read as a date")
+
+    def test_opm_rows_link_the_file_and_state_no_date(self) -> None:
+        rows = {row["form"]: row for row in parse_forms_table(fixture("opm-standard-forms.html"), OPM_LIST)}
+        self.assertEqual(list(rows), ["SF 85", "SF 86"])
+        self.assertEqual(rows["SF 86"]["link"], "https://www.opm.gov/forms/pdf_fill/sf86.pdf")
+        self.assertEqual(rows["SF 86"]["listing"], {"number": "SF 86", "form": "SF 86", "title": "Questionnaire for National Security Positions (2016)"})
+
+    def test_form_keys_and_dates(self) -> None:
+        cases = {"DD254": "DD 254", "DD 0254": "DD 254", "DD441-1": "DD 441-1", "DD 441-1": "DD 441-1", "DD2962v2": "DD 2962V2",
+                 "SF312": "SF 312", "SF-86": "SF 86", "SF 85P-S": "SF 85P-S", "Download file [PDF - 693 KB]": "DOWNLOAD FILE [PDF - 693 KB]"}
+        for number, key in cases.items():
+            self.assertEqual(form_key(number), key, number)
+        self.assertEqual(edition_date("4/1/2018"), "2018-04-01")
+        self.assertEqual(edition_date("04/2001"), "2001-04")
+        self.assertIsNone(edition_date("Obsolete"))
+
+    def test_a_form_watchlist_matches_exactly(self) -> None:
+        scope = {"forms": ["DD 441", "SF 86"]}
+        self.assertIsNone(scope_decision(scope, "Security Agreement", form="DD441"))
+        self.assertEqual(scope_decision(scope, "Appendix", form="DD441-1"), "out_of_scope")
+        self.assertEqual(scope_decision(scope, "Certification", form="SF86C"), "out_of_scope")
+        self.assertEqual(scope_decision(scope, "an issuance with no form number", "DoDI 5200.02"), "out_of_scope")
+
+
+class FormsWatchTests(unittest.TestCase):
+    def setUp(self) -> None:
+        FakeFetcher.requests, FakeFetcher.heads = [], []
+
+    @staticmethod
+    def whs_pages(listing: str) -> dict[str, tuple[bytes, str]]:
+        page = fixture("whs-dd-form-page.html")
+        pages = {
+            WHS_LIST: (listing.encode(), "text/html"),
+            WHS + "/Directives/forms/dd0001_0499/DD254/": (page.encode(), "text/html"),
+            WHS + "/Directives/forms/dd0001_0499/DD441/": (page.replace("dd0254", "dd0441").replace("DD 254", "DD 441").encode(), "text/html"),
+            WHS + "/Directives/forms/dd0001_0499/DD441-1/": (page.replace("dd0254", "dd0441-1").replace("DD 254", "DD 441-1").encode(), "text/html"),
+            WHS + "/Directives/forms/dd2500_2999/DD2501/": (fixture("whs-dd-controlled-form-page.html").encode(), "text/html"),
+        }
+        for name in ("dd0254", "dd0441", "dd0441-1"):
+            pages[f"{WHS}/Portals/54/Documents/DD/forms/dd/{name}.pdf"] = (b"%PDF-1.7 form", "application/pdf")
+        return pages
+
+    def test_dd_forms_watch_the_listed_file_and_a_controlled_form_through_its_row(self) -> None:
+        source = {"id": "dod-forms", "kind": "forms_table", "url": WHS_LIST, "allowed_domains": ["esd.whs.mil"],
+                  "document_pattern": "^/Portals/54/Documents/DD/forms/dd/", "scope": "dd", "watch_from_baseline": True, "authority_hint": "dod_form"}
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            library, registry = write_world(root, [source], {"dd": {"forms": ["DD 254", "DD 441", "DD 441-1", "DD 2501"]}})
+            listing = fixture("whs-dd-forms-listing.html")
+            with patch("library_custodian.discovery.Fetcher", FakeFetcher):
+                FakeFetcher.pages = self.whs_pages(listing)
+                first = discover(library, registry, root / "state", root / "quarantine", download=True)
+                self.assertNotIn(WHS + "/Directives/forms/dd0001_0499/DD61/", FakeFetcher.requests, "a form outside the watchlist costs no request")
+                self.assertEqual(first["sources"][0]["out_of_scope"], 1)
+                self.assertEqual(first["counts"]["listed_before_watch"], 3)
+                self.assertEqual(first["counts"]["detect_only"], 1)
+                self.assertEqual(first["counts"]["downloaded_to_quarantine"], 0, "a baseline is not a back-fill")
+                self.assertEqual(first["candidates"], [])
+                snapshot = json.loads((root / "state" / "snapshots" / "dod-forms.json").read_text())["documents"]
+                self.assertIn(WHS + "/Portals/54/Documents/DD/forms/dd/dd0254.pdf", snapshot, "the form, not its instructions")
+                self.assertNotIn(WHS + "/Portals/54/Documents/DD/forms/dd/dd0254-Inst.pdf", snapshot)
+                self.assertIn(WHS + "/Directives/forms/dd2500_2999/DD2501/", snapshot, "a form with no file is tracked by its page")
+                self.assertNotIn(WHS + "/Directives/forms/dd2500_2999/DD2501/", FakeFetcher.heads, "detection only: never probed")
+
+                # New editions of DD 254 and of the controlled DD 2501.
+                FakeFetcher.pages = self.whs_pages(listing.replace("4/1/2018", "11/20/2026").replace("3/31/2023", "11/20/2026"))
+                second = discover(library, registry, root / "state", root / "quarantine", download=True)
+            changed = second["sources"][0]["changed_since_previous_scan"]
+            self.assertEqual(sorted(entry["listing_key"] for entry in changed), ["DD 2501", "DD 254"])
+            self.assertEqual(second["counts"]["downloaded_to_quarantine"], 1, "only the form with a file is downloaded")
+            [package] = [json.loads(path.read_text()) for path in (root / "quarantine").rglob("*.intake.json")]
+            self.assertEqual(package["requested_source_uri"], WHS + "/Portals/54/Documents/DD/forms/dd/dd0254.pdf")
+            self.assertEqual(package["listing_row"]["edition_date"], "2026-11-20")
+            self.assertEqual(package["listing_row"]["page"], WHS + "/Directives/forms/dd0001_0499/DD254/")
+            controlled = next(candidate for candidate in second["candidates"] if candidate["listing_key"] == "DD 2501")
+            self.assertEqual(controlled["status"], "detect_only")
+            self.assertIsNone(controlled["listing"]["url"])
+
+    def test_gsa_and_opm_forms(self) -> None:
+        sources = [
+            {"id": "gsa-forms", "kind": "forms_table", "url": GSA_LIST, "allowed_domains": ["gsa.gov"], "document_pattern": "^/system/files/",
+             "scope": {"forms": ["SF 312", "SF 700"]}, "watch_from_baseline": True},
+            {"id": "opm-forms", "kind": "forms_table", "url": OPM_LIST, "allowed_domains": ["opm.gov"], "document_pattern": "^/forms/",
+             "scope": {"forms": ["SF 86"]}, "watch_from_baseline": True},
+        ]
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            library, registry = write_world(root, sources)
+            FakeFetcher.pages = {
+                GSA_LIST: (fixture("gsa-forms-library.html").encode(), "text/html"),
+                "https://www.gsa.gov/reference/forms/classified-information-nondisclosure-agreement-1": (fixture("gsa-form-page.html").encode(), "text/html"),
+                "https://www.gsa.gov/reference/forms/security-container-information":
+                    (b"<main><p>Form Number: SF700</p><p>Order it through GSA Global Supply.</p><a href='/forms'>Search</a></main>", "text/html"),
+                OPM_LIST: (fixture("opm-standard-forms.html").encode(), "text/html"),
+            }
+            with patch("library_custodian.discovery.Fetcher", FakeFetcher):
+                report = discover(library, registry, root / "state", root / "quarantine")
+            by_id = {source["source_id"]: source for source in report["sources"]}
+            self.assertEqual((by_id["gsa-forms"]["documents_seen"], by_id["gsa-forms"]["out_of_scope"]), (2, 3), "SF 86 is watched at OPM, not here")
+            self.assertEqual((by_id["opm-forms"]["documents_seen"], by_id["opm-forms"]["out_of_scope"]), (1, 1))
+            self.assertEqual(report["counts"]["detect_only"], 1, "SF 700 has no file on its page")
+            gsa = json.loads((root / "state" / "snapshots" / "gsa-forms.json").read_text())["documents"]
+            self.assertIn("https://www.gsa.gov/system/files/2024-06/SF312-23.pdf", gsa)
+            self.assertNotIn("https://www.gsa.gov/reference/forms/questionnaire-for-national-security-positions", FakeFetcher.requests)
+            self.assertEqual([url for url in FakeFetcher.requests if "opm.gov" in url], [OPM_LIST], "OPM links the file: no second request")
+            self.assertIn("https://www.opm.gov/forms/pdf_fill/sf86.pdf", FakeFetcher.heads)
+
+    def test_a_forms_page_that_no_longer_parses_is_an_error(self) -> None:
+        source = {"id": "gsa-forms", "kind": "forms_table", "url": GSA_LIST, "allowed_domains": ["gsa.gov"], "scope": {"forms": ["SF 312"]}}
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            library, registry = write_world(root, [source])
+            FakeFetcher.pages = {GSA_LIST: (b"<html><p>Search the forms library</p></html>", "text/html")}
+            with patch("library_custodian.discovery.Fetcher", FakeFetcher):
+                report = discover(library, registry, root / "state", root / "quarantine")
+            self.assertEqual(report["sources"][0]["status"], "error")
+            self.assertFalse((root / "state" / "snapshots" / "gsa-forms.json").exists(), "no baseline from a page that did not parse")
+
+
 class RegistryAndScheduleTests(unittest.TestCase):
     """The real config files: every source reads, every scope resolves, every job's sources exist."""
+
+    def test_no_source_is_in_two_policy_watch_jobs(self) -> None:
+        schedule = load_schedule(PROJECT / "config" / "schedule.json")
+        owner: dict[str, str] = {}
+        for job in schedule.jobs:
+            if job.id.startswith("policy-watch-"):
+                for source_id in job.sources:
+                    self.assertNotIn(source_id, owner, f"{source_id} is in {owner.get(source_id)} and {job.id}")
+                    owner[source_id] = job.id
+
+    def test_the_forms_watch_covers_the_owners_watchlist_and_nothing_unscoped(self) -> None:
+        registry = json.loads((PROJECT / "config" / "source_registry.json").read_text(encoding="utf-8-sig"))
+        sources = {source["id"]: resolve_scopes(source, registry) for source in registry["sources"]}
+        job = load_schedule(PROJECT / "config" / "schedule.json").job("policy-watch-forms")
+        watched = set()
+        for source_id in job.sources:
+            source = sources[source_id]
+            self.assertEqual(source["kind"], "forms_table", source_id)
+            self.assertTrue(source["scope"]["forms"], f"{source_id} must be scoped to the watchlist")
+            self.assertTrue(source["watch_from_baseline"], source_id)
+            watched |= {form_key(form) for form in source["scope"]["forms"]}
+        owners = {"DD 254", "DD 441", "DD 441-1", "DD 2345", "DD 2501", "SF 312", "SF 328", "SF 700", "SF 701", "SF 702", "SF 714", "SF 86"}
+        self.assertLessEqual(owners, watched)
 
     def test_the_registry_is_consistent(self) -> None:
         registry = json.loads((PROJECT / "config" / "source_registry.json").read_text(encoding="utf-8-sig"))

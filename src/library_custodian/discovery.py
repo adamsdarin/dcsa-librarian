@@ -20,7 +20,9 @@ from .audit import iter_jsonl
 from .listings import (
     ecfr_latest_amendment,
     federal_register_documents,
+    form_key,
     listing_fingerprint,
+    parse_forms_table,
     parse_issuance_tables,
     parse_rss,
     scope_decision,
@@ -527,7 +529,7 @@ def verify_provenance(library_root: Path, candidates: list[dict[str, str]], item
     return rows
 
 
-SOURCE_KINDS = ("links", "issuance_table", "rss", "federal_register", "ecfr_versions")
+SOURCE_KINDS = ("links", "issuance_table", "rss", "federal_register", "ecfr_versions", "forms_table")
 
 
 def resolve_scopes(source: dict[str, Any], registry: dict[str, Any]) -> dict[str, Any]:
@@ -573,6 +575,9 @@ def _crawl_source(source: dict[str, Any], fetcher: Fetcher, stats: dict[str, Any
         return _crawl_federal_register(source, fetcher, stats)
     elif kind == "ecfr_versions":
         documents, pages = _crawl_ecfr_versions(source, fetcher)
+    elif kind == "forms_table":
+        # filtered on the form number before any form's own page is requested
+        return _crawl_forms_table(source, fetcher, stats)
     else:
         raise ValueError(f"source {source.get('id')!r} has unknown kind {kind!r}; known kinds: {', '.join(SOURCE_KINDS)}")
     return _in_scope(source.get("scope"), documents, stats), pages
@@ -583,13 +588,17 @@ def _in_scope(scope: dict[str, Any] | None, documents: list[dict[str, Any]], sta
         return documents
     kept = []
     for document in documents:
-        if scope_decision(scope, document.get("scope_text") or document.get("text", ""), document.get("number")):
-            stats["out_of_scope"] += 1
-            if len(stats["out_of_scope_examples"]) < 5:
-                stats["out_of_scope_examples"].append(document.get("text", "")[:120])
+        if scope_decision(scope, document.get("scope_text") or document.get("text", ""), document.get("number"), document.get("form")):
+            _count_out_of_scope(stats, document.get("text", ""))
             continue
         kept.append(document)
     return kept
+
+
+def _count_out_of_scope(stats: dict[str, Any], text: str) -> None:
+    stats["out_of_scope"] += 1
+    if len(stats["out_of_scope_examples"]) < 5:
+        stats["out_of_scope_examples"].append(text[:120])
 
 
 def _page_record(url: str, data: bytes, metadata: dict[str, Any]) -> dict[str, Any]:
@@ -709,6 +718,62 @@ def _crawl_ecfr_versions(source: dict[str, Any], fetcher: Fetcher) -> tuple[list
         listing = {"citation": f"{title} CFR Part {part}", "latest_amendment_date": latest,
                    "section_versions": len(payload.get("content_versions") or []), "url": reader_url}
         documents.append({"url": reader_url, "text": f"{title} CFR Part {part}", "listing_key": f"{title} CFR {part}", "listing": listing})
+    return documents, pages
+
+
+def _crawl_forms_table(source: dict[str, Any], fetcher: Fetcher, stats: dict[str, Any]) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """A forms listing (WHS DD forms, GSA forms library, OPM standard forms): one
+    document per watched form.
+
+    The scope, a watchlist of form numbers, is applied to the listing before any
+    form's own page is requested, so a form outside the watchlist costs nothing.
+    A row that links the form's file (OPM) needs no second request. A row that
+    links a page about the form (WHS, GSA) has that page read for the file: a
+    link matching the source's `document_pattern`, preferring one whose text is
+    the form number (the DD 254 page also links its instructions). A form whose
+    page offers no file (a controlled DD form, an SF ordered through GSA Global
+    Supply) is still watched through its listing row, detection only: its page
+    is its address, and nothing is downloaded or probed.
+    """
+    pattern = source.get("document_pattern")
+    documents: list[dict[str, Any]] = []
+    pages: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    for listing_url in [canonicalize_url(url) for url in source.get("urls") or [source["url"]]]:
+        data, metadata = fetcher.get(listing_url)
+        pages.append(_page_record(listing_url, data, metadata))
+        rows = parse_forms_table(data.decode("utf-8", errors="replace"), metadata.get("final_url") or listing_url)
+        if not rows:
+            # a listing page that parses to nothing has changed shape; never read that as "no forms"
+            raise ValueError(f"{listing_url} has no forms table this parser can read")
+        for row in rows:
+            if scope_decision(source.get("scope"), row["text"], form=row["form"]):
+                _count_out_of_scope(stats, row["text"])
+                continue
+            if row["listing_key"] in seen:
+                continue
+            seen.add(row["listing_key"])
+            link = canonicalize_url(row["link"])
+            listing = row["listing"]
+            if not _official(link, source):
+                stats["items_without_document"].append({"url": link, "reason": f"{row['form']} links outside the source's official domains"})
+                continue
+            if is_document_link(link, ""):
+                listing.update({"page": None, "url": link})
+            else:
+                page, page_meta = fetcher.get(link)
+                pages.append(_page_record(link, page, page_meta))
+                files = [found for found in extract_links(page.decode("utf-8", errors="replace"), page_meta.get("final_url") or link)
+                         if _official(found["url"], source) and is_document_link(found["url"], found["text"])
+                         and (not pattern or re.search(pattern, urllib.parse.urlsplit(found["url"]).path, re.IGNORECASE))]
+                named = [found for found in files if form_key(found["text"]) == row["form"]]
+                chosen = (named or files or [None])[0]
+                listing.update({"page": link, "url": chosen["url"] if chosen else None})
+            document = {"url": listing["url"] or link, "text": row["text"], "form": row["form"],
+                        "listing_key": row["listing_key"], "listing": listing}
+            if not listing["url"]:
+                document["acquire"] = False
+            documents.append(document)
     return documents, pages
 
 
@@ -841,7 +906,9 @@ def discover(
                 exclusion = exclusions.get(link["url"])
                 if exclusion is not None:
                     status = "excluded_from_scope"
-                elif not source_acquire:
+                elif not source_acquire or link.get("acquire") is False:
+                    # a whole source (eCFR), or one listed document with no file to
+                    # fetch (a controlled DD form): watched through its listing only
                     status = "detect_only"
                 elif library_root is None:
                     status = "manifest_not_checked"
@@ -955,7 +1022,7 @@ def discover(
                     changed.append({"url": item.url, "inferred_filename": filename, "status": status, "changed_fields": differing,
                                     **({"listing_key": item.listing_key} if item.listing_key else {})})
                     data = None
-                    if download and source_acquire and not item.downloaded_path:
+                    if download and source_acquire and status != "detect_only" and not item.downloaded_path:
                         try:
                             data, metadata = fetcher.get(item.url)
                         except Exception as exc:

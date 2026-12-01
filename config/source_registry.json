@@ -28,6 +28,18 @@
     },
     "opm-vetting": {
       "terms": ["suitability", "fitness", "credential", "credentialing", "vetting", "background investigation", "personnel security", "security clearance", "Trusted Workforce", "HSPD-12", "PIV", "national security position", "SF-86", "SF 86", "SF-85"]
+    },
+    "dod-security-forms": {
+      "forms": ["DD 254", "DD 441", "DD 441-1", "DD 2345", "DD 2501", "DD 1848", "DD 2024", "DD 2275-1", "DD 2275-2", "DD 2275-3", "DD 2625", "DD 2836", "DD 2843", "DD 2881", "DD 2962v2", "DD 3134", "DD 3230"],
+      "note": "Forms watch watchlist (owner, 2026-12-01: \"cover if and when DoD forms get updated\"; a watchlist of the security forms FSOs use, not every form). DD 254, 441, 441-1, 2345 and 2501 are the owner's; the rest were added on 2026-12-01 because their WHS titles are plainly industrial, personnel or information security: 1848 SCI debriefing, 2024 classification guide data elements, 2275-1/-2/-3 NSC information cover sheets, 2625 CCI briefing, 2836 SAP indoctrination agreement, 2843 classified material destruction record, 2881 NATO Secret label, 2962v2 PSSAR, 3134 limited access authorization, 3230 CUI nondisclosure agreement. Considered and left out (title not plainly security): 1435 COMSEC maintenance training record, 1910 public release clearance request, 1911 materiel courier receipt, 2835 program access request, 2875 SAAR. A number matches exactly: DD 441 does not cover DD 441-1."
+    },
+    "gsa-security-forms": {
+      "forms": ["SF 312", "SF 328", "SF 700", "SF 701", "SF 702", "SF 714"],
+      "note": "Forms watch: the Standard Forms used in clearances and industrial security that GSA publishes (owner, 2026-12-01). SF 86 is watched at OPM, its owner, not in GSA's copy."
+    },
+    "opm-security-forms": {
+      "forms": ["SF 86"],
+      "note": "Forms watch: the SF 86 at OPM (owner, 2026-12-01)."
     }
   },
   "sources": [
@@ -353,6 +365,90 @@
       "triage": true,
       "authority_hint": "oversight_report_not_authority",
       "note": "DoD Inspector General reports. The list is built in the browser (the served page has no report links), so a direct scan skips this source and lists it as browser-only; capture it with the browser fallback and browser-import. Reports can name individuals: summaries never do. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "dod-forms-dd0001-0499",
+      "enabled": true,
+      "kind": "forms_table",
+      "url": "https://www.esd.whs.mil/Directives/forms/dd0001_0499/",
+      "allowed_domains": ["esd.whs.mil"],
+      "document_pattern": "^/Portals/54/Documents/DD/forms/dd/",
+      "scope": "dod-security-forms",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_form",
+      "note": "DD Forms 1-499, WHS DoD Forms Management Program: one document per watched row (number, title, edition date, controlled, OPR). Each watched form's page is read for its PDF under /Portals/54/Documents/DD/forms/dd/; a revision shows as a new edition date or a changed PDF. Watches DD 254, DD 441, DD 441-1. Forms watch (owner, 2026-12-01), added 2026-12-01."
+    },
+    {
+      "id": "dod-forms-dd1500-1999",
+      "enabled": true,
+      "kind": "forms_table",
+      "url": "https://www.esd.whs.mil/Directives/forms/dd1500_1999/",
+      "allowed_domains": ["esd.whs.mil"],
+      "document_pattern": "^/Portals/54/Documents/DD/forms/dd/",
+      "scope": "dod-security-forms",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_form",
+      "note": "DD Forms 1500-1999, WHS DoD Forms Management Program, read like dod-forms-dd0001-0499. Watches DD 1848. Forms watch (owner, 2026-12-01), added 2026-12-01."
+    },
+    {
+      "id": "dod-forms-dd2000-2499",
+      "enabled": true,
+      "kind": "forms_table",
+      "url": "https://www.esd.whs.mil/Directives/forms/dd2000_2499/",
+      "allowed_domains": ["esd.whs.mil"],
+      "document_pattern": "^/Portals/54/Documents/DD/forms/dd/",
+      "scope": "dod-security-forms",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_form",
+      "note": "DD Forms 2000-2499, WHS DoD Forms Management Program, read like dod-forms-dd0001-0499. Watches DD 2024, DD 2275-1/-2/-3 (controlled: no PDF, watched through the row only) and DD 2345. Forms watch (owner, 2026-12-01), added 2026-12-01."
+    },
+    {
+      "id": "dod-forms-dd2500-2999",
+      "enabled": true,
+      "kind": "forms_table",
+      "url": "https://www.esd.whs.mil/Directives/forms/dd2500_2999/",
+      "allowed_domains": ["esd.whs.mil"],
+      "document_pattern": "^/Portals/54/Documents/DD/forms/dd/",
+      "scope": "dod-security-forms",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_form",
+      "note": "DD Forms 2500-2999, WHS DoD Forms Management Program, read like dod-forms-dd0001-0499. Watches DD 2501 (controlled, ordered through DLA Document Services: no PDF, watched through the row only), DD 2625, DD 2836, DD 2843, DD 2881 and DD 2962v2. Forms watch (owner, 2026-12-01), added 2026-12-01."
+    },
+    {
+      "id": "dod-forms-dd3000-3499",
+      "enabled": true,
+      "kind": "forms_table",
+      "url": "https://www.esd.whs.mil/Directives/forms/dd3000_3499/",
+      "allowed_domains": ["esd.whs.mil"],
+      "document_pattern": "^/Portals/54/Documents/DD/forms/dd/",
+      "scope": "dod-security-forms",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_form",
+      "note": "DD Forms 3000-3499, WHS DoD Forms Management Program, read like dod-forms-dd0001-0499. Watches DD 3134 and DD 3230. Forms watch (owner, 2026-12-01), added 2026-12-01."
+    },
+    {
+      "id": "gsa-forms-library",
+      "enabled": true,
+      "kind": "forms_table",
+      "url": "https://www.gsa.gov/forms-library",
+      "allowed_domains": ["gsa.gov"],
+      "document_pattern": "^/system/files/",
+      "scope": "gsa-security-forms",
+      "watch_from_baseline": true,
+      "authority_hint": "standard_form",
+      "note": "GSA forms library, the publisher of the Standard Forms: one table of every SF, OF and GSA form (number, title, revision month); each watched form's page is read for its PDF under /system/files/. SF 700 has no PDF (ordered through GSA Global Supply) and is watched through its row only. www.gsa.gov/reference/forms redirects here. Forms watch (owner, 2026-12-01), added 2026-12-01."
+    },
+    {
+      "id": "opm-standard-forms",
+      "enabled": true,
+      "kind": "forms_table",
+      "url": "https://www.opm.gov/forms/standard-forms/",
+      "allowed_domains": ["opm.gov"],
+      "document_pattern": "^/forms/",
+      "scope": "opm-security-forms",
+      "watch_from_baseline": true,
+      "authority_hint": "standard_form",
+      "note": "OPM's standard forms (form number and title; each title links the PDF directly, and the page gives no revision date, so a revision shows as a changed PDF or title). Watches SF 86. Forms watch (owner, 2026-12-01), added 2026-12-01."
     },
     {
       "id": "official-reference-verification",

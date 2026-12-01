@@ -34,13 +34,15 @@ def _term_patterns(values: list[str] | None) -> list[re.Pattern[str]]:
     return [re.compile(rf"(?<![A-Za-z0-9]){re.escape(value)}(?:s|es)?(?![A-Za-z0-9])", re.IGNORECASE) for value in values or []]
 
 
-def scope_decision(scope: dict[str, Any] | None, text: str, number: str | None = None) -> str | None:
+def scope_decision(scope: dict[str, Any] | None, text: str, number: str | None = None, form: str | None = None) -> str | None:
     """Return None when a document is in scope, else the reason it is not.
 
     ``scope`` may name ``series`` (DoD issuance number prefixes such as "5200"),
-    ``numbers`` (individual issuances), ``terms`` (words or phrases in the
-    title), and ``exclude_numbers`` / ``exclude_terms``. An exclusion wins. With
-    no inclusion rule at all, everything not excluded is in scope.
+    ``numbers`` (individual issuances), ``forms`` (a watchlist of form numbers
+    such as "DD 254" or "SF 312", matched exactly: DD 441 does not cover
+    DD 441-1), ``terms`` (words or phrases in the title), and
+    ``exclude_numbers`` / ``exclude_terms``. An exclusion wins. With no
+    inclusion rule at all, everything not excluded is in scope.
     """
     if not scope:
         return None
@@ -50,7 +52,10 @@ def scope_decision(scope: dict[str, Any] | None, text: str, number: str | None =
     if any(pattern.search(text) for pattern in _term_patterns(scope.get("exclude_terms"))):
         return "excluded_term"
     series, numbers, terms = scope.get("series") or [], scope.get("numbers") or [], scope.get("terms") or []
-    if not (series or numbers or terms):
+    forms = scope.get("forms") or []
+    if not (series or numbers or terms or forms):
+        return None
+    if form and form_key(form) in {form_key(value) for value in forms}:
         return None
     if key:
         core = key.split(" ")[1] if " " in key else key
@@ -208,6 +213,108 @@ def parse_issuance_tables(html: str, base_url: str, default_type: str | None = N
                 "listing_key": issuance_key(number, default_type),
                 "listing": row,
                 "number": number,
+            })
+    return rows
+
+
+# ---- forms ----
+
+_FORM = re.compile(r"^(DD|SF|OF|SD|GSA|OPM)\s*-?\s*0*(\d+)\s*(.*)$", re.IGNORECASE)
+
+
+def form_key(number: str | None) -> str:
+    """A stable identity for a form number.
+
+    WHS lists "DD254" and links its file as "DD 254"; GSA lists "SF312"; OPM
+    lists "SF 86". Prefix and number are kept, spacing and leading zeros are
+    not, and a suffix stays part of the identity: "DD 441-1", "SF 85P-S" and
+    "DD 2962V2" are forms of their own.
+    """
+    text = re.sub(r"\s+", " ", str(number or "").replace("\xa0", " ")).strip()
+    match = _FORM.match(text)
+    if not match:
+        return text.upper()
+    return f"{match[1].upper()} {match[2]}{re.sub(r'\s+', '', match[3]).upper()}"
+
+
+def edition_date(value: str) -> str | None:
+    """"4/1/2018" -> "2018-04-01", "12/2023" -> "2023-12"; "Obsolete" or anything else -> None."""
+    value = (value or "").strip()
+    full = us_date(value)
+    if full:
+        return full
+    try:
+        return datetime.strptime(value, "%m/%Y").strftime("%Y-%m")
+    except ValueError:
+        return None
+
+
+def _cell_text(cell: dict[str, Any]) -> str:
+    return re.sub(r"\s+", " ", "".join(cell["text"]).replace("\xa0", " ")).strip()
+
+
+def _form_column(header: str) -> str | None:
+    if "number" in header or header == "form":
+        return "number"
+    if "title" in header:
+        return "title"
+    if "edition" in header or "revision" in header:
+        return "edition"
+    if "controlled" in header:
+        return "controlled"
+    if header == "opr":
+        return "opr"
+    return None
+
+
+def parse_forms_table(html: str, base_url: str) -> list[dict[str, Any]]:
+    """Rows of a forms listing: the WHS DoD Forms Management Program's DD form
+    pages, GSA's forms library and OPM's standard forms.
+
+    Columns are found by header text ("Number" or "Form", "Title", "Edition Date"
+    or "Revision", "Controlled", "OPR"), so the three publishers' tables read
+    alike. A row's ``link`` is its number cell's link, else its title cell's:
+    a page about the form (WHS, GSA) or the form's file itself (OPM). A row with
+    no link is skipped, because there is nothing to follow.
+    """
+    parser = _TableParser()
+    parser.feed(html)
+    rows: list[dict[str, Any]] = []
+    for table in parser.tables:
+        if not table:
+            continue
+        columns = {index: name for index, cell in enumerate(table[0]) if (name := _form_column(_cell_text(cell).casefold()))}
+        if not {"number", "title"} <= set(columns.values()):
+            continue
+        for cells in table[1:]:
+            values: dict[str, str] = {}
+            links: dict[str, str | None] = {}
+            for index, cell in enumerate(cells):
+                name = columns.get(index)
+                if name:
+                    values[name] = _cell_text(cell)
+                    links[name] = cell["href"]
+            number = values.get("number")
+            href = next((link for link in (links.get("number"), links.get("title"))
+                         if link and not link.startswith(("mailto:", "#", "javascript:"))), None)
+            if not number or not href:
+                continue
+            key = form_key(number)
+            listing: dict[str, Any] = {"number": number, "form": key, "title": values.get("title", "")}
+            if "edition" in values:
+                listing["edition"] = values["edition"]
+                listing["edition_date"] = edition_date(values["edition"])
+            if "controlled" in values:
+                answer = values["controlled"].casefold()
+                listing["controlled"] = True if answer.startswith("y") else False if answer.startswith("n") else None
+            if "opr" in values:
+                listing["opr"] = values["opr"]
+            rows.append({
+                "link": urllib.parse.urljoin(base_url, href),
+                "text": f"{number} {listing['title']}".strip(),
+                "form": key,
+                "listing_key": key,
+                "listing": listing,
             })
     return rows
 

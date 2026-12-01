@@ -30,8 +30,10 @@ The first command quarantines any Voice of Industry the manifest lacks, with its
 
 Added 2026-11-18 for fsotools.ai/watch/ (requirements: fsotools-website
 `docs/policy-watch/REQUIREMENTS.md`; procedure: fsotools-website `agents/policy-watch.md`).
-Four scheduled jobs in `config/schedule.json` cover them: `policy-watch-dod`,
-`policy-watch-odni`, `policy-watch-nisp` and `policy-watch-oversight`.
+Seven scheduled jobs in `config/schedule.json` cover them, no source in two:
+`policy-watch-dod`, `policy-watch-odni`, `policy-watch-nisp`, `policy-watch-isoo`,
+`policy-watch-pac-pmo`, `policy-watch-oversight` and, since 2026-12-01,
+`policy-watch-forms` (see "Forms watch" below).
 
 ```
 python custodian.py scheduled-scan --job policy-watch-dod --library <library> --download
@@ -43,8 +45,9 @@ What is new in the registry, all handled in `src/library_custodian/listings.py` 
 - **`kind`.** `links` (the default, as before), `issuance_table` (the DoD Directives
   Division tables: one document per row, with number, dates and subject), `rss` (a feed
   whose items are report pages; the page's own PDF is the document), `federal_register`
-  (API `queries`, each result's official PDF) and `ecfr_versions` (the newest amendment
-  date of each CFR part).
+  (API `queries`, each result's official PDF), `ecfr_versions` (the newest amendment
+  date of each CFR part) and `forms_table` (a forms listing, one document per watched
+  form: see "Forms watch").
 - **`listing_row` and `listing_key`.** A structured row travels into the intake package
   as `listing_row`: the publisher's claim, which the Archivist checks against the
   document. The key (a DoD issuance number) identifies a document across scans although
@@ -86,6 +89,29 @@ documents are detected from the page and acquired through the browser. On a mach
 whose Python lacks the `tzdata` package, `scheduled-scan` now uses the schedule's declared
 fixed offset and says so in `time_zone_note` instead of crashing; install `tzdata` to get
 daylight saving time right.
+
+### Forms watch
+
+Owner, 2026-12-01: "cover if and when DoD forms get updated", as a watchlist of the
+security forms FSOs use, not every form. Job `policy-watch-forms`, weekly task
+`forms-watch`. Seven `forms_table` sources: the WHS DD form range pages that hold a
+watched form (`dod-forms-dd0001-0499`, `-dd1500-1999`, `-dd2000-2499`, `-dd2500-2999`,
+`-dd3000-3499`), GSA's forms library (`gsa-forms-library`) and OPM's standard forms
+(`opm-standard-forms`). The watchlist is the scopes `dod-security-forms`,
+`gsa-security-forms` and `opm-security-forms`, matched by exact form number (`forms`).
+
+- The scope is applied to the listing first, so a form outside the watchlist costs
+  no request. The listing key is the form number ("DD 254"); the row carries number,
+  title, edition or revision date as stated and normalized (`edition`, `edition_date`),
+  WHS's controlled flag and OPR, the form's page and its file.
+- WHS and GSA link a page about each form; that page is read for the file matching the
+  source's `document_pattern`, preferring a link whose text is the form number (the
+  DD 254 page also links its instructions). OPM links the file directly.
+- A form whose page offers no file (controlled DD 2501 and DD 2275-1/-2/-3; SF 700,
+  ordered through GSA Global Supply) is detection only: its page is its address, it is
+  never probed or downloaded, and a new edition date on its row is the finding.
+- A revision shows as a new edition date (a changed `listing_fingerprint`) or a changed
+  file (`last_modified`, `content_length`). OPM states no revision date.
 
 ## Revision detection
 
