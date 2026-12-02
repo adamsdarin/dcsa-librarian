@@ -13,10 +13,11 @@
       "enabled": true,
       "url": "https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/NISP-Tools-Resources/",
       "allowed_domains": ["dcsa.mil"],
-      "max_depth": 0,
-      "max_pages": 1,
+      "max_depth": 1,
+      "max_pages": 4,
+      "crawl_path_prefix": "/Industrial-Security/National-Industrial-Security-Program-Oversight/NISP-Tools-Resources/",
       "authority_hint": "dcsa_official_guidance_or_tool",
-      "note": "Also the published home of the Voice of Industry newsletters, but they sit behind an in-page tab. If a scan of this source reports no VOI PDFs, the tab is not in the served HTML and this source needs the browser-import fallback."
+      "note": "Since DCSA's redesign (found 2026-11-30) this hub page lists only a few documents and links two child pages under its own path: NISP-Resources/ (guides, forms and the ISLs) and Voice-of-Industry-VOI-Newsletters/ (the issues, 2021 onward). The scope is the hub plus pages one link below it under this path; owner decision 2026-11-30. If a scan reports no VOI PDFs, DCSA has moved them again: open the hub in a browser before concluding nothing was published."
     },
     {
       "id": "dcsa-entity-vetting-fcl",

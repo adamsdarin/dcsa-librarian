@@ -170,6 +170,38 @@ class CaptureListingTests(unittest.TestCase):
             self.assertRegex(page["content_fingerprint"], r"^[0-9a-f]{64}$")
             self.assertEqual(result["document_links"], 2)
 
+    def test_a_source_with_child_pages_in_scope_is_captured_page_by_page(self) -> None:
+        child = PAGE_URL + "Newsletters/"
+        outside = "https://www.dcsa.mil/Elsewhere/"
+        issue = "https://www.dcsa.mil/Portals/161/Documents/CTP/tools/261130%20VOI%20Newsletter.pdf"
+        html = {
+            PAGE_URL: f'<a href="{child}">Newsletters</a><a href="{outside}">Elsewhere</a><a href="{HANDBOOK}">Handbook</a>',
+            child: f'<a href="{issue}">November 2026</a><a href="{PAGE_URL}">Back</a>',
+        }
+        asked: list[str] = []
+
+        class Pages(StubFetcher):
+            def get(self, url: str) -> tuple[bytes, dict[str, str]]:
+                asked.append(url)
+                return html[url].encode(), {"content_type": "text/html", "final_url": url, "etag": "", "last_modified": "", "content_length": ""}
+
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            _library, registry, _exclusions = fixture(root, with_exclusion=False)
+            data = json.loads(registry.read_text(encoding="utf-8"))
+            data["sources"][0].update({"max_depth": 1, "max_pages": 4, "crawl_path_prefix": "/FCL/"})
+            registry.write_text(json.dumps(data), encoding="utf-8")
+            with mock.patch("library_custodian.discovery.Fetcher", Pages):
+                result = capture_listing(registry, "dcsa-fcl", root / "capture.json")
+            capture = json.loads((root / "capture.json").read_text(encoding="utf-8"))
+
+        # the hub and the child under its path, never the page outside the prefix
+        self.assertEqual(asked, [PAGE_URL, child])
+        self.assertEqual([page["url"] for page in capture["pages"]], [PAGE_URL, child])
+        self.assertEqual(result["pages"], [PAGE_URL, child])
+        self.assertEqual([(link["text"], link["url"]) for link in capture["pages"][1]["links"]][0], ("November 2026", issue))
+        self.assertEqual(result["document_links"], 2)
+
     def test_an_unknown_source_and_an_empty_page_write_nothing(self) -> None:
         class EmptyPage(StubFetcher):
             def get(self, url: str) -> tuple[bytes, dict[str, str]]:

@@ -785,7 +785,10 @@ def capture_listing(registry_path: Path, source_id: str, output: Path) -> dict[s
     request, this records the same thing without a browser, so a consumer that
     needs the listing as evidence (the guidance site's source-link import) gets
     one file in one format either way. It reads the registry's own URL for the
-    source and nothing else; it writes only `output`.
+    source and, when the source's scope allows (`max_depth`, `max_pages`,
+    `crawl_path_prefix`), the pages `discover` would read below it, one page
+    record each; it writes only `output`. Any page in scope that does not answer
+    as a page with links stops the capture: a partial listing is never written.
     """
     registry = json.loads(registry_path.read_text(encoding="utf-8-sig"))
     source = next((item for item in registry.get("sources", []) if item.get("id") == source_id), None)
@@ -802,30 +805,51 @@ def capture_listing(registry_path: Path, source_id: str, output: Path) -> dict[s
     )
     fetcher.allowed_domains = source.get("allowed_domains", [urllib.parse.urlsplit(source["url"]).hostname])
     page_url = canonicalize_url(source["url"])
-    data, metadata = fetcher.get(page_url)
-    if "html" not in metadata.get("content_type", ""):
-        raise ValueError(f"{page_url} did not answer with a page (content type {metadata.get('content_type')!r})")
-    links = extract_links(data.decode("utf-8", errors="replace"), metadata.get("final_url") or page_url)
-    if not links:
-        raise ValueError(f"{page_url} answered with a page that has no links; refusing to record an empty listing")
-    captured_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    capture = {
-        "schema_version": "1.0",
-        "source_id": source_id,
-        "captured_at": captured_at,
-        "pages": [
+    allowed_domains = source.get("allowed_domains", [urllib.parse.urlsplit(source["url"]).hostname])
+    max_depth = int(source.get("max_depth", 0))
+    max_pages = int(source.get("max_pages", 25))
+    prefix = source.get("crawl_path_prefix")
+    # The same walk as _crawl_source, so the capture records the pages a scan reads.
+    queue: deque[tuple[str, int]] = deque([(page_url, 0)])
+    visited: set[str] = set()
+    pages: list[dict[str, Any]] = []
+    all_links: list[dict[str, str]] = []
+    while queue and len(visited) < max_pages:
+        url, depth = queue.popleft()
+        if url in visited:
+            continue
+        visited.add(url)
+        data, metadata = fetcher.get(url)
+        if "html" not in metadata.get("content_type", ""):
+            raise ValueError(f"{url} did not answer with a page (content type {metadata.get('content_type')!r})")
+        links = extract_links(data.decode("utf-8", errors="replace"), metadata.get("final_url") or url)
+        if not links:
+            raise ValueError(f"{url} answered with a page that has no links; refusing to record an empty listing")
+        pages.append(
             {
-                "url": page_url,
-                "captured_at": captured_at,
+                "url": url,
+                "captured_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                 "content_fingerprint": hashlib.sha256(data).hexdigest(),
                 "links": [{"url": link["url"], "text": link.get("text", "")} for link in links],
             }
-        ],
-    }
+        )
+        all_links.extend(links)
+        for link in links:
+            target = link["url"]
+            if urllib.parse.urlsplit(target).scheme != "https" or not domain_allowed(target, allowed_domains):
+                continue
+            if is_document_link(target, link.get("text", "")):
+                continue
+            path = urllib.parse.urlsplit(target).path
+            if depth < max_depth and (not prefix or path.casefold().startswith(str(prefix).casefold())):
+                queue.append((canonicalize_url(target), depth + 1))
+    captured_at = pages[-1]["captured_at"]
+    capture = {"schema_version": "1.0", "source_id": source_id, "captured_at": captured_at, "pages": pages}
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(capture, indent=1) + "\n", encoding="utf-8", newline="\n")
-    documents = sum(1 for link in links if is_document_link(link["url"], link.get("text", "")))
-    return {"source_id": source_id, "url": page_url, "output": str(output.resolve()), "links": len(links), "document_links": documents, "captured_at": captured_at}
+    documents = len({link["url"] for link in all_links if is_document_link(link["url"], link.get("text", ""))})
+    return {"source_id": source_id, "url": page_url, "output": str(output.resolve()), "pages": [page["url"] for page in pages],
+            "links": len(all_links), "document_links": documents, "captured_at": captured_at}
 
 
 def preflight(registry_path: Path, source_id: str, match: str | None = None) -> dict[str, Any]:
