@@ -1,0 +1,565 @@
+{
+  "schema_version": 2,
+  "source_id": "dcsa-personnel-vetting",
+  "scanned_at": "2026-12-02T16:57:57Z",
+  "documents": {
+    "https://www.dcsa.mil/Portals/128/Documents/about/err/DCSA%20Strategic%20Execution%20Plan.pdf": {
+      "inferred_filename": "DCSA Strategic Execution Plan.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/mbi/Subject%20eApp%20Guide%20-%20SF86.pdf": {
+      "inferred_filename": "Subject eApp Guide - SF86.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 01 Dec 2023 16:57:54 GMT",
+      "content_length": "241075"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/mbi/DCSA_Self-Reporting_Factsheet_071321.pdf": {
+      "inferred_filename": "DCSA_Self-Reporting_Factsheet_071321.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:58:39 GMT",
+      "content_length": "601379"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/mbi/DCSA_SF-86_Factsheet_070621.pdf": {
+      "inferred_filename": "DCSA_SF-86_Factsheet_070621.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:58:39 GMT",
+      "content_length": "339129"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/mbi/DCSA_SF-86%20Guide_11122025.pdf": {
+      "inferred_filename": "DCSA_SF-86 Guide_11122025.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 14 Nov 2025 13:51:35 GMT",
+      "content_length": "445130"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/fso/Tier_Investigations.pdf?ver=nNzQlrMiota71dcvYkCNAA%3d%3d": {
+      "inferred_filename": "Tier_Investigations.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 12 May 2023 23:01:43 GMT",
+      "content_length": "154547"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/fso/Industry_Guidance_JPAS_Contract.pdf?ver=32Vqm-4kU7DYbKuBTBIVeg%3d%3d": {
+      "inferred_filename": "Industry_Guidance_JPAS_Contract.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 12 May 2023 23:01:41 GMT",
+      "content_length": "435495"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/fso/CTS_Webinar_v17_Revised_Sept8.pdf?ver=klo_QPZHBkhlI2YRZMwm0Q%3d%3d": {
+      "inferred_filename": "CTS_Webinar_v17_Revised_Sept8.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 12 May 2023 23:01:39 GMT",
+      "content_length": "875459"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/FINs/FY09/fin-9-06.pdf": {
+      "inferred_filename": "fin-9-06.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/FINs/FY10/fin-10-04.pdf": {
+      "inferred_filename": "fin-10-04.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 20:36:32 GMT",
+      "content_length": "3096145"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/FINs/FY11/fin-11-04.pdf": {
+      "inferred_filename": "fin-11-04.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 20:36:58 GMT",
+      "content_length": "1028920"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/FINs/FY12/fin-12-01.pdf": {
+      "inferred_filename": "fin-12-01.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 20:37:23 GMT",
+      "content_length": "2292714"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/Position_Designation_Investigation_Type_Chart_Sept_2017.pdf": {
+      "inferred_filename": "Position_Designation_Investigation_Type_Chart_Sept_2017.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 19:28:06 GMT",
+      "content_length": "78528"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/PIPS_11_Security_%20Office_%20IdentifierCreationAmendmentForm.pdf": {
+      "inferred_filename": "PIPS_11_Security_ Office_ IdentifierCreationAmendmentForm.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 19:34:19 GMT",
+      "content_length": "170227"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/PIPS_12_Submitting_Office_NumberCreationAmendmentForm.pdf": {
+      "inferred_filename": "PIPS_12_Submitting_Office_NumberCreationAmendmentForm.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 19:34:20 GMT",
+      "content_length": "150343"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/DCSA%20553%20-%20Jan%202022.pdf": {
+      "inferred_filename": "DCSA 553 - Jan 2022.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 19:33:23 GMT",
+      "content_length": "1372298"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/DCSA%20554%20-%20Jan%202022.pdf": {
+      "inferred_filename": "DCSA 554 - Jan 2022.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 19:33:15 GMT",
+      "content_length": "2544085"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/PIPS/PIPS%2012%20SON%207.13.2026.pdf": {
+      "inferred_filename": "PIPS 12 SON 7.13.2026.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 22 Jul 2026 14:35:07 GMT",
+      "content_length": "206361"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/PIPS/PIPS%2011%20SOI%207.13.2026.pdf": {
+      "inferred_filename": "PIPS 11 SOI 7.13.2026.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 22 Jul 2026 14:34:55 GMT",
+      "content_length": "227052"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/Optional%20Form%20(OF)%20306,%20Declaration%20for%20Federal%20Employment_Aug23.pdf": {
+      "inferred_filename": "Optional Form (OF) 306, Declaration for Federal Employment_Aug23.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 06 Feb 2024 11:47:52 GMT",
+      "content_length": "254430"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/FINs/FY21/FIN_21-01_Daily_Notifications_DCSA.pdf": {
+      "inferred_filename": "FIN_21-01_Daily_Notifications_DCSA.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 20:41:07 GMT",
+      "content_length": "698699"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/FINs/FY06/fin-06-04.pdf": {
+      "inferred_filename": "fin-06-04.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 20:34:48 GMT",
+      "content_length": "795823"
+    },
+    "https://www.dcsa.mil/Portals/91/Documents/pv/GovHRSec/FINs/FY06/fin-06-04.pdf": {
+      "inferred_filename": "fin-06-04.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 23 Aug 2019 15:34:05 GMT",
+      "content_length": "795823"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/about/err/FY27%20DCSA%20G-INV%20Customer%20Order%20Guidance.pdf": {
+      "inferred_filename": "FY27 DCSA G-INV Customer Order Guidance.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 18 Sep 2026 18:10:03 GMT",
+      "content_length": "299097"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/about/err/FY26%20FS%207600A%20Template.pdf": {
+      "inferred_filename": "FY26 FS 7600A Template.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 14 Oct 2025 19:37:54 GMT",
+      "content_length": "1944335"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/about/err/FY26%20FS%207600B%20Template.pdf": {
+      "inferred_filename": "FY26 FS 7600B Template.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 14 Oct 2025 19:37:41 GMT",
+      "content_length": "2785466"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/about/err/FIN%2025-04%20FY26%20DCSA%20Funding%20Policy%20v9_SIGNED%20dtd%20180925.pdf": {
+      "inferred_filename": "FIN 25-04 FY26 DCSA Funding Policy v9_SIGNED dtd 180925.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 01 Oct 2025 20:55:59 GMT",
+      "content_length": "203095"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/about/err/FIN%2025-04%20Attachment%20-%20Letter%20of%20Intent%20Template.docx": {
+      "inferred_filename": "FIN 25-04 Attachment - Letter of Intent Template.docx",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 14 Oct 2025 19:38:02 GMT",
+      "content_length": "45717"
+    }
+  },
+  "document_urls": [
+    "https://www.dcsa.mil/Portals/128/Documents/about/err/DCSA%20Strategic%20Execution%20Plan.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/about/err/FIN%2025-04%20Attachment%20-%20Letter%20of%20Intent%20Template.docx",
+    "https://www.dcsa.mil/Portals/128/Documents/about/err/FIN%2025-04%20FY26%20DCSA%20Funding%20Policy%20v9_SIGNED%20dtd%20180925.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/about/err/FY26%20FS%207600A%20Template.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/about/err/FY26%20FS%207600B%20Template.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/about/err/FY27%20DCSA%20G-INV%20Customer%20Order%20Guidance.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/DCSA%20553%20-%20Jan%202022.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/DCSA%20554%20-%20Jan%202022.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/FINs/FY06/fin-06-04.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/FINs/FY09/fin-9-06.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/FINs/FY10/fin-10-04.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/FINs/FY11/fin-11-04.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/FINs/FY12/fin-12-01.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/FINs/FY21/FIN_21-01_Daily_Notifications_DCSA.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/Optional%20Form%20(OF)%20306,%20Declaration%20for%20Federal%20Employment_Aug23.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/PIPS/PIPS%2011%20SOI%207.13.2026.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/PIPS/PIPS%2012%20SON%207.13.2026.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/PIPS_11_Security_%20Office_%20IdentifierCreationAmendmentForm.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/PIPS_12_Submitting_Office_NumberCreationAmendmentForm.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/Position_Designation_Investigation_Type_Chart_Sept_2017.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/fso/CTS_Webinar_v17_Revised_Sept8.pdf?ver=klo_QPZHBkhlI2YRZMwm0Q%3d%3d",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/fso/Industry_Guidance_JPAS_Contract.pdf?ver=32Vqm-4kU7DYbKuBTBIVeg%3d%3d",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/fso/Tier_Investigations.pdf?ver=nNzQlrMiota71dcvYkCNAA%3d%3d",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/mbi/DCSA_SF-86%20Guide_11122025.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/mbi/DCSA_SF-86_Factsheet_070621.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/mbi/DCSA_Self-Reporting_Factsheet_071321.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/pv/mbi/Subject%20eApp%20Guide%20-%20SF86.pdf",
+    "https://www.dcsa.mil/Portals/91/Documents/pv/GovHRSec/FINs/FY06/fin-06-04.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/",
+      "redirect_chain": [],
+      "sha256": "337d43dc7ef215652539eb44c88eb8a62faa9c925e4c798e753765e654f1dfb1"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Applicants-Employees/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Applicants-Employees/",
+      "redirect_chain": [],
+      "sha256": "4e10792ee7996f5656cb23386e11d8c5e72804a912499ef71c4119ce816235a3"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Applicants-Employees/Investigations-Clearance-Process/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Applicants-Employees/Investigations-Clearance-Process/",
+      "redirect_chain": [],
+      "sha256": "9ab4af7aa3de2dfae512985acd71e48977522db93bb52fd8a3f4a011569e5006"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Applicants-Employees/Investigations-Clearance-Process/Clearance-Eligibility-Determination/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Applicants-Employees/Investigations-Clearance-Process/Clearance-Eligibility-Determination/",
+      "redirect_chain": [],
+      "sha256": "de8271b9216ef9ff6ad62794e3a5b49cf15799d5092490db7daf11d8c21464b0"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Applicants-Employees/Help-Filling-Out-Forms/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Applicants-Employees/Help-Filling-Out-Forms/",
+      "redirect_chain": [],
+      "sha256": "e93571591aa28810f71c854848d869577dce86e949d68015507b7f4f090cce70"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Applicants-Employees/Ongoing-Clearance-Checks-Continuous-Vetting-/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Applicants-Employees/Ongoing-Clearance-Checks-Continuous-Vetting-/",
+      "redirect_chain": [],
+      "sha256": "acf8bf57ccb34840f7b1d2cb42a6d7405c20d95da6178d21cada9e51c3ad2aba"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Applicants-Employees/Check-Your-Status/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Applicants-Employees/Check-Your-Status/",
+      "redirect_chain": [],
+      "sha256": "97d2b488c773ae2adb4c97dfe359128fc4f5e7e7386a459abd59898dc44764a2"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Applicants-Employees/Verify-Your-Investigator/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Applicants-Employees/Verify-Your-Investigator/",
+      "redirect_chain": [],
+      "sha256": "09e012700ab4776ef1295c5f6b89e94a3cdba6f1c4ccafa9362195effdf0dbd6"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Applicants-Employees/Access-Your-Records/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Applicants-Employees/Access-Your-Records/",
+      "redirect_chain": [],
+      "sha256": "89a385eaa3e9ed26980c31f55ab73353b8bdd713d6e1f843557f6fdaf5f13ce0"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Applicants-Employees/Report-a-Security-Change-Concern-or-Threat/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Applicants-Employees/Report-a-Security-Change-Concern-or-Threat/",
+      "redirect_chain": [],
+      "sha256": "2f60c512b8eeb75ec14de09a8e6bb0ec603209d7a55add72cdc9b5aee10d4a23"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/",
+      "redirect_chain": [],
+      "sha256": "79d22d9c9d50736d7407c814efc8c2707dea856ec3161ee5d0616ee7f434c5d3"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/",
+      "redirect_chain": [],
+      "sha256": "3339e811709a3f0e9d16d436bb9c6d414cdff14288743809da97633dafc5aab3"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Processing-Applicants/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Processing-Applicants/",
+      "redirect_chain": [],
+      "sha256": "94800b341da89363c4c881bd997469104ea9262b0ad3cfe1fb88778e78c996f9"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Onboarding-Information/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Onboarding-Information/",
+      "redirect_chain": [],
+      "sha256": "168772a39d828b569a95095e5365e47b8ebe47c739fdfa9c34cac328124bca18"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Interim-Clearances/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Interim-Clearances/",
+      "redirect_chain": [],
+      "sha256": "37275c2598e86b8223c5c4f428c14523605eec511cba65e507dfa7c1a5db5c3e"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Position-Designation-Validate-Need-Correction-Requests/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Position-Designation-Validate-Need-Correction-Requests/",
+      "redirect_chain": [],
+      "sha256": "d28936c1da5b6ac99597ac864273d096c4c6ab752620ded8fd933935cc1ef228"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Requirements-for-Childcare/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Requirements-for-Childcare/",
+      "redirect_chain": [],
+      "sha256": "fb85c792dea728324baca7b8974e489b70ac584488d42bd4db1a3d13853305d4"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Upgrades-Downgrades-RSIS-Reopens/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Upgrades-Downgrades-RSIS-Reopens/",
+      "redirect_chain": [],
+      "sha256": "e9af2b091262a5448a067c2526edcb7f58432834c49d96e286985d70926ccec0"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Agency-Use-Block-AUB/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Agency-Use-Block-AUB/",
+      "redirect_chain": [],
+      "sha256": "eb7e5efe1730be1c97d1f84abfe39d2b164512167d57210fc43682d0a6be8b26"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Authorized-Contacts-SON-SOI/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Authorized-Contacts-SON-SOI/",
+      "redirect_chain": [],
+      "sha256": "a87818eedc25c57980bafd89a774957d50a1214cd2b68b0043a5e8ce09665ea6"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Case-Types-Forms/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Case-Types-Forms/",
+      "redirect_chain": [],
+      "sha256": "0fdd3d268e8d233c0bc54b164d442c83b50fd42a821904cfc7362825227f1122"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Special-Agreement-Checks-SACs/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Special-Agreement-Checks-SACs/",
+      "redirect_chain": [],
+      "sha256": "d87505c1821c913b22ced833290b5d95ea99fa1260166499615c63a1b223d021"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Fingerprints/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Fingerprints/",
+      "redirect_chain": [],
+      "sha256": "007fccd920407ab908e1b3cc1398f2fdf690ed62a6736fc90f5cf358cacc3a41"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Extra-Coverage-FIPC-Codes/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Extra-Coverage-FIPC-Codes/",
+      "redirect_chain": [],
+      "sha256": "ff135e70134fb6ce3f0f457471d158dd1ab00a456106dd0a39294a8dcf30e58c"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Request-the-Status-of-an-Investigation-Adjudication-or-Clearance/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Request-the-Status-of-an-Investigation-Adjudication-or-Clearance/",
+      "redirect_chain": [],
+      "sha256": "b251939441ec8d4a974c93e15333fbf5b8c172323c7a18f9ecd8d9b84961831f"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Request-Background-Investigation-Files/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Request-Background-Investigation-Files/",
+      "redirect_chain": [],
+      "sha256": "cb6a33f38b6e474120544a93d88dca3f33b7712c594a21df5fbd264fd0a41071"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Record-Use-Retention-Dissemination/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Record-Use-Retention-Dissemination/",
+      "redirect_chain": [],
+      "sha256": "a0dbbbe001d6bd741ee36ba271c85afe90a3f681011f12297c6c66a73e0eeee4"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Notices-for-Policies-Systems-Processes/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Notices-for-Policies-Systems-Processes/",
+      "redirect_chain": [],
+      "sha256": "805f57051d9d51f0d31a394ff736c286077a8d7f0cd9a9340b0ed753d6eeda00"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Background-Investigations-for-Security-HR-Professionals-Terms-Definitions/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/Background-Investigations-for-Security-HR-Professionals-Terms-Definitions/",
+      "redirect_chain": [],
+      "sha256": "3b541afb2c23a9ba82f7d57867e3d9c78a7c69c0dd1eb505a40ff21ebf3ecff6"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Trust-Decision-Adjudications/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Trust-Decision-Adjudications/",
+      "redirect_chain": [],
+      "sha256": "1b0888db170fc470c69203755674bb6fdf9c1eaa000e630d14234677ecf6d8dc"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Trust-Decision-Adjudications/Appeal-an-Investigation-Decision/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Trust-Decision-Adjudications/Appeal-an-Investigation-Decision/",
+      "redirect_chain": [],
+      "sha256": "a966fff42148e5b1251bc598b6cc3c9e9ad587ffe8a8444a53a1e69944dbda39"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Trust-Decision-Adjudications/Adjudicatively-Ready-Product-Reference-Guide/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Trust-Decision-Adjudications/Adjudicatively-Ready-Product-Reference-Guide/",
+      "redirect_chain": [],
+      "sha256": "7ed4efee6b4b531b60dcd7ba5366c777a1363db33b13431ce137b4c9dacbe779"
+    },
+    {
+      "url": "https://www.dcsa.mil/Background-Investigations/Billing-Rates-Resources/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Background-Investigations/Billing-Rates-Resources/",
+      "redirect_chain": [],
+      "sha256": "263ba328c9845cda3f32b9f95469b354fbe7b2f465799a3b99276b89b66db6e8"
+    }
+  ]
+}

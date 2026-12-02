@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "source_id": "dcsa-niss-isls",
+  "scanned_at": "2026-12-02T16:57:57Z",
+  "documents": {
+    "https://open.defense.gov/Portals/23/Documents/ISL%202024-01%20Use%20of%20Cloud%20Service%20Offerings%201-25-2024.pdf?ver=K_w2os9ma9TU1IBn1rE-Dg%3d%3d": {
+      "inferred_filename": "ISL 2024-01 Use of Cloud Service Offerings 1-25-2024.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 31 Jan 2024 20:29:27 GMT",
+      "content_length": "924136"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/about/err/DCSA%20Strategic%20Execution%20Plan.pdf": {
+      "inferred_filename": "DCSA Strategic Execution Plan.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    }
+  },
+  "document_urls": [
+    "https://open.defense.gov/Portals/23/Documents/ISL%202024-01%20Use%20of%20Cloud%20Service%20Offerings%201-25-2024.pdf?ver=K_w2os9ma9TU1IBn1rE-Dg%3d%3d",
+    "https://www.dcsa.mil/Portals/128/Documents/about/err/DCSA%20Strategic%20Execution%20Plan.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/NISP-Tools-Resources/NISP-Resources/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/NISP-Tools-Resources/NISP-Resources/",
+      "redirect_chain": [],
+      "sha256": "e4c4a57ed471d5733a6f3b2bff9d77c59be1a37dbb6d0d69922535298c6f6a5e"
+    }
+  ]
+}

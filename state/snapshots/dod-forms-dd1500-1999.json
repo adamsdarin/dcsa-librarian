@@ -1,0 +1,41 @@
+{
+  "schema_version": 2,
+  "source_id": "dod-forms-dd1500-1999",
+  "scanned_at": "2026-12-02T15:13:28Z",
+  "documents": {
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/forms/dd/dd1848.pdf": {
+      "inferred_filename": "dd1848.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 06 Aug 2025 17:53:25 GMT",
+      "content_length": "40659",
+      "listing_key": "DD 1848",
+      "listing_fingerprint": "79f1f33768a1145631fdbe0bc4296758"
+    }
+  },
+  "document_urls": [
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/forms/dd/dd1848.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.esd.whs.mil/Directives/forms/dd1500_1999/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.esd.whs.mil/Directives/forms/dd1500_1999/",
+      "redirect_chain": [],
+      "sha256": "0fc086a43d33a2648b7b8a9844692998bbca2815dfaf7849e5cb50da20d1c3c2"
+    },
+    {
+      "url": "https://www.esd.whs.mil/Directives/forms/dd1500_1999/DD1848/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "43663",
+      "final_url": "https://www.esd.whs.mil/Directives/forms/dd1500_1999/DD1848/",
+      "redirect_chain": [],
+      "sha256": "f0aa1e2b5057a20f97bd3c19bdbca02db4300aca8eff2189be2f21fc9b60f55c"
+    }
+  ]
+}

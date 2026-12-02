@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "source_id": "opm-standard-forms",
+  "scanned_at": "2026-12-02T15:13:28Z",
+  "documents": {
+    "https://www.opm.gov/forms/pdf_fill/sf86.pdf": {
+      "inferred_filename": "sf86.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": "7984610",
+      "listing_key": "SF 86",
+      "listing_fingerprint": "58d20be3124b0be3a2f3b8fb080e1b6e"
+    }
+  },
+  "document_urls": [
+    "https://www.opm.gov/forms/pdf_fill/sf86.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.opm.gov/forms/standard-forms/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.opm.gov/forms/standard-forms/",
+      "redirect_chain": [],
+      "sha256": "2c907749159bf624a1613c7d8806fa178a5cbaa8fde7c09731df15f28b177ade"
+    }
+  ]
+}

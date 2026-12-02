@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "source_id": "dcsa-ncso",
+  "scanned_at": "2026-12-02T16:57:57Z",
+  "documents": {
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/DD2875_Industry%20SAAR.pdf": {
+      "inferred_filename": "DD2875_Industry SAAR.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 02 Feb 2024 15:32:45 GMT",
+      "content_length": "62927"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/NISP%20eMASS%20User%20Account%20Request%20Guide%203.0.pdf": {
+      "inferred_filename": "NISP eMASS User Account Request Guide 3.0.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 23 Oct 2026 12:11:16 GMT",
+      "content_length": "5740610"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/about/err/DCSA%20Strategic%20Execution%20Plan.pdf": {
+      "inferred_filename": "DCSA Strategic Execution Plan.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    }
+  },
+  "document_urls": [
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/DD2875_Industry%20SAAR.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/NISP%20eMASS%20User%20Account%20Request%20Guide%203.0.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/about/err/DCSA%20Strategic%20Execution%20Plan.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.dcsa.mil/Industrial-Security/NISP-Cybersecurity-Office-NCSO/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Industrial-Security/NISP-Cybersecurity-Office-NCSO/",
+      "redirect_chain": [],
+      "sha256": "772aca9f4f02468ffcaf561d4d6ec726e8cbcf5fa52ba51e30397aaacbb7fc6a"
+    }
+  ]
+}

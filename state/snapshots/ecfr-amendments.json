@@ -1,0 +1,91 @@
+{
+  "schema_version": 2,
+  "source_id": "ecfr-amendments",
+  "scanned_at": "2026-12-02T16:57:57Z",
+  "documents": {
+    "https://www.ecfr.gov/current/title-32/part-117": {
+      "inferred_filename": "part-117",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null,
+      "listing_key": "32 CFR 117",
+      "listing_fingerprint": "fa2e29eaae5bc54ebfde93a5d0d020f2"
+    },
+    "https://www.ecfr.gov/current/title-32/part-2001": {
+      "inferred_filename": "part-2001",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null,
+      "listing_key": "32 CFR 2001",
+      "listing_fingerprint": "a24730832357035cb8356190e6effdd3"
+    },
+    "https://www.ecfr.gov/current/title-32/part-2002": {
+      "inferred_filename": "part-2002",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null,
+      "listing_key": "32 CFR 2002",
+      "listing_fingerprint": "08c4084887ccc23951cf95a4aa209779"
+    },
+    "https://www.ecfr.gov/current/title-32/part-2004": {
+      "inferred_filename": "part-2004",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null,
+      "listing_key": "32 CFR 2004",
+      "listing_fingerprint": "9eea36ac72bad34ddc02d06a321f3171"
+    }
+  },
+  "document_urls": [
+    "https://www.ecfr.gov/current/title-32/part-117",
+    "https://www.ecfr.gov/current/title-32/part-2001",
+    "https://www.ecfr.gov/current/title-32/part-2002",
+    "https://www.ecfr.gov/current/title-32/part-2004"
+  ],
+  "pages": [
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json?part=117",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "14589",
+      "final_url": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json?part=117",
+      "redirect_chain": [],
+      "sha256": "c03d001f4efd7c7e082a844b977f1704ea72e001d905551c9a4f41cb9e6935d2"
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json?part=2001",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "13847",
+      "final_url": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json?part=2001",
+      "redirect_chain": [],
+      "sha256": "eae116fce6a2ae1d70dd91a8b0af80bc8bb75fc22ed6eeeb803bce8f0930c9e8"
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json?part=2002",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "7440",
+      "final_url": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json?part=2002",
+      "redirect_chain": [],
+      "sha256": "40c8491db803d873ce4e55d4c51a80b49df412338b774b6e70189ef5b5a3d503"
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json?part=2004",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "8719",
+      "final_url": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json?part=2004",
+      "redirect_chain": [],
+      "sha256": "f2d6877c683e2c9a0ee9bc10918e9a14fcd2a9bb1064c265b8751eadf93926b6"
+    }
+  ]
+}
