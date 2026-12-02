@@ -3,9 +3,7 @@ from datetime import datetime, timedelta, timezone
 import hashlib
 import json
 from pathlib import Path
-from zoneinfo import ZoneInfo
-
-from .schedule import expand_days, load_schedule, period_satisfied, period_key
+from .schedule import expand_days, load_schedule, local_zone, period_satisfied, period_key
 
 
 def last_due(job, now):
@@ -23,7 +21,7 @@ def last_due(job, now):
 
 def scan_status(schedule_path, registry_path, state_dir, library_root, now=None):
     schedule = load_schedule(schedule_path)
-    zone = timezone.utc if schedule.timezone_name == 'UTC' else ZoneInfo(schedule.timezone_name)
+    zone, _ = local_zone(schedule)
     now = now or datetime.now(timezone.utc)
     if now.tzinfo is None:
         raise ValueError('Status check time requires a timezone')

@@ -47,6 +47,7 @@ def build_parser() -> argparse.ArgumentParser:
     scan.add_argument("--source", action="append", dest="sources")
     scan.add_argument("--download", action="store_true", help="Download missing candidates into quarantine; never publishes")
     scan.add_argument("--download-match", help="With --download, fetch only documents whose URL, link text or filename contains this; the rest are still reported")
+    scan.add_argument("--backfill", action="store_true", help="Also offer documents a watch_from_baseline source listed before it was first scanned (a deliberate catch-up run)")
     scan.add_argument(
         "--verify-known",
         action=argparse.BooleanOptionalAction,
@@ -98,6 +99,16 @@ def build_parser() -> argparse.ArgumentParser:
     browser_import.add_argument("--capture", type=Path, required=True)
     browser_import.add_argument("--registry", type=Path, default=PROJECT_ROOT / "config" / "source_registry.json")
     browser_import.add_argument("--state-dir", type=Path, default=PROJECT_ROOT / "state")
+
+    exclude = commands.add_parser("exclude", help="Record a reviewed decision to keep a document out of the corpus; optionally remove its quarantined copy")
+    exclude.add_argument("--url", required=True, help="The document's official address, as discovery reported it")
+    exclude.add_argument("--reason", required=True, help="Why it is out of scope, in words a later reader can check")
+    exclude.add_argument("--decided-by", required=True, help="Who decided: the agent or person")
+    exclude.add_argument("--title")
+    exclude.add_argument("--source", dest="source_id", help="Source id from config/source_registry.json")
+    exclude.add_argument("--quarantined", type=Path, help="The quarantined copy to remove; its .intake.json must name the same URL")
+    exclude.add_argument("--exclusions", type=Path, default=PROJECT_ROOT / "config" / "catalog_exclusions.json")
+    exclude.add_argument("--quarantine-dir", type=Path, default=PROJECT_ROOT / "quarantine")
 
     doha = commands.add_parser("doha-provenance", help="Record official DOHA source URLs for library decisions from captured listing pages, and list listed decisions the library lacks")
     doha.add_argument("--library", type=Path, required=True)
@@ -151,6 +162,7 @@ def main(argv: list[str] | None = None) -> int:
             verify_known=args.verify_known,
             exclusions_path=args.exclusions.resolve() if args.exclusions else None,
             download_match=args.download_match,
+            backfill=args.backfill,
         )
         print(json.dumps(report, indent=2))
         return 1 if any(source["status"] == "error" for source in report["sources"]) else 0
@@ -209,6 +221,17 @@ def main(argv: list[str] | None = None) -> int:
             state_dir=args.state_dir.resolve(),
         )
         print(json.dumps(report, indent=2))
+        return 0
+    if args.command == "exclude":
+        from .exclusions import record_exclusion
+        try:
+            result = record_exclusion(args.exclusions.resolve(), args.url, args.reason, args.decided_by, title=args.title,
+                                      source_id=args.source_id, quarantined=args.quarantined,
+                                      quarantine_dir=args.quarantine_dir.resolve())
+        except ValueError as exc:
+            print(f"exclude refused, nothing changed: {exc}", file=sys.stderr)
+            return 2
+        print(json.dumps(result, indent=2))
         return 0
     if args.command == "doha-acquire":
         from .discovery import make_run_dir
