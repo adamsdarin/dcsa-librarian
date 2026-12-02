@@ -85,11 +85,19 @@
         "dcsa-ncso",
         "dcsa-personnel-vetting",
         "ecfr-amendments",
-        "federal-register-api"
+        "federal-register-api",
+        "ecfr-32-security",
+        "ecfr-5-vetting",
+        "ecfr-48-acquisition",
+        "ecfr-22-itar",
+        "ecfr-15-ear",
+        "federal-register-security-parts",
+        "federal-register-acquisition",
+        "federal-register-export"
       ],
       "once_per_period": null,
       "expect": null,
-      "rationale": "dcsa-niss-isls is not watch_from_baseline (it predates Policy Watch) and keeps its own behaviour. The NISP Tools page stays with the VOI watch and is not scanned twice. ISOO and the PAC PMO's Trusted Workforce page moved to their own jobs on 2026-12-01 (owner: one task per source, each cancelled on its own). Policy Watch (fso-policy-watch docs/REQUIREMENTS.md), added 2026-11-18. The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
+      "rationale": "Owner, 2026-12-02: the regulations Policy watch follows now also include 32 CFR 155, 170 and 236, 5 CFR 731, 732 and 1400, the FAR and DFARS safeguarding subparts and clauses, every ITAR and EAR part, and every proposed FAR and DFARS rule; each addition is a source of its own so that its first scan records a baseline. dcsa-niss-isls is watch_from_baseline since its repoint on 2026-12-02. The NISP Tools page stays with the VOI watch and is not scanned twice. ISOO and the PAC PMO's Trusted Workforce page moved to their own jobs on 2026-12-01 (owner: one task per source, each cancelled on its own). Policy Watch (fso-policy-watch docs/REQUIREMENTS.md), added 2026-11-18. The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
     },
     {
       "id": "policy-watch-isoo",

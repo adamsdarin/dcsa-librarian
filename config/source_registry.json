@@ -275,6 +275,126 @@
       "note": "Each result's official PDF on govinfo.gov is the document. Fixed 2026-11-18: the old query named an agency the Federal Register does not have (defense-counterintelligence-and-security-agency) and got HTTP 400. Phrase and agency searches return unrelated notices, so they carry the oversight scope and their results are triaged (REQUIREMENTS.md R6-R11); the CFR-part searches need no filter."
     },
     {
+      "id": "ecfr-32-security",
+      "enabled": true,
+      "kind": "ecfr_versions",
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json",
+      "allowed_domains": ["ecfr.gov"],
+      "title": 32,
+      "parts": ["155", "170", "236"],
+      "acquire": false,
+      "authority_hint": "controlling_regulation",
+      "note": "Owner, 2026-12-02 (Policy watch: more security parts). 32 CFR Part 155 (Defense Industrial Personnel Security Clearance Program, the DOHA process), Part 170 (CMMC Program) and Part 236 (DoD's Defense Industrial Base cybersecurity activities). Detection only, as ecfr-amendments; the text of an amendment comes from federal-register-security-parts. A source of its own, not added to ecfr-amendments, so that its first scan records a baseline instead of reporting every part as new."
+    },
+    {
+      "id": "ecfr-5-vetting",
+      "enabled": true,
+      "kind": "ecfr_versions",
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-5.json",
+      "allowed_domains": ["ecfr.gov"],
+      "title": 5,
+      "parts": ["731", "732", "1400"],
+      "acquire": false,
+      "authority_hint": "controlling_regulation",
+      "note": "Owner, 2026-12-02 (Policy watch: more security parts). 5 CFR Part 731 (suitability and fitness), Part 732 (national security positions) and Part 1400 (designation of national security positions). Detection only; amendment text from federal-register-security-parts."
+    },
+    {
+      "id": "ecfr-48-acquisition",
+      "enabled": true,
+      "kind": "ecfr_versions",
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-48.json",
+      "allowed_domains": ["ecfr.gov"],
+      "title": 48,
+      "subparts": ["4.4", "204.73", "204.75"],
+      "sections": ["52.204-2", "52.204-21", "252.204-7012", "252.204-7019", "252.204-7020", "252.204-7021"],
+      "acquire": false,
+      "authority_hint": "controlling_regulation",
+      "note": "Owner, 2026-12-02 (Policy watch: acquisition clauses). FAR Subpart 4.4 (safeguarding classified information within industry), DFARS Subparts 204.73 (safeguarding covered defense information) and 204.75 (CMMC), and the clauses FAR 52.204-2 (security requirements), 52.204-21 (basic safeguarding), DFARS 252.204-7012 (safeguarding covered defense information and cyber incident reporting), -7019 and -7020 (NIST SP 800-171 assessments) and -7021 (CMMC). Watched by subpart and section, not by part: FAR Part 52 alone had 1,000 section versions on 2026-12-02, so a whole-part watch would report every unrelated clause change. Detection only; amendment text from federal-register-acquisition."
+    },
+    {
+      "id": "ecfr-22-itar",
+      "enabled": true,
+      "kind": "ecfr_versions",
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-22.json",
+      "allowed_domains": ["ecfr.gov"],
+      "title": 22,
+      "parts": ["120", "121", "122", "123", "124", "125", "126", "127", "128", "129", "130"],
+      "acquire": false,
+      "authority_hint": "controlling_regulation",
+      "note": "Owner, 2026-12-02 (Policy watch: export control, all ITAR parts). The International Traffic in Arms Regulations, 22 CFR Parts 120 to 130, every part eCFR holds. Detection only; amendment text from federal-register-export."
+    },
+    {
+      "id": "ecfr-15-ear",
+      "enabled": true,
+      "kind": "ecfr_versions",
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-15.json",
+      "allowed_domains": ["ecfr.gov"],
+      "title": 15,
+      "parts": ["730", "732", "734", "736", "738", "740", "742", "743", "744", "745", "746", "748", "750", "754", "756", "758", "760", "762", "764", "766", "768", "770", "772", "774"],
+      "acquire": false,
+      "authority_hint": "controlling_regulation",
+      "note": "Owner, 2026-12-02 (Policy watch: export control, all EAR parts, knowing it changes often: 11 of these parts were amended in November 2026). The Export Administration Regulations, the 24 parts eCFR holds between 15 CFR 730 and 774. Detection only; amendment text from federal-register-export."
+    },
+    {
+      "id": "federal-register-security-parts",
+      "enabled": true,
+      "kind": "federal_register",
+      "url": "https://www.federalregister.gov/api/v1/documents.json",
+      "allowed_domains": ["federalregister.gov", "govinfo.gov"],
+      "watch_from_baseline": true,
+      "verify_known": false,
+      "verify_known_note": "Owner-approved build, 2026-12-02. A Federal Register document never changes once published, so probing each listed rule for an in-place revision every scan is pure cost (about 360 HEAD requests a run); a new rule still surfaces as a new URL. Same reasoning as the DOHA sources.",
+      "authority_hint": "federal_register_notice",
+      "queries": [
+        {"label": "Rules and proposed rules amending 32 CFR Part 155 (industrial personnel security clearances)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=155&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Rules and proposed rules amending 32 CFR Part 170 (CMMC)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=170&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Rules and proposed rules amending 32 CFR Part 236 (DIB cybersecurity)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=236&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Rules and proposed rules amending 5 CFR Parts 731 and 732 (suitability; national security positions)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=5&conditions%5Bcfr%5D%5Bpart%5D=731-732&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Rules and proposed rules amending 5 CFR Part 1400 (designation of national security positions)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=5&conditions%5Bcfr%5D%5Bpart%5D=1400&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"}
+      ],
+      "note": "Owner, 2026-12-02 (Policy watch: more security parts). The final rules that carry the text of amendments ecfr-32-security and ecfr-5-vetting detect, and the proposed rules before them. A source of its own, not added to federal-register-api, so that its first scan records the existing rules as a baseline instead of reporting up to 50 per query as new."
+    },
+    {
+      "id": "federal-register-acquisition",
+      "enabled": true,
+      "kind": "federal_register",
+      "url": "https://www.federalregister.gov/api/v1/documents.json",
+      "allowed_domains": ["federalregister.gov", "govinfo.gov"],
+      "watch_from_baseline": true,
+      "verify_known": false,
+      "verify_known_note": "Owner-approved build, 2026-12-02. A Federal Register document never changes once published, so probing each listed rule for an in-place revision every scan is pure cost (about 360 HEAD requests a run); a new rule still surfaces as a new URL. Same reasoning as the DOHA sources.",
+      "authority_hint": "federal_register_notice",
+      "queries": [
+        {"label": "Every proposed FAR rule (48 CFR Parts 1 to 53)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Bcfr%5D%5Bpart%5D=1-53&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Every proposed DFARS rule (48 CFR Parts 201 to 253)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Bcfr%5D%5Bpart%5D=201-253&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Final rules amending FAR Part 4 (Subpart 4.4)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Bcfr%5D%5Bpart%5D=4&conditions%5Btype%5D%5B%5D=RULE"},
+        {"label": "Final rules amending DFARS Part 204 (Subparts 204.73 and 204.75)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Bcfr%5D%5Bpart%5D=204&conditions%5Btype%5D%5B%5D=RULE"},
+        {"label": "Final rules naming FAR 52.204-2", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%2252.204-2%22&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Btype%5D%5B%5D=RULE"},
+        {"label": "Final rules naming FAR 52.204-21", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%2252.204-21%22&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Btype%5D%5B%5D=RULE"},
+        {"label": "Final rules naming DFARS 252.204-7012", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22252.204-7012%22&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Btype%5D%5B%5D=RULE"},
+        {"label": "Final rules naming DFARS 252.204-7019", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22252.204-7019%22&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Btype%5D%5B%5D=RULE"},
+        {"label": "Final rules naming DFARS 252.204-7020", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22252.204-7020%22&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Btype%5D%5B%5D=RULE"},
+        {"label": "Final rules naming DFARS 252.204-7021", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22252.204-7021%22&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Btype%5D%5B%5D=RULE"}
+      ],
+      "note": "Owner, 2026-12-02: every proposed FAR and DFARS rule, whatever its subject (\"FAR and DFARS, every one\"; about 20 FAR and 8 DFARS proposed rules were published from 2025 to 2026-12-02), and the final rules for the subparts and clauses ecfr-48-acquisition watches. Not triaged. A CFR part range (1-53, 201-253) is how the Federal Register API takes FAR Chapter 1 and DFARS Chapter 2; checked 2026-12-02."
+    },
+    {
+      "id": "federal-register-export",
+      "enabled": true,
+      "kind": "federal_register",
+      "url": "https://www.federalregister.gov/api/v1/documents.json",
+      "allowed_domains": ["federalregister.gov", "govinfo.gov"],
+      "watch_from_baseline": true,
+      "verify_known": false,
+      "verify_known_note": "Owner-approved build, 2026-12-02. A Federal Register document never changes once published, so probing each listed rule for an in-place revision every scan is pure cost (about 360 HEAD requests a run); a new rule still surfaces as a new URL. Same reasoning as the DOHA sources.",
+      "authority_hint": "federal_register_notice",
+      "queries": [
+        {"label": "Rules and proposed rules amending the ITAR (22 CFR Parts 120 to 130)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=22&conditions%5Bcfr%5D%5Bpart%5D=120-130&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Rules and proposed rules amending the EAR (15 CFR Parts 730 to 774)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=15&conditions%5Bcfr%5D%5Bpart%5D=730-774&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"}
+      ],
+      "note": "Owner, 2026-12-02 (Policy watch: export control, all ITAR and EAR parts). The rules that carry the text of amendments ecfr-22-itar and ecfr-15-ear detect, and the proposed rules before them. The part range keeps out the State Department's and Commerce's unrelated rules (checked 2026-12-02: the ITAR range returned ITAR parts only)."
+    },
+    {
       "id": "dcsa-ncso",
       "enabled": true,
       "url": "https://www.dcsa.mil/Industrial-Security/NISP-Cybersecurity-Office-NCSO/",
@@ -289,14 +409,14 @@
     {
       "id": "dcsa-personnel-vetting",
       "enabled": true,
-      "url": "https://www.dcsa.mil/Background-Investigations/",
+      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/",
       "allowed_domains": ["dcsa.mil"],
       "crawl_path_prefix": "/Background-Investigations/",
       "max_depth": 1,
       "max_pages": 40,
       "watch_from_baseline": true,
       "authority_hint": "dcsa_official_guidance_or_tool",
-      "note": "DCSA personnel vetting: NBIS, eApp, continuous vetting and adjudications. The section page itself links almost no documents; they are on its subpages. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18. Repointed 2026-12-02 (owner) from /Personnel-Vetting/, which DCSA's 2026-11-30 redesign retired (404), to /Background-Investigations/; checked with preflight: 33 pages, 28 documents (eApp and SF-86 guides, FINs, PIPS forms)."
+      "note": "DCSA personnel vetting: NBIS, eApp, continuous vetting and adjudications. The section page itself links almost no documents; they are on its subpages. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18. Repointed 2026-12-02 (owner) from /Personnel-Vetting/, which DCSA's 2026-11-30 redesign retired (404), to /Background-Investigations/; checked with preflight: 33 pages, 28 documents (eApp and SF-86 guides, FINs, PIPS forms). Moved later on 2026-12-02 to start at the Security & HR Professionals hub: the section page /Background-Investigations/ itself began answering 404 (in a browser too) while its child pages, still linked from the dcsa.mil home page, loaded; the crawl prefix keeps the whole section in scope. The same afternoon dcsa.mil also answered 404 to the Librarian (not to a browser) for that hub, after many scans that day: check the next scheduled run before concluding the page is gone."
     },
     {
       "id": "isoo-nisppac",
