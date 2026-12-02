@@ -88,11 +88,13 @@
     {
       "id": "dcsa-niss-isls",
       "enabled": true,
-      "url": "https://www.dcsa.mil/Systems-Applications/National-Industrial-Security-System-NISS/",
-      "allowed_domains": ["dcsa.mil"],
+      "url": "https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/NISP-Tools-Resources/NISP-Resources/",
+      "allowed_domains": ["dcsa.mil", "open.defense.gov"],
       "max_depth": 0,
       "max_pages": 1,
-      "authority_hint": "dcsa_industrial_security_letter"
+      "watch_from_baseline": true,
+      "authority_hint": "dcsa_industrial_security_letter",
+      "note": "Repointed 2026-12-02 (owner): DCSA's 2026-11-30 redesign retired the old NISS page (404); the ISLs are now listed on NISP Resources, under the NISP Tools hub. The VOI watch's dcsa-nisp-tools also reads this page but downloads only the VOI it expects, so Policy watch (job policy-watch-nisp) owns the ISLs. That page links most of its PDFs, ISL 2026-01, 2024-02 and 2021-02 among them, on dcsa.dod.afpims.mil, which is inaccessible (Python does not trust its DoD certificate, and the owner found the files fail even on a machine with DoD certificates, 2026-12-02); owner: skip them, so that host is deliberately not an allowed domain and its links are ignored. Consequence: an ISL linked only there is not noticed until DCSA links a reachable copy. ISL 2024-01 is linked on open.defense.gov and still read. Before the redesign the ISL files were under https://www.dcsa.mil/Portals/91/Documents/CTP/tools/, and those addresses still served the PDFs on 2026-12-02. watch_from_baseline added with the repoint so the first scan of the new page records a baseline instead of quarantining every listed document."
     },
     {
       "id": "dcsa-cui-resources",
@@ -247,6 +249,8 @@
       "document_path_patterns": ["^/download/\\d+/"],
       "scope": "ncsc-vetting",
       "watch_from_baseline": true,
+      "verify_known": false,
+      "verify_known_note": "Owner, 2026-12-02. odni.gov answers a HEAD on its /download/<id>/ links with no ETag, Last-Modified or Content-Length, so a listed document could never be compared and every run after the baseline reported this source incomplete. The page is still read on every run: a new or removed document is caught, and the link's ?tmstv= token appears to change when a file is re-uploaded (not confirmed), which would show as a new URL. A file replaced under an unchanged address is not caught.",
       "authority_hint": "ncsc_guidance",
       "note": "NCSC publications; only insider threat and personnel security material is in scope. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
     },
@@ -285,14 +289,14 @@
     {
       "id": "dcsa-personnel-vetting",
       "enabled": true,
-      "url": "https://www.dcsa.mil/Personnel-Vetting/",
+      "url": "https://www.dcsa.mil/Background-Investigations/",
       "allowed_domains": ["dcsa.mil"],
-      "crawl_path_prefix": "/Personnel-Vetting/",
+      "crawl_path_prefix": "/Background-Investigations/",
       "max_depth": 1,
       "max_pages": 40,
       "watch_from_baseline": true,
       "authority_hint": "dcsa_official_guidance_or_tool",
-      "note": "DCSA personnel vetting: NBIS, eApp, continuous vetting and adjudications. The section page itself links almost no documents; they are on its subpages. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+      "note": "DCSA personnel vetting: NBIS, eApp, continuous vetting and adjudications. The section page itself links almost no documents; they are on its subpages. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18. Repointed 2026-12-02 (owner) from /Personnel-Vetting/, which DCSA's 2026-11-30 redesign retired (404), to /Background-Investigations/; checked with preflight: 33 pages, 28 documents (eApp and SF-86 guides, FINs, PIPS forms)."
     },
     {
       "id": "isoo-nisppac",

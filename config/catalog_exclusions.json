@@ -7,6 +7,13 @@
       "reason": "Agency strategy document, not FSO practice material. Reached from the FCL section only because document links are collected from anywhere on an allowed domain, not just under the source's crawl_path_prefix. Kept as catalog metadata under the same rule that keeps course launchers and third-party links out of the corpus.",
       "decided_at": "2026-09-13",
       "decided_by": "library owner"
+    },
+    {
+      "url": "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/FINs/FY09/fin-9-06.pdf",
+      "reason": "Dead link on DCSA's Background Investigations pages: HTTP 404 on 2026-12-02",
+      "decided_at": "2026-12-02",
+      "decided_by": "owner, in chat 2026-12-02",
+      "source_id": "dcsa-personnel-vetting"
     }
   ]
 }
