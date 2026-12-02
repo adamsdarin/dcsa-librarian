@@ -696,28 +696,39 @@ def _crawl_federal_register(source: dict[str, Any], fetcher: Fetcher, stats: dic
 
 
 def _crawl_ecfr_versions(source: dict[str, Any], fetcher: Fetcher) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
-    """The newest amendment date of each watched CFR part, from the eCFR versioner API.
+    """The newest amendment date of each watched CFR part, subpart or section, from
+    the eCFR versioner API.
 
     Detection only: eCFR's robots.txt disallows its full-text API, so the text of
     an amendment is acquired from the Federal Register source (the final rule)
-    rather than from eCFR. One stable record per part; a later amendment date
-    changes its listing fingerprint and marks it changed.
+    rather than from eCFR. One stable record per unit; a later amendment date
+    changes its listing fingerprint and marks it changed. A whole part suits a
+    part such as 32 CFR 117; a subpart or a single section suits a unit inside a
+    part that changes for other reasons all the time, such as one clause of FAR
+    Part 52 ("subparts": ["4.4"], "sections": ["52.204-21"]).
     """
     title = int(source["title"])
     documents: list[dict[str, Any]] = []
     pages: list[dict[str, Any]] = []
-    for part in source.get("parts") or []:
-        url = canonicalize_url(f"https://www.ecfr.gov/api/versioner/v1/versions/title-{title}.json?part={part}")
+    watched = [("part", str(p)) for p in source.get("parts") or []]
+    watched += [("subpart", str(s)) for s in source.get("subparts") or []]
+    watched += [("section", str(s)) for s in source.get("sections") or []]
+    for level, unit in watched:
+        url = canonicalize_url(f"https://www.ecfr.gov/api/versioner/v1/versions/title-{title}.json?{level}={unit}")
         data, metadata = fetcher.get(url, accept="application/json")
         pages.append(_page_record(url, data, metadata))
         payload = json.loads(data.decode("utf-8"))
+        # "32 CFR Part 117", "48 CFR Subpart 4.4", "48 CFR 52.204-21"
+        citation = f"{title} CFR " + {"part": f"Part {unit}", "subpart": f"Subpart {unit}", "section": unit}[level]
         latest = ecfr_latest_amendment(payload)
         if not latest:
-            raise ValueError(f"{url} reported no amendment dates for {title} CFR Part {part}")
-        reader_url = canonicalize_url(f"https://www.ecfr.gov/current/title-{title}/part-{part}")
-        listing = {"citation": f"{title} CFR Part {part}", "latest_amendment_date": latest,
+            raise ValueError(f"{url} reported no amendment dates for {citation}")
+        reader_url = canonicalize_url(f"https://www.ecfr.gov/current/title-{title}/{level}-{unit}")
+        listing = {"citation": citation, "latest_amendment_date": latest,
                    "section_versions": len(payload.get("content_versions") or []), "url": reader_url}
-        documents.append({"url": reader_url, "text": f"{title} CFR Part {part}", "listing_key": f"{title} CFR {part}", "listing": listing})
+        # A part keeps the key it has always had, so existing snapshots still match.
+        key = f"{title} CFR {unit}" if level != "subpart" else f"{title} CFR Subpart {unit}"
+        documents.append({"url": reader_url, "text": citation, "listing_key": key, "listing": listing})
     return documents, pages
 
 

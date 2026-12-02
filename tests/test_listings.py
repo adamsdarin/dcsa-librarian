@@ -247,6 +247,34 @@ class DetectOnlyAndBrowserOnlyTests(unittest.TestCase):
             self.assertEqual(FakeFetcher.heads, [])
             self.assertEqual(set(FakeFetcher.requests), {self.VERSIONS}, "only the versions API, which robots.txt allows")
 
+    def test_ecfr_watches_a_subpart_and_a_single_section_on_their_own(self) -> None:
+        # FAR Part 52 changes for unrelated clauses all the time, so one clause is
+        # watched by itself; a subpart likewise.
+        source = {"id": "ecfr48", "kind": "ecfr_versions", "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-48.json",
+                  "allowed_domains": ["ecfr.gov"], "title": 48, "subparts": ["4.4"], "sections": ["52.204-21"], "acquire": False}
+        subpart = "https://www.ecfr.gov/api/versioner/v1/versions/title-48.json?subpart=4.4"
+        section = "https://www.ecfr.gov/api/versioner/v1/versions/title-48.json?section=52.204-21"
+
+        def versions(date: str) -> tuple[bytes, str]:
+            return json.dumps({"content_versions": [{"amendment_date": date}]}).encode(), "application/json"
+
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            library, registry = write_world(root, [source])
+            with patch("library_custodian.discovery.Fetcher", FakeFetcher):
+                FakeFetcher.pages = {subpart: versions("2022-08-10"), section: versions("2021-12-06")}
+                first = discover(library, registry, root / "state", root / "quarantine", download=True)
+                FakeFetcher.pages = {subpart: versions("2022-08-10"), section: versions("2027-02-01")}
+                second = discover(library, registry, root / "state", root / "quarantine", download=True)
+        self.assertEqual(first["candidates"], [])
+        self.assertEqual(first["sources"][0]["documents_seen"], 2)
+        [candidate] = second["candidates"]
+        self.assertEqual(candidate["listing"]["citation"], "48 CFR 52.204-21")
+        self.assertEqual(candidate["listing"]["latest_amendment_date"], "2027-02-01")
+        self.assertEqual(candidate["listing"]["url"], "https://www.ecfr.gov/current/title-48/section-52.204-21")
+        self.assertEqual(second["counts"]["downloaded_to_quarantine"], 0)
+        self.assertEqual(set(FakeFetcher.requests), {subpart, section}, "only the versions API, one request per unit")
+
     def test_a_browser_only_source_is_listed_and_not_reported_as_scanned(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
