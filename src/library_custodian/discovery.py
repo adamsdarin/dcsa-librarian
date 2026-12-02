@@ -1090,7 +1090,13 @@ def discover(
                     if item.status == "excluded_from_scope"
                 ],
                 "intake_packages": intake_packages,
-                "unverified_documents": sorted(item.url for item in source_items if item.change_signal == "unverified"),
+                # A document never probed by design (a recorded exclusion, or one
+                # watched through its listing only) cannot be verified; listing it
+                # here would fail the source on every scan after its baseline.
+                "unverified_documents": sorted(
+                    item.url for item in source_items
+                    if item.change_signal == "unverified" and item.status not in {"excluded_from_scope", "detect_only"}
+                ),
                 "verification_errors": verification_errors,
             })
         except Exception as exc:  # a failed source must not abort or publish anything

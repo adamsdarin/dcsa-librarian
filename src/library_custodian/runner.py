@@ -84,6 +84,14 @@ def render_text_summary(summary: dict[str, Any], code: int) -> str:
             "!! later poll can still succeed.",
         ]
 
+    if summary.get("sources_not_probed"):
+        lines += [
+            "",
+            "Listing only (known files not probed, by registry decision): " + ", ".join(summary["sources_not_probed"]),
+            "New and removed documents on their listings are caught; a file replaced",
+            "under the same address is not.",
+        ]
+
     for heading, key in (
         ("CHANGED SINCE LAST SCAN", "changed"),
         ("NEW SINCE LAST SCAN", "new_urls"),
@@ -284,8 +292,18 @@ def run_scheduled_job(
     )
 
     findings = _findings(report)
+    # A source the registry opts out of probing ("verify_known": false, or a
+    # detection-only source) leaves its known documents unverified by design: its
+    # listing is still read, so a new or removed document still surfaces, but a
+    # file replaced under the same address does not. That is the registry's
+    # decision, not a failed scan, so it is named in the summary (never read as
+    # "every file unchanged") instead of failing every run. Unverified documents
+    # still fail a source that was meant to be probed.
+    not_probed = [source["source_id"] for source in report["sources"] if source.get("status") == "ok"
+                  and source.get("known_documents_verified") is False and source.get("unverified_documents")]
     errored = [source["source_id"] for source in report["sources"] if source.get("status") != "ok"
-               or source.get('verification_errors') or source.get('unverified_documents')
+               or source.get('verification_errors')
+               or (source.get('unverified_documents') and source["source_id"] not in not_probed)
                or not source.get('pages_scanned') or not source.get('documents_seen')]
     has_findings = any(findings.values())
 
@@ -311,6 +329,8 @@ def run_scheduled_job(
         "run_id": report["run_id"],
         "sources_scanned": [source["source_id"] for source in report["sources"]],
         "sources_errored": errored,
+        # listing read, known files not probed by registry decision (see above)
+        "sources_not_probed": not_probed,
         "manifest_checked": report["manifest_checked"],
         "findings": findings,
         "expected": job.expect,
