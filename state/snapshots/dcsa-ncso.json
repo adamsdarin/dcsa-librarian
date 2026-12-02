@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dcsa-ncso",
-  "scanned_at": "2026-12-02T16:57:57Z",
+  "scanned_at": "2026-12-02T18:24:18Z",
   "documents": {
     "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/DD2875_Industry%20SAAR.pdf": {
       "inferred_filename": "DD2875_Industry SAAR.pdf",
@@ -39,7 +39,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Industrial-Security/NISP-Cybersecurity-Office-NCSO/",
       "redirect_chain": [],
-      "sha256": "772aca9f4f02468ffcaf561d4d6ec726e8cbcf5fa52ba51e30397aaacbb7fc6a"
+      "sha256": "f9e39ee8cd2703627518160586f9df556edd3dcdb1fb1ec1e7a142b47c3aaaaa"
     }
   ]
 }
