@@ -1,0 +1,93 @@
+{
+  "schema_version": 2,
+  "source_id": "cdse-job-aids-cybersecurity",
+  "scanned_at": "2026-12-04T20:09:49Z",
+  "documents": {
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/CybersecurityFramework.pdf": {
+      "inferred_filename": "CybersecurityFramework.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 22 Oct 2026 10:24:17 GMT",
+      "content_length": "13661986"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/CDSE_POAM_Final_Job_Aid.pdf": {
+      "inferred_filename": "CDSE_POAM_Final_Job_Aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 04 Jun 2026 14:38:36 GMT",
+      "content_length": "2338561"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/Artificial-Intelligence-Job-Aid.pdf": {
+      "inferred_filename": "Artificial-Intelligence-Job-Aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 04 Feb 2026 17:29:04 GMT",
+      "content_length": "810478"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/Assured_File_Transfer.pdf": {
+      "inferred_filename": "Assured_File_Transfer.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 08 Jan 2026 13:17:21 GMT",
+      "content_length": "783429"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/CSS0081-sample-incident-handling-checklist.pdf": {
+      "inferred_filename": "CSS0081-sample-incident-handling-checklist.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 05 Dec 2025 16:42:04 GMT",
+      "content_length": "293858"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/TR_Enhanced_Controls.pdf": {
+      "inferred_filename": "TR_Enhanced_Controls.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 07 Aug 2025 13:16:53 GMT",
+      "content_length": "739695"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/Identifying-Phishing-Smartcard.pdf": {
+      "inferred_filename": "Identifying-Phishing-Smartcard.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 30 Jul 2025 13:51:04 GMT",
+      "content_length": "1217424"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/CDSE_SCAP_Job-Aid.pdf": {
+      "inferred_filename": "CDSE_SCAP_Job-Aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 09 Jun 2025 10:39:50 GMT",
+      "content_length": "1852371"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/Social-Media-Safety-Smart-Card.pdf": {
+      "inferred_filename": "Social-Media-Safety-Smart-Card.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 30 Jul 2025 13:51:03 GMT",
+      "content_length": "199754"
+    }
+  },
+  "document_urls": [
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/Artificial-Intelligence-Job-Aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/Assured_File_Transfer.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/CDSE_POAM_Final_Job_Aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/CDSE_SCAP_Job-Aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/CSS0081-sample-incident-handling-checklist.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/CybersecurityFramework.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/Identifying-Phishing-Smartcard.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/Social-Media-Safety-Smart-Card.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/TR_Enhanced_Controls.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.cdse.edu/Training/Job-Aids/Cybersecurity-Job-Aids/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "43655",
+      "final_url": "https://www.cdse.edu/Training/Job-Aids/Cybersecurity-Job-Aids/",
+      "redirect_chain": [],
+      "sha256": "e3895b5cc2563dc5e132abdee7798a81c539a9530b36a0fb4dc1e277512fcb79"
+    }
+  ]
+}

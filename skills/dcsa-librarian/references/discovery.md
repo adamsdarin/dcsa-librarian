@@ -58,7 +58,12 @@ What is new in the registry, all handled in `src/library_custodian/listings.py` 
 - **`scope`.** Series, watchlist numbers, title terms and exclusions, named once under
   the registry's top-level `scopes`. Out-of-scope documents are counted (`out_of_scope`,
   with examples) and never downloaded or snapshotted. A feed is filtered on title and
-  summary before any report page is requested.
+  summary before any report page is requested. Two more exclusions (R39, 2026-12-04):
+  `extensions` (`[".pdf"]`) keeps only documents whose address ends in one of those file
+  types, for pages that link Word and Excel files under titles that do not say so (not
+  applied to feeds or forms tables); `exclude_scope` names another scope and leaves to it
+  every document it covers, so two sources reading one listing (`dod-security` and
+  `dod-cyber`) never report the same document twice.
 - **`watch_from_baseline`.** The first scan of such a source only records what it lists
   (`listed_before_watch` in the counts). Later scans report and download only what
   appears or changes. `discover --backfill` offers the earlier documents too; a back-fill

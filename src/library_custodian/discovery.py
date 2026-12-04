@@ -534,14 +534,21 @@ SOURCE_KINDS = ("links", "issuance_table", "rss", "federal_register", "ecfr_vers
 
 def resolve_scopes(source: dict[str, Any], registry: dict[str, Any]) -> dict[str, Any]:
     """A copy of a source whose named scopes ("scope": "dod-security") are filled
-    in from the registry's top-level `scopes`, so several sources share one list."""
+    in from the registry's top-level `scopes`, so several sources share one list.
+    A scope's own ``exclude_scope`` names another scope the same way; it is filled
+    in on a copy, so the registry is never changed."""
     scopes = registry.get("scopes") or {}
 
     def lookup(value: Any) -> Any:
         if isinstance(value, str):
             if value not in scopes:
                 raise KeyError(f"source {source.get('id')!r} names scope {value!r}, which the registry does not define")
-            return scopes[value]
+            value = scopes[value]
+        if isinstance(value, dict) and isinstance(value.get("exclude_scope"), str):
+            other = value["exclude_scope"]
+            if other not in scopes:
+                raise KeyError(f"source {source.get('id')!r} excludes scope {other!r}, which the registry does not define")
+            value = {**value, "exclude_scope": scopes[other]}
         return value
 
     resolved = dict(source)
@@ -588,7 +595,8 @@ def _in_scope(scope: dict[str, Any] | None, documents: list[dict[str, Any]], sta
         return documents
     kept = []
     for document in documents:
-        if scope_decision(scope, document.get("scope_text") or document.get("text", ""), document.get("number"), document.get("form")):
+        if scope_decision(scope, document.get("scope_text") or document.get("text", ""), document.get("number"), document.get("form"),
+                          url=document.get("url")):
             _count_out_of_scope(stats, document.get("text", ""))
             continue
         kept.append(document)

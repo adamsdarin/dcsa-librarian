@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "source_id": "ecfr-48-far-overhaul",
+  "scanned_at": "2026-12-04T20:03:49Z",
+  "documents": {
+    "https://www.ecfr.gov/current/title-48/part-40": {
+      "inferred_filename": "part-40",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null,
+      "listing_key": "48 CFR 40",
+      "listing_fingerprint": "d17790529d325b24362ff8c587055c13"
+    }
+  },
+  "document_urls": [
+    "https://www.ecfr.gov/current/title-48/part-40"
+  ],
+  "pages": [
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-48.json?part=40",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "3020",
+      "final_url": "https://www.ecfr.gov/api/versioner/v1/versions/title-48.json?part=40",
+      "redirect_chain": [],
+      "sha256": "2f76ce20efd3e6694b99572deb887524f7b7393470c51d2338738bb9073e171f"
+    }
+  ]
+}

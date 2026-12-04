@@ -14,6 +14,13 @@
       "decided_at": "2026-12-02",
       "decided_by": "owner, in chat 2026-12-02",
       "source_id": "dcsa-personnel-vetting"
+    },
+    {
+      "url": "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-threat-implem-guide-critical-man-job-aid.pdf",
+      "reason": "Dead link, not a scope decision: CDSE's Insider Threat Job Aids page links this job aid, but the address returned HTTP 404 on 2026-12-04 while the page's other 53 job aids answered. The library already holds the file by name with no address on record, so every scan tries to fetch it and fails the whole source. Recorded here only to stop that; remove this entry when CDSE fixes the link (a fix under a new address is reported as new on its own).",
+      "decided_at": "2026-12-04",
+      "decided_by": "Claude (Policy Watch R39 setup)",
+      "source_id": "cdse-job-aids-insider-threat"
     }
   ]
 }

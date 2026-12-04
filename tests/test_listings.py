@@ -104,6 +104,29 @@ class ScopeTests(unittest.TestCase):
         with self.assertRaises(KeyError):
             resolve_scopes({"id": "x", "scope": "missing"}, registry)
 
+    # Policy Watch R39 (2026-12-04): file types, and one source leaving another's documents to it
+    def test_extensions_keep_only_those_file_types_when_the_address_is_known(self) -> None:
+        scope = {"terms": ["Part 204"], "extensions": [".pdf"]}
+        self.assertIsNone(scope_decision(scope, "Overhaul Part 204", url="https://x.mil/d/Part204.PDF?ver=1"))
+        self.assertEqual(scope_decision(scope, "Overhaul Part 204", url="https://x.mil/d/Part204.docx"), "excluded_extension")
+        self.assertEqual(scope_decision(scope, "Overhaul Part 204", url="https://x.mil/d/part-204"), "excluded_extension")
+        self.assertIsNone(scope_decision(scope, "Overhaul Part 204"))  # a caller with no address (rss, forms) is not filtered
+
+    def test_exclude_scope_leaves_its_documents_to_the_other_scope(self) -> None:
+        security = {"series": ["5200", "5205"]}
+        cyber = {"numbers": ["DoDI 8510.01"], "terms": ["cybersecurity"], "exclude_scope": security}
+        self.assertIsNone(scope_decision(cyber, "Risk Management Framework", "DoDI 8510.01"))
+        self.assertEqual(scope_decision(cyber, "DoD Supply Chain Risk Management and cybersecurity", "DoDI 5205.13"), "covered_by_other_scope")
+        self.assertEqual(scope_decision(cyber, "Force Health Protection", "DoDI 6200.04"), "out_of_scope")
+
+    def test_exclude_scope_resolves_by_name_without_changing_the_registry(self) -> None:
+        registry = {"scopes": {"security": {"series": ["5200"]}, "cyber": {"terms": ["cybersecurity"], "exclude_scope": "security"}}}
+        resolved = resolve_scopes({"id": "x", "scope": "cyber"}, registry)
+        self.assertEqual(resolved["scope"]["exclude_scope"], {"series": ["5200"]})
+        self.assertEqual(registry["scopes"]["cyber"]["exclude_scope"], "security")
+        with self.assertRaises(KeyError):
+            resolve_scopes({"id": "x", "scope": {"exclude_scope": "missing"}}, registry)
+
 
 class FeedAndApiTests(unittest.TestCase):
     def test_rss_items(self) -> None:

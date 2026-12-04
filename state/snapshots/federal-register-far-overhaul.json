@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "source_id": "federal-register-far-overhaul",
+  "scanned_at": "2026-12-04T20:03:49Z",
+  "documents": {
+    "https://www.govinfo.gov/content/pkg/FR-2024-12-30/pdf/2024-30937.pdf": {
+      "inferred_filename": "2024-30937.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null,
+      "listing_key": "FR 2024-30937",
+      "listing_fingerprint": "668b20647d6534d9bbc71a11e95fb08c"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2024-11-12/pdf/2024-26061.pdf": {
+      "inferred_filename": "2024-26061.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null,
+      "listing_key": "FR 2024-26061",
+      "listing_fingerprint": "e16e233a89f9a8ee46c92a476c027327"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2024-04-01/pdf/2024-06411.pdf": {
+      "inferred_filename": "2024-06411.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null,
+      "listing_key": "FR 2024-06411",
+      "listing_fingerprint": "e6b3e48de7bf3e5fbff3eaa46ae4d3df"
+    }
+  },
+  "document_urls": [
+    "https://www.govinfo.gov/content/pkg/FR-2024-04-01/pdf/2024-06411.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2024-11-12/pdf/2024-26061.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2024-12-30/pdf/2024-30937.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Bcfr%5D%5Bpart%5D=40&conditions%5Btype%5D%5B%5D=RULE",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "6512",
+      "final_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Bcfr%5D%5Bpart%5D=40&conditions%5Btype%5D%5B%5D=RULE",
+      "redirect_chain": [],
+      "sha256": "55f8dbf73cd21adbbabb5f42802bb2303681fdc3b475677c60172123ca0c1314"
+    },
+    {
+      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Bcfr%5D%5Bpart%5D=240&conditions%5Btype%5D%5B%5D=RULE",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "75",
+      "final_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Bcfr%5D%5Bpart%5D=240&conditions%5Btype%5D%5B%5D=RULE",
+      "redirect_chain": [],
+      "sha256": "a8ab2088d9859130f0e978d140aeacdc8de072825fa5db198a306a3c950f1311"
+    }
+  ]
+}

@@ -49,7 +49,10 @@
         "dod-issuances-dodd",
         "dod-issuances-dodi",
         "dod-issuances-dodm",
-        "dod-issuances-dtm"
+        "dod-issuances-dtm",
+        "dod-issuances-dodi-cyber",
+        "dod-issuances-dodd-cyber",
+        "dod-issuances-dodm-cyber"
       ],
       "once_per_period": null,
       "expect": null,
@@ -93,7 +96,13 @@
         "ecfr-15-ear",
         "federal-register-security-parts",
         "federal-register-acquisition",
-        "federal-register-export"
+        "federal-register-export",
+        "federal-register-far-overhaul",
+        "ecfr-48-far-overhaul",
+        "federal-register-circia",
+        "federal-register-executive-orders",
+        "dcsa-cui-resources",
+        "dcsa-cui-policy-training"
       ],
       "once_per_period": null,
       "expect": null,
@@ -150,6 +159,34 @@
       "once_per_period": null,
       "expect": null,
       "rationale": "Owner, 2026-12-01: \"cover if and when DoD forms get updated\"; the owner accepted a watchlist of the security forms FSOs use (not every form), checked weekly by its own task (forms-watch), cancelled on its own. The watchlist is the registry scopes dod-security-forms, gsa-security-forms and opm-security-forms; nothing outside it is requested beyond the listing pages. A revision shows as a new edition or revision date on the listing, or a changed PDF. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md). The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
+    },
+    {
+      "id": "policy-watch-cyber",
+      "description": "Contractor cybersecurity, CUI and related guidance: DoD acquisition (DPCAP) deviations and safeguarding guidance, the DoD CUI Program, NSA's media destruction lists, NIST SP 800-171/172/88, the DoD CIO Library, CDSE job aids, OMB memoranda and DC3's DIB cybersecurity tools.",
+      "action": "discover",
+      "local_times": [
+        "05:10"
+      ],
+      "days_of_month": "*",
+      "sources": [
+        "dpcap-rfo-deviations",
+        "dpcap-class-deviations",
+        "dpc-cyber-safeguarding",
+        "dodcui-policy-memoranda",
+        "dodcui-whats-new",
+        "nsa-media-destruction-epl",
+        "nist-sp800-171-family",
+        "nist-sp800-88",
+        "dodcio-library",
+        "cdse-job-aids-industrial",
+        "cdse-job-aids-insider-threat",
+        "cdse-job-aids-cybersecurity",
+        "omb-memoranda",
+        "dc3-dcise"
+      ],
+      "once_per_period": null,
+      "expect": null,
+      "rationale": "Owner, 2026-12-04: \"add all of them\", the source candidates in fso-policy-watch docs/SOURCE-CANDIDATES.md; one task (cyber-cui-watch) for the new offices, as that document proposed, rather than one each. The DCSA, regulation and WHS candidates joined policy-watch-nisp and policy-watch-dod. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39). The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
     },
     {
       "id": "policy-watch-oversight",

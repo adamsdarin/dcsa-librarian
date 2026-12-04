@@ -1,0 +1,77 @@
+{
+  "schema_version": 2,
+  "source_id": "dodcio-library",
+  "scanned_at": "2026-12-04T20:09:49Z",
+  "documents": {
+    "https://dodcio.defense.gov/Portals/0/Documents/Library/ATO-101SmBusinessInfo.pdf": {
+      "inferred_filename": "ATO-101SmBusinessInfo.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 15 Oct 2024 15:45:05 GMT",
+      "content_length": "911233"
+    },
+    "https://dodcio.defense.gov/Portals/0/Documents/Cyber/DoD%20CIO%20Signed%20Memo%20-%20DoD%20Cybersecurity%20Activities%20Performed%20for%20Cloud%20S.._.pdf": {
+      "inferred_filename": "DoD CIO Signed Memo - DoD Cybersecurity Activities Performed for Cloud S.._.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 19 Sep 2022 16:07:47 GMT",
+      "content_length": "1377753"
+    },
+    "https://dodcio.defense.gov/Portals/0/Documents/Library/FEDRAMP-EquivalencyCloudServiceProviders.pdf": {
+      "inferred_filename": "FEDRAMP-EquivalencyCloudServiceProviders.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 04 Jan 2024 11:59:18 GMT",
+      "content_length": "1347486"
+    },
+    "https://dodcio.defense.gov/Portals/0/Documents/Library/Memo-DoDCOTSInfoCommTechSupplyChainRisk.pdf": {
+      "inferred_filename": "Memo-DoDCOTSInfoCommTechSupplyChainRisk.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 04 Aug 2025 16:24:21 GMT",
+      "content_length": "326018"
+    },
+    "https://dodcio.defense.gov/Portals/0/Documents/Library/UseOfNon-GovernmentOwnedMobileDevices.pdf": {
+      "inferred_filename": "UseOfNon-GovernmentOwnedMobileDevices.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 25 Aug 2022 13:34:10 GMT",
+      "content_length": "532572"
+    },
+    "https://dodcio.defense.gov/Portals/0/Documents/Library/DIB-CS-Strategy.pdf": {
+      "inferred_filename": "DIB-CS-Strategy.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 26 Mar 2024 16:47:07 GMT",
+      "content_length": "7537972"
+    },
+    "https://dodcio.defense.gov/Portals/0/Documents/Library/ICT-ServicesSupplyChain-RMA.pdf": {
+      "inferred_filename": "ICT-ServicesSupplyChain-RMA.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 18 Oct 2024 23:15:08 GMT",
+      "content_length": "4820688"
+    }
+  },
+  "document_urls": [
+    "https://dodcio.defense.gov/Portals/0/Documents/Cyber/DoD%20CIO%20Signed%20Memo%20-%20DoD%20Cybersecurity%20Activities%20Performed%20for%20Cloud%20S.._.pdf",
+    "https://dodcio.defense.gov/Portals/0/Documents/Library/ATO-101SmBusinessInfo.pdf",
+    "https://dodcio.defense.gov/Portals/0/Documents/Library/DIB-CS-Strategy.pdf",
+    "https://dodcio.defense.gov/Portals/0/Documents/Library/FEDRAMP-EquivalencyCloudServiceProviders.pdf",
+    "https://dodcio.defense.gov/Portals/0/Documents/Library/ICT-ServicesSupplyChain-RMA.pdf",
+    "https://dodcio.defense.gov/Portals/0/Documents/Library/Memo-DoDCOTSInfoCommTechSupplyChainRisk.pdf",
+    "https://dodcio.defense.gov/Portals/0/Documents/Library/UseOfNon-GovernmentOwnedMobileDevices.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://dodcio.defense.gov/Library/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://dodcio.defense.gov/Library/",
+      "redirect_chain": [],
+      "sha256": "db0a31ce86d8afdcf8c71285aefa312ddb9995a9db20d3ed134ccc6eda15845d"
+    }
+  ]
+}

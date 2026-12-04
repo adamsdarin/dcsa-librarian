@@ -34,7 +34,8 @@ def _term_patterns(values: list[str] | None) -> list[re.Pattern[str]]:
     return [re.compile(rf"(?<![A-Za-z0-9]){re.escape(value)}(?:s|es)?(?![A-Za-z0-9])", re.IGNORECASE) for value in values or []]
 
 
-def scope_decision(scope: dict[str, Any] | None, text: str, number: str | None = None, form: str | None = None) -> str | None:
+def scope_decision(scope: dict[str, Any] | None, text: str, number: str | None = None, form: str | None = None,
+                   url: str | None = None) -> str | None:
     """Return None when a document is in scope, else the reason it is not.
 
     ``scope`` may name ``series`` (DoD issuance number prefixes such as "5200"),
@@ -43,6 +44,14 @@ def scope_decision(scope: dict[str, Any] | None, text: str, number: str | None =
     DD 441-1), ``terms`` (words or phrases in the title), and
     ``exclude_numbers`` / ``exclude_terms``. An exclusion wins. With no
     inclusion rule at all, everything not excluded is in scope.
+
+    Two more exclusions (Policy Watch R39, 2026-12-04): ``extensions`` keeps only
+    documents whose address ends in one of those file types (".pdf"), for pages
+    that link Word and Excel files under titles that do not say so; it applies
+    only when the caller passes the ``url``. ``exclude_scope`` (another scope,
+    resolved by name in discovery.resolve_scopes) leaves to that scope every
+    document it covers, so two sources reading one listing never report the same
+    document twice.
     """
     if not scope:
         return None
@@ -51,6 +60,15 @@ def scope_decision(scope: dict[str, Any] | None, text: str, number: str | None =
         return "excluded_number"
     if any(pattern.search(text) for pattern in _term_patterns(scope.get("exclude_terms"))):
         return "excluded_term"
+    extensions = {value.casefold() for value in scope.get("extensions") or []}
+    if extensions and url is not None:
+        name = urllib.parse.urlsplit(url).path.rsplit("/", 1)[-1]
+        suffix = "." + name.rpartition(".")[2].casefold() if "." in name else ""
+        if suffix not in extensions:
+            return "excluded_extension"
+    other = scope.get("exclude_scope")
+    if isinstance(other, dict) and scope_decision(other, text, number, form, url) is None:
+        return "covered_by_other_scope"
     series, numbers, terms = scope.get("series") or [], scope.get("numbers") or [], scope.get("terms") or []
     forms = scope.get("forms") or []
     if not (series or numbers or terms or forms):
