@@ -30,10 +30,13 @@ The first command quarantines any Voice of Industry the manifest lacks, with its
 
 Added 2026-11-18 for fsotools.ai/watch/ (requirements: fsotools-website
 `docs/policy-watch/REQUIREMENTS.md`; procedure: fsotools-website `agents/policy-watch.md`).
-Seven scheduled jobs in `config/schedule.json` cover them, no source in two:
+Eight scheduled jobs in `config/schedule.json` cover them, no source in two:
 `policy-watch-dod`, `policy-watch-odni`, `policy-watch-nisp`, `policy-watch-isoo`,
-`policy-watch-pac-pmo`, `policy-watch-oversight` and, since 2026-12-01,
-`policy-watch-forms` (see "Forms watch" below).
+`policy-watch-pac-pmo`, `policy-watch-oversight`, since 2026-12-01
+`policy-watch-forms` (see "Forms watch" below), and since 2026-12-04
+`policy-watch-cmmc` (source `dodcio-cmmc`: the DoD CIO CMMC page and the pages one
+link below it under `/CMMC/`, on dodcio.defense.gov and dowcio.war.gov; scope
+`dod-cio-cmmc` leaves out only the site-wide "Strategic Plan" link).
 
 ```
 python custodian.py scheduled-scan --job policy-watch-dod --library <library> --download
