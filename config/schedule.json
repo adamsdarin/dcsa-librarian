@@ -161,6 +161,21 @@
       "rationale": "Owner, 2026-12-01: \"cover if and when DoD forms get updated\"; the owner accepted a watchlist of the security forms FSOs use (not every form), checked weekly by its own task (forms-watch), cancelled on its own. The watchlist is the registry scopes dod-security-forms, gsa-security-forms and opm-security-forms; nothing outside it is requested beyond the listing pages. A revision shows as a new edition or revision date on the listing, or a changed PDF. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md). The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
     },
     {
+      "id": "policy-watch-cmmc",
+      "description": "The DoD (Department of War) CIO's CMMC program pages: CMMC memos, scoping and assessment guides, the model overview, FAQs and briefs.",
+      "action": "discover",
+      "local_times": [
+        "05:10"
+      ],
+      "days_of_month": "*",
+      "sources": [
+        "dodcio-cmmc"
+      ],
+      "once_per_period": null,
+      "expect": null,
+      "rationale": "Owner, 2026-12-04: \"add this link to a new monitored link and a new scheduled task similar to the other policy watch tasks\", the link being the DoD CIO CMMC page; checked on weekdays by its own task (cmmc-watch), cancelled on its own. The 2026-07-13 memo suspending CMMC Phase II was published only there, so the CMMC rule and DFARS subparts already watched never showed it. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R38). The source is watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
+    },
+    {
       "id": "policy-watch-cyber",
       "description": "Contractor cybersecurity, CUI and related guidance: DoD acquisition (DPCAP) deviations and safeguarding guidance, the DoD CUI Program, NSA's media destruction lists, NIST SP 800-171/172/88, the DoD CIO Library, CDSE job aids, OMB memoranda and DC3's DIB cybersecurity tools.",
       "action": "discover",

@@ -170,6 +170,10 @@
         "Strategic Execution Plan"
       ],
       "note": "DCSA's CUI pages for industry (R39): every document they list except the site-wide DCSA Strategic Execution Plan."
+    },
+    "dod-cio-cmmc": {
+      "exclude_terms": ["Strategic Plan"],
+      "note": "CMMC watch (owner, 2026-12-04). Every document the DoD CIO CMMC pages list is in scope except the site-wide 'Strategic Plan' link (FulcrumAdvStrat.pdf, DoD CIO's IT strategy, linked from every page, not CMMC). No inclusion terms, so a new CMMC document is caught whatever its link text says."
     }
   },
   "sources": [
@@ -1067,6 +1071,19 @@
         }
       ],
       "note": "Executive orders on the program's base (EO 12829, 12968, 13526, 13556, 13587 and their successors) and on cybersecurity, found by phrase in the order's text. Most orders a phrase finds are unrelated (the 2025 law-firm orders, quantum, AI, advisory committees), so every result is triaged. No other source asks for presidential documents. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "dodcio-cmmc",
+      "enabled": true,
+      "url": "https://dodcio.defense.gov/CMMC/",
+      "allowed_domains": ["dodcio.defense.gov", "dowcio.war.gov"],
+      "max_depth": 1,
+      "max_pages": 8,
+      "crawl_path_prefix": "/CMMC/",
+      "scope": "dod-cio-cmmc",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_cio_cmmc_program_guidance",
+      "note": "The DoD (Department of War) CIO's CMMC program: the CMMC page and the pages one link below it under /CMMC/ (Resources & Documentation, About, Contact). On 2026-12-04 they listed 11 documents: the CMMC memos (including the 2026-07-13 suspension of Phase II, published nowhere else), the FAQs, the Level 1 and 2 scoping and assessment guides, the model overview, the CMMC 101 brief, the alignment to NIST and the SPRS sheet, under /Portals/0/Documents/CMMC/ and /Portals/0/Documents/Library/. DoD CIO is moving to dowcio.war.gov: the FAQ is already linked there as well, so both hosts are allowed. dc3.mil links (the DIB CSaaS sheet) are outside the allowed hosts. Static HTML; robots.txt allows (it answers only with the Accept: text/plain the Librarian sends). Files give Last-Modified, no ETag. Policy Watch CMMC watch (owner, 2026-12-04; fso-policy-watch docs/REQUIREMENTS.md R38), added 2026-12-04."
     },
     {
       "id": "official-reference-verification",
