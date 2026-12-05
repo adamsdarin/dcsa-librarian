@@ -1,0 +1,53 @@
+{
+  "schema_version": 2,
+  "source_id": "dpcap-rfo-deviations",
+  "scanned_at": "2026-12-04T20:09:49Z",
+  "documents": {
+    "https://www.acq.osd.mil/dpap/dars/classdev/DFARS_RFO/Part-204/2026-O0043_TAB_A_Deviation_Memo_Part_204.pdf": {
+      "inferred_filename": "2026-O0043_TAB_A_Deviation_Memo_Part_204.pdf",
+      "sha256": null,
+      "etag": "\"69864bbf-f90e3\"",
+      "last_modified": "Fri, 06 Feb 2026 20:14:55 GMT",
+      "content_length": "1020131"
+    },
+    "https://www.acq.osd.mil/dpap/dars/classdev/DFARS_RFO/Part-239/2026-O0024_TAB_A_Deviation_Memo_DFARS_239.pdf": {
+      "inferred_filename": "2026-O0024_TAB_A_Deviation_Memo_DFARS_239.pdf",
+      "sha256": null,
+      "etag": "\"6945fe65-92420\"",
+      "last_modified": "Sat, 20 Dec 2025 01:39:49 GMT",
+      "content_length": "599072"
+    },
+    "https://www.acq.osd.mil/dpap/dars/classdev/DFARS_RFO/Part-240/2026-O0025_Rev3_TAB_A_Deviation_Memo.pdf": {
+      "inferred_filename": "2026-O0025_Rev3_TAB_A_Deviation_Memo.pdf",
+      "sha256": null,
+      "etag": "\"6a99a754-e2a8f\"",
+      "last_modified": "Thu, 03 Sep 2026 16:59:00 GMT",
+      "content_length": "928399"
+    },
+    "https://www.acq.osd.mil/dpap/dars/classdev/DFARS_RFO/Part-52/2026-O0038_TAB_A_Deviation_Memo_Part_52.pdf": {
+      "inferred_filename": "2026-O0038_TAB_A_Deviation_Memo_Part_52.pdf",
+      "sha256": null,
+      "etag": "\"6973ef4b-4d6bd\"",
+      "last_modified": "Fri, 23 Jan 2026 21:59:39 GMT",
+      "content_length": "317117"
+    }
+  },
+  "document_urls": [
+    "https://www.acq.osd.mil/dpap/dars/classdev/DFARS_RFO/Part-204/2026-O0043_TAB_A_Deviation_Memo_Part_204.pdf",
+    "https://www.acq.osd.mil/dpap/dars/classdev/DFARS_RFO/Part-239/2026-O0024_TAB_A_Deviation_Memo_DFARS_239.pdf",
+    "https://www.acq.osd.mil/dpap/dars/classdev/DFARS_RFO/Part-240/2026-O0025_Rev3_TAB_A_Deviation_Memo.pdf",
+    "https://www.acq.osd.mil/dpap/dars/classdev/DFARS_RFO/Part-52/2026-O0038_TAB_A_Deviation_Memo_Part_52.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.acq.osd.mil/dpap/dars/dfars_far_overhaul_class_deviations.html",
+      "content_type": "text/html",
+      "etag": "\"6ada7e43-1969a\"",
+      "last_modified": "Thu, 22 Oct 2026 21:21:07 GMT",
+      "content_length": "104090",
+      "final_url": "https://www.acq.osd.mil/dpap/dars/dfars_far_overhaul_class_deviations.html",
+      "redirect_chain": [],
+      "sha256": "44ad5219ef2e506c6c2ab661bd758e5c8d9f67459cacea4d1fe119258fd81fca"
+    }
+  ]
+}

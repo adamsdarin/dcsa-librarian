@@ -1,0 +1,493 @@
+{
+  "schema_version": 2,
+  "source_id": "isoo-notices",
+  "scanned_at": "2026-12-02T12:44:34Z",
+  "documents": {
+    "https://www.archives.gov/files/cui/documents/isoo-notice-2027-01-cui-sao-and-pm-change-form-508.pdf": {
+      "inferred_filename": "isoo-notice-2027-01-cui-sao-and-pm-change-form-508.pdf",
+      "sha256": null,
+      "etag": "\"2e070-6aeb92cc-8e276355165d0519;;;\"",
+      "last_modified": "Wed, 04 Nov 2026 20:17:16 GMT",
+      "content_length": "188528"
+    },
+    "https://www.archives.gov/files/cui/documents/cui-senior-agency-official-sao-program-manager-pm-change-form-508.pdf": {
+      "inferred_filename": "cui-senior-agency-official-sao-program-manager-pm-change-form-508.pdf",
+      "sha256": null,
+      "etag": "\"e3188-6aeb92d2-cc45fd4c2dd421fe;;;\"",
+      "last_modified": "Wed, 04 Nov 2026 20:17:22 GMT",
+      "content_length": "930184"
+    },
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2026-09-guidance-on-use-of-classification-authority-block-on-sf-700-updated.pdf": {
+      "inferred_filename": "isoo-notice-2026-09-guidance-on-use-of-classification-authority-block-on-sf-700-updated.pdf",
+      "sha256": null,
+      "etag": "\"5440f-6abe90cc-ffd4a25c98ff2832;;;\"",
+      "last_modified": "Thu, 01 Oct 2026 16:56:44 GMT",
+      "content_length": "345103"
+    },
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2026-08-cui-program-revised-requirements-for-waivers-corrected.pdf": {
+      "inferred_filename": "isoo-notice-2026-08-cui-program-revised-requirements-for-waivers-corrected.pdf",
+      "sha256": null,
+      "etag": "\"6019f-6ab2c82e-a4fbb5f3907e24d1;;;\"",
+      "last_modified": "Tue, 22 Sep 2026 18:25:50 GMT",
+      "content_length": "393631"
+    },
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2026-07-executive-agent-guidance-on-implementation-of-cui-program-508.pdf": {
+      "inferred_filename": "isoo-notice-2026-07-executive-agent-guidance-on-implementation-of-cui-program-508.pdf",
+      "sha256": null,
+      "etag": "\"36696-6a984ea4-b1b99881c7c5684f;;;\"",
+      "last_modified": "Wed, 02 Sep 2026 16:28:20 GMT",
+      "content_length": "222870"
+    },
+    "https://www.archives.gov/files/isoo-notice-2026-06-on-standards-for-gsa-approved-equipment-final.pdf": {
+      "inferred_filename": "isoo-notice-2026-06-on-standards-for-gsa-approved-equipment-final.pdf",
+      "sha256": null,
+      "etag": "\"38e45-6a95936d-bd8f3951f809b539;;;\"",
+      "last_modified": "Mon, 31 Aug 2026 14:45:01 GMT",
+      "content_length": "233029"
+    },
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2026-05-appeal-procedures-for-the-iscap-508.pdf": {
+      "inferred_filename": "isoo-notice-2026-05-appeal-procedures-for-the-iscap-508.pdf",
+      "sha256": null,
+      "etag": "\"3170d-6a835175-1b6b464a12e5f858;;;\"",
+      "last_modified": "Mon, 17 Aug 2026 18:22:45 GMT",
+      "content_length": "202509"
+    },
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2026-04-agencies-eligible-to-receive-referrals-from-automatic-declassification-at-25-50-and-75-years-update-508.pdf": {
+      "inferred_filename": "isoo-notice-2026-04-agencies-eligible-to-receive-referrals-from-automatic-declassification-at-25-50-and-75-years-update-508.pdf",
+      "sha256": null,
+      "etag": "\"65065-6a79e899-a83a7b53b8337074;;;\"",
+      "last_modified": "Mon, 10 Aug 2026 15:04:57 GMT",
+      "content_length": "413797"
+    },
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2026-03-department-of-state-referral-waiver-508.pdf": {
+      "inferred_filename": "isoo-notice-2026-03-department-of-state-referral-waiver-508.pdf",
+      "sha256": null,
+      "etag": "\"30491-6a4fefe2-13ee2762bf037b80;;;\"",
+      "last_modified": "Thu, 09 Jul 2026 19:00:50 GMT",
+      "content_length": "197777"
+    },
+    "https://www.archives.gov/files/isoo/notices/department-of-state-2026-declassification-referral-waiver-508.pdf": {
+      "inferred_filename": "department-of-state-2026-declassification-referral-waiver-508.pdf",
+      "sha256": null,
+      "etag": "\"2df32-6a4fefe9-7c907cdd96bf8cc2;;;\"",
+      "last_modified": "Thu, 09 Jul 2026 19:00:57 GMT",
+      "content_length": "188210"
+    },
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2026-02-prohibition-on-combination-translation-applications-508-compliance.pdf": {
+      "inferred_filename": "isoo-notice-2026-02-prohibition-on-combination-translation-applications-508-compliance.pdf",
+      "sha256": null,
+      "etag": "\"36f10-6a298646-8b1aaf88bd032a68;;;\"",
+      "last_modified": "Wed, 10 Jun 2026 15:44:06 GMT",
+      "content_length": "225040"
+    },
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2026-01-responsible-use-of-cnsi-and-cui-with-ai-508.pdf": {
+      "inferred_filename": "isoo-notice-2026-01-responsible-use-of-cnsi-and-cui-with-ai-508.pdf",
+      "sha256": null,
+      "etag": "\"34d60-69c672a3-9b4f56e58ed753ec;;;\"",
+      "last_modified": "Fri, 27 Mar 2026 12:05:55 GMT",
+      "content_length": "216416"
+    },
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2025-01-automatic-declassification-exemption-incorporation-notice-508-complete.pdf": {
+      "inferred_filename": "isoo-notice-2025-01-automatic-declassification-exemption-incorporation-notice-508-complete.pdf",
+      "sha256": null,
+      "etag": "\"46b53-68bf1bc5-a7c83d3f78e02d2d;;;\"",
+      "last_modified": "Mon, 08 Sep 2025 18:09:09 GMT",
+      "content_length": "289619"
+    },
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2024-03-final.pdf": {
+      "inferred_filename": "isoo-notice-2024-03-final.pdf",
+      "sha256": null,
+      "etag": "\"144b8-669f8ce5-114f535588eb9d8d;;;\"",
+      "last_modified": "Tue, 23 Jul 2024 10:58:45 GMT",
+      "content_length": "83128"
+    },
+    "https://www.archives.gov/files/isoo/notices/isoo-joint-notice-2024-01-nisp-sba-re-jvs.pdf": {
+      "inferred_filename": "isoo-joint-notice-2024-01-nisp-sba-re-jvs.pdf",
+      "sha256": null,
+      "etag": "\"6f45f-652028dc-5975e933ed20f7ca;;;\"",
+      "last_modified": "Fri, 06 Oct 2023 15:33:48 GMT",
+      "content_length": "455775"
+    },
+    "https://www.archives.gov/files/isoo/notices/nato-isoo-notice-2023-final.pdf": {
+      "inferred_filename": "nato-isoo-notice-2023-final.pdf",
+      "sha256": null,
+      "etag": "\"2c6f2-649970ed-b56c9ff73b5890e0;;;\"",
+      "last_modified": "Mon, 26 Jun 2023 11:05:17 GMT",
+      "content_length": "182002"
+    },
+    "https://www.archives.gov/files/isoo/notices/cogc-isoo-notice-final-06-21-2023.pdf": {
+      "inferred_filename": "cogc-isoo-notice-final-06-21-2023.pdf",
+      "sha256": null,
+      "etag": "\"37e41-6492e3a5-73fc64098dc1cd9;;;\"",
+      "last_modified": "Wed, 21 Jun 2023 11:48:53 GMT",
+      "content_length": "228929"
+    },
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2022-02-declassification-guide-reviews.pdf": {
+      "inferred_filename": "isoo-notice-2022-02-declassification-guide-reviews.pdf",
+      "sha256": null,
+      "etag": "\"8c927-628b93f4-fbefda810824a431;;;\"",
+      "last_modified": "Mon, 23 May 2022 14:02:28 GMT",
+      "content_length": "575783"
+    },
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2022-01-digital-signatures-on-sf-312.pdf": {
+      "inferred_filename": "isoo-notice-2022-01-digital-signatures-on-sf-312.pdf",
+      "sha256": null,
+      "etag": "\"59bd5-627a7a4d-6a06148938124e06;;;\"",
+      "last_modified": "Tue, 10 May 2022 14:44:29 GMT",
+      "content_length": "367573"
+    },
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2021-03-technology-modernization-fund-final.pdf": {
+      "inferred_filename": "isoo-notice-2021-03-technology-modernization-fund-final.pdf",
+      "sha256": null,
+      "etag": "\"82510-615dbc1f-d6ae7288ff403df1;;;\"",
+      "last_modified": "Wed, 06 Oct 2021 15:09:19 GMT",
+      "content_length": "533776"
+    },
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2021-02-nsc-waiver-final.pdf": {
+      "inferred_filename": "isoo-notice-2021-02-nsc-waiver-final.pdf",
+      "sha256": null,
+      "etag": "\"10ba38-611fc1ef-79f5cbf274f78a16;;;\"",
+      "last_modified": "Fri, 20 Aug 2021 14:53:35 GMT",
+      "content_length": "1096248"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2020-02.pdf": {
+      "inferred_filename": "notice-2020-02.pdf",
+      "sha256": null,
+      "etag": "\"3a782-5f4426ca-59926e33b175251d;;;\"",
+      "last_modified": "Mon, 24 Aug 2020 20:44:58 GMT",
+      "content_length": "239490"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2018-01.pdf": {
+      "inferred_filename": "notice-2018-01.pdf",
+      "sha256": null,
+      "etag": "\"5aee6-5ed8dc97-460811125271891f;;;\"",
+      "last_modified": "Thu, 04 Jun 2020 11:35:51 GMT",
+      "content_length": "372454"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2017-04.pdf": {
+      "inferred_filename": "notice-2017-04.pdf",
+      "sha256": null,
+      "etag": "\"189039-5ed8dd75-52eaa8b4fed1dc99;;;\"",
+      "last_modified": "Thu, 04 Jun 2020 11:39:33 GMT",
+      "content_length": "1609785"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2017-02.pdf": {
+      "inferred_filename": "notice-2017-02.pdf",
+      "sha256": null,
+      "etag": "\"666b0-5ede7edf-a28b309508421fd;;;\"",
+      "last_modified": "Mon, 08 Jun 2020 18:09:35 GMT",
+      "content_length": "419504"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2015-01.pdf": {
+      "inferred_filename": "notice-2015-01.pdf",
+      "sha256": null,
+      "etag": "\"3e238-5ede8da4-65badb38a3f73ac4;;;\"",
+      "last_modified": "Mon, 08 Jun 2020 19:12:36 GMT",
+      "content_length": "254520"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2014-03.pdf": {
+      "inferred_filename": "notice-2014-03.pdf",
+      "sha256": null,
+      "etag": "\"4d050-5ede8dcf-72bdf3e6aac5a65f;;;\"",
+      "last_modified": "Mon, 08 Jun 2020 19:13:19 GMT",
+      "content_length": "315472"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2014-01.pdf": {
+      "inferred_filename": "notice-2014-01.pdf",
+      "sha256": null,
+      "etag": "\"72287-5ede8e07-4208ff3d09d2c6fa;;;\"",
+      "last_modified": "Mon, 08 Jun 2020 19:14:15 GMT",
+      "content_length": "467591"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2013-06.pdf": {
+      "inferred_filename": "notice-2013-06.pdf",
+      "sha256": null,
+      "etag": "\"37753-5ede8e24-e9a0c07f53c4b26f;;;\"",
+      "last_modified": "Mon, 08 Jun 2020 19:14:44 GMT",
+      "content_length": "227155"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2013-05.pdf": {
+      "inferred_filename": "notice-2013-05.pdf",
+      "sha256": null,
+      "etag": "\"31eed-5ede8e44-39591da14db40ced;;;\"",
+      "last_modified": "Mon, 08 Jun 2020 19:15:16 GMT",
+      "content_length": "204525"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2013-03.pdf": {
+      "inferred_filename": "notice-2013-03.pdf",
+      "sha256": null,
+      "etag": "\"294f0-5ee2693c-8a705aa8e6d665f9;;;\"",
+      "last_modified": "Thu, 11 Jun 2020 17:26:20 GMT",
+      "content_length": "169200"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2013-01.pdf": {
+      "inferred_filename": "notice-2013-01.pdf",
+      "sha256": null,
+      "etag": "\"297a3-5ee26961-917b298cffa6ba89;;;\"",
+      "last_modified": "Thu, 11 Jun 2020 17:26:57 GMT",
+      "content_length": "169891"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2012-02.pdf": {
+      "inferred_filename": "notice-2012-02.pdf",
+      "sha256": null,
+      "etag": "\"3f988-5ee26a27-61cbe6fdc662759b;;;\"",
+      "last_modified": "Thu, 11 Jun 2020 17:30:15 GMT",
+      "content_length": "260488"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2012-01.pdf": {
+      "inferred_filename": "notice-2012-01.pdf",
+      "sha256": null,
+      "etag": "\"450da-5ee26a4f-6e671abb6d90b056;;;\"",
+      "last_modified": "Thu, 11 Jun 2020 17:30:55 GMT",
+      "content_length": "282842"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2011-02.pdf": {
+      "inferred_filename": "notice-2011-02.pdf",
+      "sha256": null,
+      "etag": "\"2af27-5ee26a89-e7f1fd934a61c013;;;\"",
+      "last_modified": "Thu, 11 Jun 2020 17:31:53 GMT",
+      "content_length": "175911"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2009-07.pdf": {
+      "inferred_filename": "notice-2009-07.pdf",
+      "sha256": null,
+      "etag": "\"29edc-5ee26c10-26fbdeff7a8fce1a;;;\"",
+      "last_modified": "Thu, 11 Jun 2020 17:38:24 GMT",
+      "content_length": "171740"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2009-04.pdf": {
+      "inferred_filename": "notice-2009-04.pdf",
+      "sha256": null,
+      "etag": "\"2aabe-5ee36382-eaae6741cf6d9e56;;;\"",
+      "last_modified": "Fri, 12 Jun 2020 11:14:10 GMT",
+      "content_length": "174782"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2009-03.pdf": {
+      "inferred_filename": "notice-2009-03.pdf",
+      "sha256": null,
+      "etag": "\"28f73-5ee3639b-fa3674b02d191815;;;\"",
+      "last_modified": "Fri, 12 Jun 2020 11:14:35 GMT",
+      "content_length": "167795"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2009-02.pdf": {
+      "inferred_filename": "notice-2009-02.pdf",
+      "sha256": null,
+      "etag": "\"88d23-5ee363b9-36f9f8b44b167774;;;\"",
+      "last_modified": "Fri, 12 Jun 2020 11:15:05 GMT",
+      "content_length": "560419"
+    },
+    "https://www.archives.gov/files/isoo/notices/notice-2009-01.pdf": {
+      "inferred_filename": "notice-2009-01.pdf",
+      "sha256": null,
+      "etag": "\"29f25-5ee363e0-422827c1adc2cbac;;;\"",
+      "last_modified": "Fri, 12 Jun 2020 11:15:44 GMT",
+      "content_length": "171813"
+    },
+    "https://www.archives.gov/files/cui/documents/20200616-cui-notice-2020-04-assessing-security-requirements-in-non-fed-info-systems.pdf": {
+      "inferred_filename": "20200616-cui-notice-2020-04-assessing-security-requirements-in-non-fed-info-systems.pdf",
+      "sha256": null,
+      "etag": "\"2b09a-5eeb56ee-52be84f2d1be97cc;;;\"",
+      "last_modified": "Thu, 18 Jun 2020 11:58:38 GMT",
+      "content_length": "176282"
+    },
+    "https://www.archives.gov/files/cui/documents/20200603-cui-notice-2020-03-non-disclosure-agreement.pdf": {
+      "inferred_filename": "20200603-cui-notice-2020-03-non-disclosure-agreement.pdf",
+      "sha256": null,
+      "etag": "\"4affd-6537c5fd-50d2de04fd26680e;;;\"",
+      "last_modified": "Tue, 24 Oct 2023 13:26:21 GMT",
+      "content_length": "307197"
+    },
+    "https://www.archives.gov/files/cui/documents/20200603-cui-notice-2020-03a-non-disclosure-agreement-template-1.docx": {
+      "inferred_filename": "20200603-cui-notice-2020-03a-non-disclosure-agreement-template-1.docx",
+      "sha256": null,
+      "etag": "\"6912-6526f40a-3fae6cfd1261722d;;;\"",
+      "last_modified": "Wed, 11 Oct 2023 19:14:18 GMT",
+      "content_length": "26898"
+    },
+    "https://www.archives.gov/files/cui/documents/20190906-cui-notice-2019-04-privatae-sector-entities.pdf": {
+      "inferred_filename": "20190906-cui-notice-2019-04-privatae-sector-entities.pdf",
+      "sha256": null,
+      "etag": "\"b7687-5e53d3ca-37227c193d0dc1c6;;;\"",
+      "last_modified": "Mon, 24 Feb 2020 13:46:50 GMT",
+      "content_length": "751239"
+    },
+    "https://www.archives.gov/files/cui/documents/20190715-cui-notice-2019-03-destroying-cui-in-paper-form.pdf": {
+      "inferred_filename": "20190715-cui-notice-2019-03-destroying-cui-in-paper-form.pdf",
+      "sha256": null,
+      "etag": "\"5e334-5e53d3f7-543a46d90d040ad0;;;\"",
+      "last_modified": "Mon, 24 Feb 2020 13:47:35 GMT",
+      "content_length": "385844"
+    },
+    "https://www.archives.gov/files/cui/documents/20190515-cui-notice-2019-02-program-manager-position-description.pdf": {
+      "inferred_filename": "20190515-cui-notice-2019-02-program-manager-position-description.pdf",
+      "sha256": null,
+      "etag": "\"3134b-5e53d43e-ac0b6a9c82cd0f53;;;\"",
+      "last_modified": "Mon, 24 Feb 2020 13:48:46 GMT",
+      "content_length": "201547"
+    },
+    "https://www.archives.gov/files/cui/documents/cui-program-manager-description-20190515.docx": {
+      "inferred_filename": "cui-program-manager-description-20190515.docx",
+      "sha256": null,
+      "etag": "\"6c66-5e53d48b-d5d7e0dcccb9e30d;;;\"",
+      "last_modified": "Mon, 24 Feb 2020 13:50:03 GMT",
+      "content_length": "27750"
+    },
+    "https://www.archives.gov/files/cui/documents/20190222-cui-notice-2019-01-coversheet-label.pdf": {
+      "inferred_filename": "20190222-cui-notice-2019-01-coversheet-label.pdf",
+      "sha256": null,
+      "etag": "\"53522-5e53d46c-9349afe5e6a2e262;;;\"",
+      "last_modified": "Mon, 24 Feb 2020 13:49:32 GMT",
+      "content_length": "341282"
+    },
+    "https://www.archives.gov/files/cui/documents/20181119-cui-and-foia-decontrol.pdf": {
+      "inferred_filename": "20181119-cui-and-foia-decontrol.pdf",
+      "sha256": null,
+      "etag": "\"335e7-5e53d697-44a2704512254fe0;;;\"",
+      "last_modified": "Mon, 24 Feb 2020 13:58:47 GMT",
+      "content_length": "210407"
+    },
+    "https://www.archives.gov/files/cui/documents/20181116-cui-notice-2018-07-limited-dissemination-controls.pdf": {
+      "inferred_filename": "20181116-cui-notice-2018-07-limited-dissemination-controls.pdf",
+      "sha256": null,
+      "etag": "\"26c5a-5e53d6e0-d7c7930a22335f9d;;;\"",
+      "last_modified": "Mon, 24 Feb 2020 14:00:00 GMT",
+      "content_length": "158810"
+    },
+    "https://www.archives.gov/files/cui/documents/20181116-cui-notice-2018-06-establishing-eliminating-modifying-cui-categories.pdf": {
+      "inferred_filename": "20181116-cui-notice-2018-06-establishing-eliminating-modifying-cui-categories.pdf",
+      "sha256": null,
+      "etag": "\"31ab3-5e53d700-840902d69705d124;;;\"",
+      "last_modified": "Mon, 24 Feb 2020 14:00:32 GMT",
+      "content_length": "203443"
+    },
+    "https://www.archives.gov/files/cui/documents/20181116-cui-notice-2018-04-provisional-categories.pdf": {
+      "inferred_filename": "20181116-cui-notice-2018-04-provisional-categories.pdf",
+      "sha256": null,
+      "etag": "\"39b8d-5e53d71f-91ebdca8cd1fb4fe;;;\"",
+      "last_modified": "Mon, 24 Feb 2020 14:01:03 GMT",
+      "content_length": "236429"
+    },
+    "https://www.archives.gov/files/cui/documents/20181025-cui-notice-2018-commingled-cu-cnsi-final.pdf": {
+      "inferred_filename": "20181025-cui-notice-2018-commingled-cu-cnsi-final.pdf",
+      "sha256": null,
+      "etag": "\"24924-5e53d8a9-544850c00402df63;;;\"",
+      "last_modified": "Mon, 24 Feb 2020 14:07:37 GMT",
+      "content_length": "149796"
+    },
+    "https://www.archives.gov/files/cui/documents/2018-cui-notice-2018-02-basic-training-recommendations.pdf": {
+      "inferred_filename": "2018-cui-notice-2018-02-basic-training-recommendations.pdf",
+      "sha256": null,
+      "etag": "\"2353b7-5e53d9c6-12d1758b51638df4;;;\"",
+      "last_modified": "Mon, 24 Feb 2020 14:12:22 GMT",
+      "content_length": "2315191"
+    },
+    "https://www.archives.gov/files/cui/documents/2018-cui-notice-2018-01-drafting-agreements.pdf": {
+      "inferred_filename": "2018-cui-notice-2018-01-drafting-agreements.pdf",
+      "sha256": null,
+      "etag": "\"68311-5e53d9e3-10e6ae0feeef4979;;;\"",
+      "last_modified": "Mon, 24 Feb 2020 14:12:51 GMT",
+      "content_length": "426769"
+    },
+    "https://www.archives.gov/files/cui/documents/2017-cui-notice-2017-01-implementation-recommendations.pdf": {
+      "inferred_filename": "2017-cui-notice-2017-01-implementation-recommendations.pdf",
+      "sha256": null,
+      "etag": "\"d1e9b-5e53df5b-cf0cf46209fa5c15;;;\"",
+      "last_modified": "Mon, 24 Feb 2020 14:36:11 GMT",
+      "content_length": "859803"
+    },
+    "https://www.archives.gov/files/cui/documents/20161206-cui-marking-handbook-v1-1-20190524.pdf": {
+      "inferred_filename": "20161206-cui-marking-handbook-v1-1-20190524.pdf",
+      "sha256": null,
+      "etag": "\"1caffc-5e53dfe4-aec1682396b53269;;;\"",
+      "last_modified": "Mon, 24 Feb 2020 14:38:28 GMT",
+      "content_length": "1880060"
+    },
+    "https://www.archives.gov/files/cui/documents/2014-doj-oip-cui-joint-issuance-on-foia.pdf": {
+      "inferred_filename": "2014-doj-oip-cui-joint-issuance-on-foia.pdf",
+      "sha256": null,
+      "etag": "\"a9ab6-5ec26bb9-d0253f2cd79ae2ba;;;\"",
+      "last_modified": "Mon, 18 May 2020 11:04:25 GMT",
+      "content_length": "694966"
+    },
+    "https://www.archives.gov/files/cui/documents/2013-cui-memo-appointments.pdf": {
+      "inferred_filename": "2013-cui-memo-appointments.pdf",
+      "sha256": null,
+      "etag": "\"2604c-5e53e27b-9dd39fa76e0df16a;;;\"",
+      "last_modified": "Mon, 24 Feb 2020 14:49:31 GMT",
+      "content_length": "155724"
+    }
+  },
+  "document_urls": [
+    "https://www.archives.gov/files/cui/documents/2013-cui-memo-appointments.pdf",
+    "https://www.archives.gov/files/cui/documents/2014-doj-oip-cui-joint-issuance-on-foia.pdf",
+    "https://www.archives.gov/files/cui/documents/20161206-cui-marking-handbook-v1-1-20190524.pdf",
+    "https://www.archives.gov/files/cui/documents/2017-cui-notice-2017-01-implementation-recommendations.pdf",
+    "https://www.archives.gov/files/cui/documents/2018-cui-notice-2018-01-drafting-agreements.pdf",
+    "https://www.archives.gov/files/cui/documents/2018-cui-notice-2018-02-basic-training-recommendations.pdf",
+    "https://www.archives.gov/files/cui/documents/20181025-cui-notice-2018-commingled-cu-cnsi-final.pdf",
+    "https://www.archives.gov/files/cui/documents/20181116-cui-notice-2018-04-provisional-categories.pdf",
+    "https://www.archives.gov/files/cui/documents/20181116-cui-notice-2018-06-establishing-eliminating-modifying-cui-categories.pdf",
+    "https://www.archives.gov/files/cui/documents/20181116-cui-notice-2018-07-limited-dissemination-controls.pdf",
+    "https://www.archives.gov/files/cui/documents/20181119-cui-and-foia-decontrol.pdf",
+    "https://www.archives.gov/files/cui/documents/20190222-cui-notice-2019-01-coversheet-label.pdf",
+    "https://www.archives.gov/files/cui/documents/20190515-cui-notice-2019-02-program-manager-position-description.pdf",
+    "https://www.archives.gov/files/cui/documents/20190715-cui-notice-2019-03-destroying-cui-in-paper-form.pdf",
+    "https://www.archives.gov/files/cui/documents/20190906-cui-notice-2019-04-privatae-sector-entities.pdf",
+    "https://www.archives.gov/files/cui/documents/20200603-cui-notice-2020-03-non-disclosure-agreement.pdf",
+    "https://www.archives.gov/files/cui/documents/20200603-cui-notice-2020-03a-non-disclosure-agreement-template-1.docx",
+    "https://www.archives.gov/files/cui/documents/20200616-cui-notice-2020-04-assessing-security-requirements-in-non-fed-info-systems.pdf",
+    "https://www.archives.gov/files/cui/documents/cui-program-manager-description-20190515.docx",
+    "https://www.archives.gov/files/cui/documents/cui-senior-agency-official-sao-program-manager-pm-change-form-508.pdf",
+    "https://www.archives.gov/files/cui/documents/isoo-notice-2027-01-cui-sao-and-pm-change-form-508.pdf",
+    "https://www.archives.gov/files/isoo-notice-2026-06-on-standards-for-gsa-approved-equipment-final.pdf",
+    "https://www.archives.gov/files/isoo/notices/cogc-isoo-notice-final-06-21-2023.pdf",
+    "https://www.archives.gov/files/isoo/notices/department-of-state-2026-declassification-referral-waiver-508.pdf",
+    "https://www.archives.gov/files/isoo/notices/isoo-joint-notice-2024-01-nisp-sba-re-jvs.pdf",
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2021-02-nsc-waiver-final.pdf",
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2021-03-technology-modernization-fund-final.pdf",
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2022-01-digital-signatures-on-sf-312.pdf",
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2022-02-declassification-guide-reviews.pdf",
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2024-03-final.pdf",
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2025-01-automatic-declassification-exemption-incorporation-notice-508-complete.pdf",
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2026-01-responsible-use-of-cnsi-and-cui-with-ai-508.pdf",
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2026-02-prohibition-on-combination-translation-applications-508-compliance.pdf",
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2026-03-department-of-state-referral-waiver-508.pdf",
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2026-04-agencies-eligible-to-receive-referrals-from-automatic-declassification-at-25-50-and-75-years-update-508.pdf",
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2026-05-appeal-procedures-for-the-iscap-508.pdf",
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2026-07-executive-agent-guidance-on-implementation-of-cui-program-508.pdf",
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2026-08-cui-program-revised-requirements-for-waivers-corrected.pdf",
+    "https://www.archives.gov/files/isoo/notices/isoo-notice-2026-09-guidance-on-use-of-classification-authority-block-on-sf-700-updated.pdf",
+    "https://www.archives.gov/files/isoo/notices/nato-isoo-notice-2023-final.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2009-01.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2009-02.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2009-03.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2009-04.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2009-07.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2011-02.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2012-01.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2012-02.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2013-01.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2013-03.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2013-05.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2013-06.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2014-01.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2014-03.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2015-01.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2017-02.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2017-04.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2018-01.pdf",
+    "https://www.archives.gov/files/isoo/notices/notice-2020-02.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.archives.gov/isoo/notices",
+      "content_type": "text/html",
+      "etag": "W/\"1796213278-0\"",
+      "last_modified": "Wed, 02 Dec 2026 12:07:58 GMT",
+      "content_length": "",
+      "final_url": "https://www.archives.gov/isoo/notices",
+      "redirect_chain": [],
+      "sha256": "4038768e26d72f7c399905c688fcded03fad15bcb17215975f029d29f06c143f"
+    }
+  ]
+}

@@ -10,7 +10,6 @@ from __future__ import annotations
 
 from datetime import datetime, timezone
 from pathlib import Path
-from zoneinfo import ZoneInfo
 from typing import Any
 import hashlib
 import json
@@ -23,6 +22,7 @@ from .schedule import (
     Job,
     Schedule,
     load_schedule,
+    local_zone,
     period_key,
     period_satisfied,
     record_period_satisfied,
@@ -82,6 +82,14 @@ def render_text_summary(summary: dict[str, Any], code: int) -> str:
             "!! This scan did NOT clear those sources. Absence of findings below",
             "!! says nothing about them. The release window was left open so a",
             "!! later poll can still succeed.",
+        ]
+
+    if summary.get("sources_not_probed"):
+        lines += [
+            "",
+            "Listing only (known files not probed, by registry decision): " + ", ".join(summary["sources_not_probed"]),
+            "New and removed documents on their listings are caught; a file replaced",
+            "under the same address is not.",
         ]
 
     for heading, key in (
@@ -249,7 +257,8 @@ def run_scheduled_job(
     moment = now or datetime.now(timezone.utc)
     if moment.tzinfo is None:
         raise ValueError('Scheduled run time requires a timezone')
-    key = period_key(job, moment.astimezone(ZoneInfo(schedule.timezone_name)))
+    zone, zone_note = local_zone(schedule)
+    key = period_key(job, moment.astimezone(zone))
 
     if skip_if_satisfied and period_satisfied(state_dir, job, key, library_root, registry_path):
         # the issue this window was hunting has already been found; the
@@ -276,11 +285,25 @@ def run_scheduled_job(
         download=download,
         verify_known=True,
         exclusions_path=exclusions_path,
+        # A job that waits for one publication downloads that publication only.
+        # The rest of the page is still reported for review; it just does not
+        # land in quarantine again on every poll of the window.
+        download_match=job.expect or None,
     )
 
     findings = _findings(report)
+    # A source the registry opts out of probing ("verify_known": false, or a
+    # detection-only source) leaves its known documents unverified by design: its
+    # listing is still read, so a new or removed document still surfaces, but a
+    # file replaced under the same address does not. That is the registry's
+    # decision, not a failed scan, so it is named in the summary (never read as
+    # "every file unchanged") instead of failing every run. Unverified documents
+    # still fail a source that was meant to be probed.
+    not_probed = [source["source_id"] for source in report["sources"] if source.get("status") == "ok"
+                  and source.get("known_documents_verified") is False and source.get("unverified_documents")]
     errored = [source["source_id"] for source in report["sources"] if source.get("status") != "ok"
-               or source.get('verification_errors') or source.get('unverified_documents')
+               or source.get('verification_errors')
+               or (source.get('unverified_documents') and source["source_id"] not in not_probed)
                or not source.get('pages_scanned') or not source.get('documents_seen')]
     has_findings = any(findings.values())
 
@@ -306,6 +329,8 @@ def run_scheduled_job(
         "run_id": report["run_id"],
         "sources_scanned": [source["source_id"] for source in report["sources"]],
         "sources_errored": errored,
+        # listing read, known files not probed by registry decision (see above)
+        "sources_not_probed": not_probed,
         "manifest_checked": report["manifest_checked"],
         "findings": findings,
         "expected": job.expect,
@@ -315,7 +340,11 @@ def run_scheduled_job(
         "library_root": str(library_root.resolve()) if library_root else None,
         "registry_sha256": hashlib.sha256(registry_path.read_bytes()).hexdigest(),
         "download_requested": download,
+        # not scanned directly; reached through browser-import (never counted as ok)
+        "browser_only_sources": report.get("browser_only_sources", []),
     }
+    if zone_note:
+        summary["time_zone_note"] = zone_note
     code = EXIT_SOURCE_ERROR if errored else (EXIT_FINDINGS if has_findings else EXIT_NO_FINDINGS)
     summary["report_path"] = str(write_reports(state_dir, summary, code))
     return summary, code

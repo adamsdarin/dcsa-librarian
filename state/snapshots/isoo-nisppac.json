@@ -1,0 +1,429 @@
+{
+  "schema_version": 2,
+  "source_id": "isoo-nisppac",
+  "scanned_at": "2026-12-02T12:44:34Z",
+  "documents": {
+    "https://www.archives.gov/files/isoo/policy-documents/eo-12829-with-eo-13691-amendments.pdf": {
+      "inferred_filename": "eo-12829-with-eo-13691-amendments.pdf",
+      "sha256": null,
+      "etag": "\"1a0f3-57adcbf0-fa81e8784100d467;;;\"",
+      "last_modified": "Fri, 12 Aug 2016 13:15:28 GMT",
+      "content_length": "106739"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-bylaws-clean-version-2025.pdf": {
+      "inferred_filename": "nisppac-bylaws-clean-version-2025.pdf",
+      "sha256": null,
+      "etag": "\"25829-68529894-e9b316e2a479c509;;;\"",
+      "last_modified": "Wed, 18 Jun 2025 10:44:36 GMT",
+      "content_length": "153641"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-public-meeting-report-9-2-2026-final-combined.pdf": {
+      "inferred_filename": "nisppac-public-meeting-report-9-2-2026-final-combined.pdf",
+      "sha256": null,
+      "etag": "\"e80c3c-6b05d76d-c7d8ed1a7921cfb0;;;\"",
+      "last_modified": "Tue, 24 Nov 2026 18:29:01 GMT",
+      "content_length": "15207484"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-meeting-transcript-6.docx.pdf": {
+      "inferred_filename": "nisppac-meeting-transcript-6.docx.pdf",
+      "sha256": null,
+      "etag": "\"aadba-6af3086d-73988d812746f586;;;\"",
+      "last_modified": "Tue, 10 Nov 2026 12:05:01 GMT",
+      "content_length": "699834"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-public-meeting-report-3-18-2026-508.pdf": {
+      "inferred_filename": "nisppac-public-meeting-report-3-18-2026-508.pdf",
+      "sha256": null,
+      "etag": "\"64c7f7-6a319afc-c67fa1282186eeb5;;;\"",
+      "last_modified": "Tue, 16 Jun 2026 18:50:36 GMT",
+      "content_length": "6604791"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-meeting-march-18.-2026-qas.pdf": {
+      "inferred_filename": "nisppac-meeting-march-18.-2026-qas.pdf",
+      "sha256": null,
+      "etag": "\"134ee-6a901548-c2a928a11219d551;;;\"",
+      "last_modified": "Thu, 27 Aug 2026 10:45:28 GMT",
+      "content_length": "79086"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-public-meeting-transcript-3-18-2026-508.pdf": {
+      "inferred_filename": "nisppac-public-meeting-transcript-3-18-2026-508.pdf",
+      "sha256": null,
+      "etag": "\"64968-6a319c47-bc9847d800a92e4c;;;\"",
+      "last_modified": "Tue, 16 Jun 2026 18:56:07 GMT",
+      "content_length": "412008"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-committee-report-5-28-2025-signed-combined.pdf": {
+      "inferred_filename": "nisppac-committee-report-5-28-2025-signed-combined.pdf",
+      "sha256": null,
+      "etag": "\"94b338-68a31ffd-78e25d348c285d3a;;;\"",
+      "last_modified": "Mon, 18 Aug 2025 12:43:41 GMT",
+      "content_length": "9745208"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-public-meeting-transcript-may-28-2025.pdf": {
+      "inferred_filename": "nisppac-public-meeting-transcript-may-28-2025.pdf",
+      "sha256": null,
+      "etag": "\"75d06-68a34a0e-cd684ed6a7a72a4c;;;\"",
+      "last_modified": "Mon, 18 Aug 2025 15:43:10 GMT",
+      "content_length": "482566"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/november-13-2024-nisppac-committee-report.pdf": {
+      "inferred_filename": "november-13-2024-nisppac-committee-report.pdf",
+      "sha256": null,
+      "etag": "\"36efd6-67a0d93f-e372ddeaea6c0e51;;;\"",
+      "last_modified": "Mon, 03 Feb 2025 14:57:03 GMT",
+      "content_length": "3600342"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/may-1-2024-nisppac-meeting-report.pdf": {
+      "inferred_filename": "may-1-2024-nisppac-meeting-report.pdf",
+      "sha256": null,
+      "etag": "\"19c6d1-679a32c9-f2c4ec5cd9ccb05e;;;\"",
+      "last_modified": "Wed, 29 Jan 2025 13:53:13 GMT",
+      "content_length": "1689297"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-11-15-2023.pdf": {
+      "inferred_filename": "nisppac-11-15-2023.pdf",
+      "sha256": null,
+      "etag": "\"12b4b7b-65f03d02-1abf9d2ccb2ee1a5;;;\"",
+      "last_modified": "Tue, 12 Mar 2024 11:31:14 GMT",
+      "content_length": "19614587"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-meeting-june-5-2023.pdf": {
+      "inferred_filename": "nisppac-meeting-june-5-2023.pdf",
+      "sha256": null,
+      "etag": "\"780569-65c27ecd-b53bc4632183df15;;;\"",
+      "last_modified": "Tue, 06 Feb 2024 18:47:41 GMT",
+      "content_length": "7865705"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-meeting-november-2-2022.pdf": {
+      "inferred_filename": "nisppac-meeting-november-2-2022.pdf",
+      "sha256": null,
+      "etag": "\"861df5-63da9952-edc310d112567a17;;;\"",
+      "last_modified": "Wed, 01 Feb 2023 16:54:42 GMT",
+      "content_length": "8789493"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-april-2022.pdf": {
+      "inferred_filename": "nisppac-april-2022.pdf",
+      "sha256": null,
+      "etag": "\"9af406-62f25a39-e1e2613cf4c39338;;;\"",
+      "last_modified": "Tue, 09 Aug 2022 12:59:37 GMT",
+      "content_length": "10155014"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/national-industrial-security-program-policy-advisory-committee-meeting-october-27-2021.pdf": {
+      "inferred_filename": "national-industrial-security-program-policy-advisory-committee-meeting-october-27-2021.pdf",
+      "sha256": null,
+      "etag": "\"aafa3a-61faa6e7-8d7385a73d85b672;;;\"",
+      "last_modified": "Wed, 02 Feb 2022 15:44:39 GMT",
+      "content_length": "11205178"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-april-14-2021.pdf": {
+      "inferred_filename": "nisppac-april-14-2021.pdf",
+      "sha256": null,
+      "etag": "\"5d2f3b-60eef5a2-a3e517b5efc74013;;;\"",
+      "last_modified": "Wed, 14 Jul 2021 14:33:06 GMT",
+      "content_length": "6106939"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-november-18-2020.pdf": {
+      "inferred_filename": "nisppac-november-18-2020.pdf",
+      "sha256": null,
+      "etag": "\"38ab41-601ab6a6-13a00aeb9c503b50;;;\"",
+      "last_modified": "Wed, 03 Feb 2021 14:43:50 GMT",
+      "content_length": "3713857"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-minutes-july-15-2020.pdf": {
+      "inferred_filename": "nisppac-minutes-july-15-2020.pdf",
+      "sha256": null,
+      "etag": "\"47f7b8-627a6631-ea42fa39a03d9459;;;\"",
+      "last_modified": "Tue, 10 May 2022 13:18:41 GMT",
+      "content_length": "4716472"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-november-20-2019.pdf": {
+      "inferred_filename": "nisppac-november-20-2019.pdf",
+      "sha256": null,
+      "etag": "\"20c1f2-5e4c475c-2bf34abffa1d8938;;;\"",
+      "last_modified": "Tue, 18 Feb 2020 20:21:48 GMT",
+      "content_length": "2146802"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-july-18-2019-final.pdf": {
+      "inferred_filename": "nisppac-july-18-2019-final.pdf",
+      "sha256": null,
+      "etag": "\"387afe-5dc44946-4df9bcd2df922da8;;;\"",
+      "last_modified": "Thu, 07 Nov 2019 16:41:42 GMT",
+      "content_length": "3701502"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-march-13-2019-final.pdf": {
+      "inferred_filename": "nisppac-march-13-2019-final.pdf",
+      "sha256": null,
+      "etag": "\"467299-5cf02cf0-4b6d136654f7739;;;\"",
+      "last_modified": "Thu, 30 May 2019 19:20:16 GMT",
+      "content_length": "4616857"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-november-15-2018-final.pdf": {
+      "inferred_filename": "nisppac-november-15-2018-final.pdf",
+      "sha256": null,
+      "etag": "\"6043c8-5c86af9b-5eb8dc7e304a87b2;;;\"",
+      "last_modified": "Mon, 11 Mar 2019 18:57:31 GMT",
+      "content_length": "6308808"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-minutes-july-19-2018.pdf": {
+      "inferred_filename": "nisppac-minutes-july-19-2018.pdf",
+      "sha256": null,
+      "etag": "\"403b14-5b968a34-c6e91bd57daad5c4;;;\"",
+      "last_modified": "Mon, 10 Sep 2018 15:13:56 GMT",
+      "content_length": "4209428"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-3-14-2018.pdf": {
+      "inferred_filename": "nisppac-3-14-2018.pdf",
+      "sha256": null,
+      "etag": "\"1555bc1-5af1c8f6-2ba7d37241821e60;;;\"",
+      "last_modified": "Tue, 08 May 2018 15:57:42 GMT",
+      "content_length": "22371265"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-nov-1-2017-meeting-minutes-final-121317.pdf": {
+      "inferred_filename": "nisppac-nov-1-2017-meeting-minutes-final-121317.pdf",
+      "sha256": null,
+      "etag": "\"657c78-5a423ff7-c441bbc8c644186;;;\"",
+      "last_modified": "Tue, 26 Dec 2017 12:26:31 GMT",
+      "content_length": "6651000"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/NISPPAC%20meeting-May-2017.pdf": {
+      "inferred_filename": "NISPPAC meeting-May-2017.pdf",
+      "sha256": null,
+      "etag": "\"51240d-5947e109-6a2a4143b24bdd1a;;;\"",
+      "last_modified": "Mon, 19 Jun 2017 14:34:49 GMT",
+      "content_length": "5317645"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Minutes%20NISPPAC%2010Nov2016.pdf": {
+      "inferred_filename": "Minutes NISPPAC 10Nov2016.pdf",
+      "sha256": null,
+      "etag": "\"9970cc-587933e7-bfc0fd5a29ff3688;;;\"",
+      "last_modified": "Fri, 13 Jan 2017 20:09:11 GMT",
+      "content_length": "10055884"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/meeting-jun-2016.pdf": {
+      "inferred_filename": "meeting-jun-2016.pdf",
+      "sha256": null,
+      "etag": "\"52b27f-580e3be7-68cc5d111c39821a;;;\"",
+      "last_modified": "Mon, 24 Oct 2016 16:50:47 GMT",
+      "content_length": "5419647"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/meeting-apr-2016.pdf": {
+      "inferred_filename": "meeting-apr-2016.pdf",
+      "sha256": null,
+      "etag": "\"6770f6-580e3c51-2203c0643813ea76;;;\"",
+      "last_modified": "Mon, 24 Oct 2016 16:52:33 GMT",
+      "content_length": "6779126"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/meeting-nov-2015.pdf": {
+      "inferred_filename": "meeting-nov-2015.pdf",
+      "sha256": null,
+      "etag": "\"4cc280-57adcbe7-23af0c479fce7dbb;;;\"",
+      "last_modified": "Fri, 12 Aug 2016 13:15:19 GMT",
+      "content_length": "5030528"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/meeting-july-2015.pdf": {
+      "inferred_filename": "meeting-july-2015.pdf",
+      "sha256": null,
+      "etag": "\"39c4ec-57adcbe8-fd925e2ba342a5f6;;;\"",
+      "last_modified": "Fri, 12 Aug 2016 13:15:20 GMT",
+      "content_length": "3785964"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/meeting-march-2015.pdf": {
+      "inferred_filename": "meeting-march-2015.pdf",
+      "sha256": null,
+      "etag": "\"56c731-57adcbe7-9ace23c0fbd1e55a;;;\"",
+      "last_modified": "Fri, 12 Aug 2016 13:15:19 GMT",
+      "content_length": "5687089"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/latoya-coleman-bio.pdf": {
+      "inferred_filename": "latoya-coleman-bio.pdf",
+      "sha256": null,
+      "etag": "\"1d007-6acf8108-1495ae47d30d2e3b;;;\"",
+      "last_modified": "Wed, 14 Oct 2026 13:18:00 GMT",
+      "content_length": "118791"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/andrews-bio-apr2026.docx.pdf": {
+      "inferred_filename": "andrews-bio-apr2026.docx.pdf",
+      "sha256": null,
+      "etag": "\"51e410-6a75d1f4-db7285a1284ec2eb;;;\"",
+      "last_modified": "Fri, 07 Aug 2026 12:39:16 GMT",
+      "content_length": "5366800"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/marks-bio.pdf": {
+      "inferred_filename": "marks-bio.pdf",
+      "sha256": null,
+      "etag": "\"c0e6dd-6af1de84-e58d834e8411edd5;;;\"",
+      "last_modified": "Mon, 09 Nov 2026 14:53:56 GMT",
+      "content_length": "12642013"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/stolkey-chris-bio-dec-2024.pdf": {
+      "inferred_filename": "stolkey-chris-bio-dec-2024.pdf",
+      "sha256": null,
+      "etag": "\"152e1-679b9c4d-f3cc6eb963f6190c;;;\"",
+      "last_modified": "Thu, 30 Jan 2025 15:35:41 GMT",
+      "content_length": "86753"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/sowell-bio-september-2024-nisppac.pdf": {
+      "inferred_filename": "sowell-bio-september-2024-nisppac.pdf",
+      "sha256": null,
+      "etag": "\"15d37-67a2202b-fdfcf7c200634a5b;;;\"",
+      "last_modified": "Tue, 04 Feb 2025 14:11:55 GMT",
+      "content_length": "89399"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/jennie-hardy-bio-june-2026.pdf": {
+      "inferred_filename": "jennie-hardy-bio-june-2026.pdf",
+      "sha256": null,
+      "etag": "\"3af4c-6a329deb-e7d6ba1a9f769575;;;\"",
+      "last_modified": "Wed, 17 Jun 2026 13:15:23 GMT",
+      "content_length": "241484"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/leonard-moss-apl-bio-september-2025-508.pdf": {
+      "inferred_filename": "leonard-moss-apl-bio-september-2025-508.pdf",
+      "sha256": null,
+      "etag": "\"344f2-68daa6a1-b93300960d905b31;;;\"",
+      "last_modified": "Mon, 29 Sep 2025 15:32:49 GMT",
+      "content_length": "214258"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/lisa-reidy-bio-2026-v.1.pdf": {
+      "inferred_filename": "lisa-reidy-bio-2026-v.1.pdf",
+      "sha256": null,
+      "etag": "\"13f3d-6abd484e-6949a2bac45f28c3;;;\"",
+      "last_modified": "Wed, 30 Sep 2026 17:35:10 GMT",
+      "content_length": "81725"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/stephen-barbieri-bio.pdf": {
+      "inferred_filename": "stephen-barbieri-bio.pdf",
+      "sha256": null,
+      "etag": "\"2b797-679b9adf-bf05be74c447779f;;;\"",
+      "last_modified": "Thu, 30 Jan 2025 15:29:35 GMT",
+      "content_length": "178071"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/updated-borrero-jones-bio-2026.pdf": {
+      "inferred_filename": "updated-borrero-jones-bio-2026.pdf",
+      "sha256": null,
+      "etag": "\"2e67f-6abd6536-1b069e0320661b44;;;\"",
+      "last_modified": "Wed, 30 Sep 2026 19:38:30 GMT",
+      "content_length": "190079"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/vaughn-simon-bio.pdf": {
+      "inferred_filename": "vaughn-simon-bio.pdf",
+      "sha256": null,
+      "etag": "\"53309-67a22d75-b4dee00aeb7dcc05;;;\"",
+      "last_modified": "Tue, 04 Feb 2025 15:08:37 GMT",
+      "content_length": "340745"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/bio-aghdam-isoo-june-2025.pdf": {
+      "inferred_filename": "bio-aghdam-isoo-june-2025.pdf",
+      "sha256": null,
+      "etag": "\"1c2b0-6aff4adc-acfddafa4619d86b;;;\"",
+      "last_modified": "Thu, 19 Nov 2026 19:15:40 GMT",
+      "content_length": "115376"
+    },
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/kim-colon-bio.pdf": {
+      "inferred_filename": "kim-colon-bio.pdf",
+      "sha256": null,
+      "etag": "\"38cd1-679ba086-60b8b407e0f4a72a;;;\"",
+      "last_modified": "Thu, 30 Jan 2025 15:53:42 GMT",
+      "content_length": "232657"
+    }
+  },
+  "document_urls": [
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/andrews-bio-apr2026.docx.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/bio-aghdam-isoo-june-2025.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/jennie-hardy-bio-june-2026.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/kim-colon-bio.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/latoya-coleman-bio.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/leonard-moss-apl-bio-september-2025-508.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/lisa-reidy-bio-2026-v.1.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/sowell-bio-september-2024-nisppac.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/stephen-barbieri-bio.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/stolkey-chris-bio-dec-2024.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/updated-borrero-jones-bio-2026.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Bios/vaughn-simon-bio.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/Minutes%20NISPPAC%2010Nov2016.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/NISPPAC%20meeting-May-2017.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/marks-bio.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/may-1-2024-nisppac-meeting-report.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/meeting-apr-2016.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/meeting-july-2015.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/meeting-jun-2016.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/meeting-march-2015.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/meeting-nov-2015.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/national-industrial-security-program-policy-advisory-committee-meeting-october-27-2021.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-11-15-2023.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-3-14-2018.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-april-14-2021.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-april-2022.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-bylaws-clean-version-2025.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-committee-report-5-28-2025-signed-combined.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-july-18-2019-final.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-march-13-2019-final.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-meeting-june-5-2023.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-meeting-march-18.-2026-qas.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-meeting-november-2-2022.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-meeting-transcript-6.docx.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-minutes-july-15-2020.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-minutes-july-19-2018.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-nov-1-2017-meeting-minutes-final-121317.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-november-15-2018-final.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-november-18-2020.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-november-20-2019.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-public-meeting-report-3-18-2026-508.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-public-meeting-report-9-2-2026-final-combined.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-public-meeting-transcript-3-18-2026-508.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/nisppac-public-meeting-transcript-may-28-2025.pdf",
+    "https://www.archives.gov/files/isoo/oversight-groups/nisppac/november-13-2024-nisppac-committee-report.pdf",
+    "https://www.archives.gov/files/isoo/policy-documents/eo-12829-with-eo-13691-amendments.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.archives.gov/isoo/oversight-groups/nisppac",
+      "content_type": "text/html",
+      "etag": "W/\"1796215481-0\"",
+      "last_modified": "Wed, 02 Dec 2026 12:44:41 GMT",
+      "content_length": "",
+      "final_url": "https://www.archives.gov/isoo/oversight-groups/nisppac",
+      "redirect_chain": [],
+      "sha256": "3af6211a43097c9637df4fc0f8979ca28f0d527f70639491144748728bc13e73"
+    },
+    {
+      "url": "https://www.archives.gov/isoo/oversight-groups/nisppac/charter.html",
+      "content_type": "text/html",
+      "etag": "W/\"1796215476-0\"",
+      "last_modified": "Wed, 02 Dec 2026 12:44:36 GMT",
+      "content_length": "",
+      "final_url": "https://www.archives.gov/isoo/oversight-groups/nisppac/charter.html",
+      "redirect_chain": [],
+      "sha256": "f367e5c04f65cb21f5e73f7c8beddff4953201138df7be05254aae860528f147"
+    },
+    {
+      "url": "https://www.archives.gov/isoo/oversight-groups/nisppac/bylaws.html",
+      "content_type": "text/html",
+      "etag": "W/\"1796215484-0\"",
+      "last_modified": "Wed, 02 Dec 2026 12:44:44 GMT",
+      "content_length": "",
+      "final_url": "https://www.archives.gov/isoo/oversight-groups/nisppac/bylaws.html",
+      "redirect_chain": [],
+      "sha256": "bab48de9e9f921b5db1817b24ba0b29809c54f4c5104b0f0826b81f8779dd631"
+    },
+    {
+      "url": "https://www.archives.gov/isoo/oversight-groups/nisppac/committee.html",
+      "content_type": "text/html",
+      "etag": "W/\"1796214173-0\"",
+      "last_modified": "Wed, 02 Dec 2026 12:22:53 GMT",
+      "content_length": "",
+      "final_url": "https://www.archives.gov/isoo/oversight-groups/nisppac/committee.html",
+      "redirect_chain": [],
+      "sha256": "44444a0153bc9207b70255febf7f823b5f7fa7f450f1ba41f8c1ef43f27783de"
+    },
+    {
+      "url": "https://www.archives.gov/isoo/oversight-groups/nisppac/membership.html",
+      "content_type": "text/html",
+      "etag": "W/\"1796215479-0\"",
+      "last_modified": "Wed, 02 Dec 2026 12:44:39 GMT",
+      "content_length": "",
+      "final_url": "https://www.archives.gov/isoo/oversight-groups/nisppac/membership.html",
+      "redirect_chain": [],
+      "sha256": "d4b8f3ed5ada365362550f2301f57e879bef6525c6fc2ab28ee601e845d12ef9"
+    }
+  ]
+}

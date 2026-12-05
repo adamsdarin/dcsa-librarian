@@ -7,16 +7,186 @@
     "delay_seconds": 0.75,
     "max_response_bytes": 104857600
   },
+  "scopes": {
+    "dod-security": {
+      "series": ["5200", "5205", "5210", "5220", "5230", "5240"],
+      "numbers": ["DoDD 5105.42", "DoDD 5143.01", "DoDI 1400.25 V731", "DoDI 5000.83", "DoDI 8500.01"],
+      "terms": ["personnel security", "security clearance", "vetting", "classified", "industrial security", "insider threat", "controlled unclassified information", "CUI", "counterintelligence", "special access program", "SAP", "SCI", "sensitive compartmented", "foreign disclosure", "information security"],
+      "exclude_terms": ["Range Clearance", "Classified Title"],
+      "note": "Series and watchlist from REQUIREMENTS.md section 3. A subject term alone pulls in an off-topic issuance now and then: add it to exclude_numbers or exclude_terms rather than narrowing the terms. Found 2026-11-18: 'Operational Range Clearance' (explosives) and the 'Classified Title' placeholder rows."
+    },
+    "odni-policy": {
+      "terms": ["ICD", "ICS", "ICPG", "Intelligence Community Directive", "Intelligence Community Standard", "Intelligence Community Policy", "ODNI Instruction", "Security Executive Agent", "SEAD", "personnel security", "insider threat", "security clearance", "vetting", "classification", "classified"],
+      "exclude_terms": ["FOIA", "Annual Report", "Press Kit", "Reasonable Accommodation", "No FEAR"]
+    },
+    "ncsc-vetting": {
+      "terms": ["insider threat", "personnel security", "vetting", "security clearance", "continuous evaluation", "continuous vetting", "Security Executive Agent", "SEAD", "NITTF", "maturity framework", "minimum standards"]
+    },
+    "oversight": {
+      "terms": ["DCSA", "Defense Counterintelligence and Security Agency", "National Industrial Security", "NISP", "industrial security", "personnel security", "personnel vetting", "security clearance", "background investigation", "suitability", "NBIS", "National Background Investigation Services", "continuous vetting", "continuous evaluation", "insider threat", "Trusted Workforce", "controlled unclassified information", "CUI", "classified information"],
+      "note": "First pass for reports, memos and notices (REQUIREMENTS.md R6): applied to the title and summary before anything is downloaded. What passes is read in full against config/triage_rubric.json."
+    },
+    "opm-vetting": {
+      "terms": ["suitability", "fitness", "credential", "credentialing", "vetting", "background investigation", "personnel security", "security clearance", "Trusted Workforce", "HSPD-12", "PIV", "national security position", "SF-86", "SF 86", "SF-85"]
+    },
+    "dod-security-forms": {
+      "forms": ["DD 254", "DD 441", "DD 441-1", "DD 2345", "DD 2501", "DD 1848", "DD 2024", "DD 2275-1", "DD 2275-2", "DD 2275-3", "DD 2625", "DD 2836", "DD 2843", "DD 2881", "DD 2962v2", "DD 3134", "DD 3230"],
+      "note": "Forms watch watchlist (owner, 2026-12-01: \"cover if and when DoD forms get updated\"; a watchlist of the security forms FSOs use, not every form). DD 254, 441, 441-1, 2345 and 2501 are the owner's; the rest were added on 2026-12-01 because their WHS titles are plainly industrial, personnel or information security: 1848 SCI debriefing, 2024 classification guide data elements, 2275-1/-2/-3 NSC information cover sheets, 2625 CCI briefing, 2836 SAP indoctrination agreement, 2843 classified material destruction record, 2881 NATO Secret label, 2962v2 PSSAR, 3134 limited access authorization, 3230 CUI nondisclosure agreement. Considered and left out (title not plainly security): 1435 COMSEC maintenance training record, 1910 public release clearance request, 1911 materiel courier receipt, 2835 program access request, 2875 SAAR. A number matches exactly: DD 441 does not cover DD 441-1."
+    },
+    "gsa-security-forms": {
+      "forms": ["SF 312", "SF 328", "SF 700", "SF 701", "SF 702", "SF 714"],
+      "note": "Forms watch: the Standard Forms used in clearances and industrial security that GSA publishes (owner, 2026-12-01). SF 86 is watched at OPM, its owner, not in GSA's copy."
+    },
+    "opm-security-forms": {
+      "forms": ["SF 86"],
+      "note": "Forms watch: the SF 86 at OPM (owner, 2026-12-01)."
+    },
+    "dod-cyber": {
+      "numbers": [
+        "DoDI 8510.01",
+        "DoDI 8582.01",
+        "DoDD 8140.01",
+        "DoDM 8140.03"
+      ],
+      "terms": [
+        "cybersecurity",
+        "defense industrial base"
+      ],
+      "exclude_numbers": [
+        "DoDI 5000.60"
+      ],
+      "exclude_terms": [
+        "Range Clearance",
+        "Classified Title"
+      ],
+      "exclude_scope": "dod-security",
+      "note": "Contractor-facing cybersecurity issuances on the WHS listings (owner, 2026-12-04, R39): DoDI 8510.01 (RMF), DoDI 8582.01 (non-DoD systems holding nonpublic DoD information), DoDD 8140.01 and DoDM 8140.03 (cyberspace workforce), and any issuance whose subject says cybersecurity or defense industrial base. Read by the dod-issuances-*-cyber sources, beside dod-security, so that their first scan records a baseline instead of reporting every newly covered issuance as new. exclude_scope leaves to dod-security every issuance it covers (DoDI 8500.01, DoDI 5205.13), so one issuance is not reported twice; DoDI 5000.60 (defense industrial capabilities assessments) names the industrial base but is acquisition policy, not security."
+    },
+    "dfars-overhaul-security": {
+      "terms": [
+        "Part 204",
+        "Part 239",
+        "Part 240",
+        "Overhaul Part 52"
+      ],
+      "exclude_terms": [
+        "Attachment",
+        "Line Out"
+      ],
+      "extensions": [
+        ".pdf"
+      ],
+      "note": "The Revolutionary FAR Overhaul deviations that carry security text (R39): DFARS Part 204 (204.73 and 204.75 until they move), Part 239 (information technology), Part 240 (240.370 covered defense information, 240.371 CMMC, 240.372 classified information) and the clauses (FAR Part 52). Only the signed deviation memos (PDF, kept by extensions): the attachments and line-outs are Word files the Archivist's plan command does not take, and each attachment is named in its memo."
+    },
+    "dfars-deviation-security": {
+      "terms": [
+        "classified",
+        "security",
+        "cybersecurity",
+        "cyber",
+        "threat",
+        "supply chain",
+        "covered defense information",
+        "controlled unclassified information",
+        "CUI",
+        "foreign ownership",
+        "counterintelligence",
+        "telecommunications",
+        "video surveillance",
+        "semiconductor"
+      ],
+      "exclude_terms": [
+        "Attachment"
+      ],
+      "extensions": [
+        ".pdf"
+      ],
+      "note": "First pass for DoD's current class deviations (R39): most are off-topic (flatware, fuel, flags), so only a subject naming security, cyber, threats, the supply chain or classified contracts passes, and what passes is triaged against config/triage_rubric.json. Only the signed memos (PDF, kept by extensions), not the Word attachments."
+    },
+    "nsa-media-destruction": {
+      "terms": [
+        "EPL",
+        "Evaluated Products",
+        "Policy Manual 9-12",
+        "Sanitization",
+        "Destruction"
+      ],
+      "note": "NSA's Evaluated Products Lists and its storage device sanitization manual (R39). The page also carries site-wide links (reasonable accommodation, strategic plans) that are not media destruction guidance."
+    },
+    "nist-cui-publications": {
+      "exclude_terms": [
+        "xlsx",
+        "comment template"
+      ],
+      "extensions": [
+        ".pdf"
+      ],
+      "note": "The NIST SP 800-171, 800-171A, 800-172 and 800-172A pages and the SP 800-88 pages (R39): every PDF they link, all versions and drafts; spreadsheets, Word files and comment templates, which the Archivist's plan command does not take, are left out by extensions whatever their link text says."
+    },
+    "dod-cio-contractor": {
+      "terms": [
+        "Defense Industrial Base",
+        "DIB",
+        "FedRAMP",
+        "Cloud Service Provider",
+        "Cloud Service Offering",
+        "Supply Chain",
+        "SCRM",
+        "Small Business",
+        "Non-Government Owned"
+      ],
+      "exclude_terms": [
+        "CMMC",
+        "8140"
+      ],
+      "note": "The DoD (Department of War) CIO Library documents that bear on contractors (R39): the DIB cybersecurity strategy, the FedRAMP Moderate equivalency memo and other cloud service provider or offering memos, supply chain risk management, the small business ATO brief and the non-government owned mobile devices memo. The rest of the Library is internal DoD IT. CMMC documents are the dodcio-cmmc source's (the CMMC FAQ is linked here too), and the 8140 cyber workforce issuances the WHS watch's."
+    },
+    "omb-security": {
+      "terms": [
+        "cybersecurity",
+        "security",
+        "secure",
+        "cryptography",
+        "logging",
+        "zero trust",
+        "personnel vetting",
+        "security clearance",
+        "suitability",
+        "credential",
+        "classified",
+        "controlled unclassified information",
+        "insider threat",
+        "supply chain",
+        "Federal Acquisition Regulation"
+      ],
+      "exclude_terms": [
+        "Homeland Security",
+        "Social Security"
+      ],
+      "note": "First pass for OMB memoranda (R39): only a subject naming security, cryptography, logging, zero trust, vetting, classified information, CUI, the supply chain or the FAR passes, and what passes is triaged. OMB memos bind federal agencies; they reach contractors only through contracts."
+    },
+    "dcsa-cui": {
+      "exclude_terms": [
+        "Strategic Execution Plan"
+      ],
+      "note": "DCSA's CUI pages for industry (R39): every document they list except the site-wide DCSA Strategic Execution Plan."
+    },
+    "dod-cio-cmmc": {
+      "exclude_terms": ["Strategic Plan"],
+      "note": "CMMC watch (owner, 2026-12-04). Every document the DoD CIO CMMC pages list is in scope except the site-wide 'Strategic Plan' link (FulcrumAdvStrat.pdf, DoD CIO's IT strategy, linked from every page, not CMMC). No inclusion terms, so a new CMMC document is caught whatever its link text says."
+    }
+  },
   "sources": [
     {
       "id": "dcsa-nisp-tools",
       "enabled": true,
       "url": "https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/NISP-Tools-Resources/",
       "allowed_domains": ["dcsa.mil"],
-      "max_depth": 0,
-      "max_pages": 1,
+      "max_depth": 1,
+      "max_pages": 4,
+      "crawl_path_prefix": "/Industrial-Security/National-Industrial-Security-Program-Oversight/NISP-Tools-Resources/",
       "authority_hint": "dcsa_official_guidance_or_tool",
-      "note": "Also the published home of the Voice of Industry newsletters, but they sit behind an in-page tab. If a scan of this source reports no VOI PDFs, the tab is not in the served HTML and this source needs the browser-import fallback."
+      "note": "Since DCSA's redesign (found 2026-11-30) this hub page lists only a few documents and links two child pages under its own path: NISP-Resources/ (guides, forms and the ISLs) and Voice-of-Industry-VOI-Newsletters/ (the issues, 2021 onward). The scope is the hub plus pages one link below it under this path; owner decision 2026-11-30. If a scan reports no VOI PDFs, DCSA has moved them again: open the hub in a browser before concluding nothing was published."
     },
     {
       "id": "dcsa-entity-vetting-fcl",
@@ -52,29 +222,37 @@
     {
       "id": "dcsa-niss-isls",
       "enabled": true,
-      "url": "https://www.dcsa.mil/Systems-Applications/National-Industrial-Security-System-NISS/",
-      "allowed_domains": ["dcsa.mil"],
+      "url": "https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/NISP-Tools-Resources/NISP-Resources/",
+      "allowed_domains": ["dcsa.mil", "open.defense.gov"],
       "max_depth": 0,
       "max_pages": 1,
-      "authority_hint": "dcsa_industrial_security_letter"
+      "watch_from_baseline": true,
+      "authority_hint": "dcsa_industrial_security_letter",
+      "note": "Repointed 2026-12-02 (owner): DCSA's 2026-11-30 redesign retired the old NISS page (404); the ISLs are now listed on NISP Resources, under the NISP Tools hub. The VOI watch's dcsa-nisp-tools also reads this page but downloads only the VOI it expects, so Policy watch (job policy-watch-nisp) owns the ISLs. That page links most of its PDFs, ISL 2026-01, 2024-02 and 2021-02 among them, on dcsa.dod.afpims.mil, which is inaccessible (Python does not trust its DoD certificate, and the owner found the files fail even on a machine with DoD certificates, 2026-12-02); owner: skip them, so that host is deliberately not an allowed domain and its links are ignored. Consequence: an ISL linked only there is not noticed until DCSA links a reachable copy. ISL 2024-01 is linked on open.defense.gov and still read. Before the redesign the ISL files were under https://www.dcsa.mil/Portals/91/Documents/CTP/tools/, and those addresses still served the PDFs on 2026-12-02. watch_from_baseline added with the repoint so the first scan of the new page records a baseline instead of quarantining every listed document."
     },
     {
       "id": "dcsa-cui-resources",
       "enabled": true,
-      "url": "https://www.dcsa.mil/Industrial-Security/Controlled-Unclassified-Information-CUI/Resources/",
+      "url": "https://www.dcsa.mil/Industrial-Security/Controlled-Unclassified-Information-CUI/Controlled-Unclassified-Information-CUI-Resources/",
       "allowed_domains": ["dcsa.mil"],
       "max_depth": 0,
       "max_pages": 1,
-      "authority_hint": "dcsa_official_guidance_or_tool"
+      "scope": "dcsa-cui",
+      "watch_from_baseline": true,
+      "authority_hint": "dcsa_official_guidance_or_tool",
+      "note": "DCSA's CUI resources for industry (17 documents on 2026-12-04, all on dcsa.mil: CUI 101, the Roadmap to Compliance, the FAQ, destruction guidance, the self-inspection tool, the quarterly newsletter). Repointed 2026-12-04: DCSA's 2026-11-30 redesign moved the page to this address, and the old one (/Controlled-Unclassified-Information-CUI/Resources/) answered 200 with the parent CUI page, so the source read as working while it saw none of these documents. dcsa.mil answers 200 with a parent page for made-up sub-paths: check a repointed address by its title and content. watch_from_baseline added with the repoint so that the first scan of the new page records a baseline. Also read by Policy watch (job policy-watch-nisp). Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
     },
     {
       "id": "dcsa-cui-policy-training",
       "enabled": true,
-      "url": "https://www.dcsa.mil/Industrial-Security/Controlled-Unclassified-Information-CUI/Policy-and-Training/",
+      "url": "https://www.dcsa.mil/Industrial-Security/Controlled-Unclassified-Information-CUI/Controlled-Unclassified-Information-CUI-Policy-and-Training/",
       "allowed_domains": ["dcsa.mil"],
       "max_depth": 0,
       "max_pages": 1,
-      "authority_hint": "dcsa_official_guidance_or_training"
+      "scope": "dcsa-cui",
+      "watch_from_baseline": true,
+      "authority_hint": "dcsa_official_guidance_or_training",
+      "note": "DCSA's CUI policy and training page (the training reference guide for industry). Repointed 2026-12-04: DCSA's 2026-11-30 redesign moved the page to this address, and the old one (/Controlled-Unclassified-Information-CUI/Policy-and-Training/) answered 200 with the parent CUI page, so the source read as working while it saw none of these documents. dcsa.mil answers 200 with a parent page for made-up sub-paths: check a repointed address by its title and content. watch_from_baseline added with the repoint so that the first scan of the new page records a baseline. Also read by Policy watch (job policy-watch-nisp). Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
     },
     {
       "id": "dcsa-diss-resources",
@@ -110,22 +288,16 @@
       "authority_hint": "doha_case_research_not_controlling_policy"
     },
     {
-      "id": "ecfr-nispom",
+      "id": "ecfr-amendments",
       "enabled": true,
-      "url": "https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-D/part-117",
+      "kind": "ecfr_versions",
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json",
       "allowed_domains": ["ecfr.gov"],
-      "max_depth": 0,
-      "max_pages": 1,
-      "authority_hint": "controlling_regulation"
-    },
-    {
-      "id": "ecfr-cui",
-      "enabled": true,
-      "url": "https://www.ecfr.gov/current/title-32/subtitle-B/chapter-XX/part-2002",
-      "allowed_domains": ["ecfr.gov"],
-      "max_depth": 0,
-      "max_pages": 1,
-      "authority_hint": "controlling_regulation"
+      "title": 32,
+      "parts": ["117", "2001", "2002", "2004"],
+      "acquire": false,
+      "authority_hint": "controlling_regulation",
+      "note": "Detection only: the newest amendment date of each part from the eCFR versioner API. Replaces ecfr-nispom and ecfr-cui, which failed from 2026-11 on: eCFR sends scripted page requests to a block page (unblock.federalregister.gov). eCFR's robots.txt disallows its full-text API, so the text of an amendment is acquired from federal-register-api (the final rule) instead. Never try to get past the block page."
     },
     {
       "id": "nara-cui-policy",
@@ -137,31 +309,781 @@
       "authority_hint": "cui_executive_agent_guidance"
     },
     {
-      "id": "dod-issuances",
+      "id": "dod-issuances-dodd",
       "enabled": true,
-      "url": "https://www.esd.whs.mil/DD/DoD-Issuances/",
+      "kind": "issuance_table",
+      "url": "https://www.esd.whs.mil/Directives/issuances/dodd/",
       "allowed_domains": ["esd.whs.mil"],
-      "max_depth": 0,
-      "max_pages": 1,
-      "authority_hint": "dod_issuance"
+      "issuance_type": "D",
+      "scope": "dod-security",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_issuance",
+      "note": "DoD Directives: one document per row of the Directives Division table (number, issue date, subject, change number and date, PDF). The PDF address carries a ?ver= token that changes on every revision, so a row is tracked by its issuance number (listing_key). Replaces the landing-page source dod-issuances, which listed process files only. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "dod-issuances-dodi",
+      "enabled": true,
+      "kind": "issuance_table",
+      "url": "https://www.esd.whs.mil/Directives/issuances/dodi/",
+      "allowed_domains": ["esd.whs.mil"],
+      "issuance_type": "I",
+      "scope": "dod-security",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_issuance",
+      "note": "DoD Instructions: one document per row of the Directives Division table (number, issue date, subject, change number and date, PDF). The PDF address carries a ?ver= token that changes on every revision, so a row is tracked by its issuance number (listing_key). Replaces the landing-page source dod-issuances, which listed process files only. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "dod-issuances-dodm",
+      "enabled": true,
+      "kind": "issuance_table",
+      "url": "https://www.esd.whs.mil/Directives/issuances/dodm/",
+      "allowed_domains": ["esd.whs.mil"],
+      "issuance_type": "M",
+      "scope": "dod-security",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_issuance",
+      "note": "DoD Manuals: one document per row of the Directives Division table (number, issue date, subject, change number and date, PDF). The PDF address carries a ?ver= token that changes on every revision, so a row is tracked by its issuance number (listing_key). Replaces the landing-page source dod-issuances, which listed process files only. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "dod-issuances-dtm",
+      "enabled": true,
+      "kind": "issuance_table",
+      "url": "https://www.esd.whs.mil/Directives/issuances/dtm/",
+      "allowed_domains": ["esd.whs.mil"],
+      "scope": "dod-security",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_issuance",
+      "note": "Directive-type Memorandums: one document per row of the Directives Division table (number, issue date, subject, change number and date, PDF). The PDF address carries a ?ver= token that changes on every revision, so a row is tracked by its issuance number (listing_key). Replaces the landing-page source dod-issuances, which listed process files only. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
     },
     {
       "id": "odni-secea-personnel-vetting-policy",
       "enabled": true,
-      "url": "https://www.dni.gov/index.php/ncsc-how-we-work/ncsc-security-executive-agent/ncsc-policy",
-      "allowed_domains": ["dni.gov"],
+      "url": "https://archive.dni.gov/index.php/ncsc-how-we-work/ncsc-security-executive-agent/ncsc-policy",
+      "allowed_domains": ["dni.gov", "odni.gov"],
       "max_depth": 0,
       "max_pages": 1,
-      "authority_hint": "secea_federal_personnel_vetting_standard"
+      "watch_from_baseline": true,
+      "authority_hint": "secea_federal_personnel_vetting_standard",
+      "note": "The SEADs and SecEA policy guidance. Repointed 2026-11-18: www.dni.gov now redirects through www.odni.gov to archive.dni.gov, which says it is no longer updated but still holds these documents; the old entry failed with 'redirect outside official-source allowlist'. Watch odni-icd-policies for anything new."
+    },
+    {
+      "id": "odni-icd-policies",
+      "enabled": true,
+      "url": "https://www.odni.gov/accountability/",
+      "allowed_domains": ["odni.gov", "dni.gov"],
+      "max_depth": 0,
+      "max_pages": 1,
+      "document_path_patterns": ["^/download/\\d+/"],
+      "scope": "odni-policy",
+      "watch_from_baseline": true,
+      "authority_hint": "odni_policy",
+      "note": "Intelligence Community Directives and ODNI policies on the current ODNI site. Documents are served as /download/<id>/ and redirect to the file. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "odni-ncsc-resources",
+      "enabled": true,
+      "url": "https://www.odni.gov/about/mission-centers-directorates/ncsc/resources/",
+      "allowed_domains": ["odni.gov", "dni.gov"],
+      "max_depth": 0,
+      "max_pages": 1,
+      "document_path_patterns": ["^/download/\\d+/"],
+      "scope": "ncsc-vetting",
+      "watch_from_baseline": true,
+      "verify_known": false,
+      "verify_known_note": "Owner, 2026-12-02. odni.gov answers a HEAD on its /download/<id>/ links with no ETag, Last-Modified or Content-Length, so a listed document could never be compared and every run after the baseline reported this source incomplete. The page is still read on every run: a new or removed document is caught, and the link's ?tmstv= token appears to change when a file is re-uploaded (not confirmed), which would show as a new URL. A file replaced under an unchanged address is not caught.",
+      "authority_hint": "ncsc_guidance",
+      "note": "NCSC publications; only insider threat and personnel security material is in scope. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
     },
     {
       "id": "federal-register-api",
       "enabled": true,
-      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=100&conditions%5Bagencies%5D%5B%5D=defense-counterintelligence-and-security-agency",
-      "allowed_domains": ["federalregister.gov"],
+      "kind": "federal_register",
+      "url": "https://www.federalregister.gov/api/v1/documents.json",
+      "allowed_domains": ["federalregister.gov", "govinfo.gov"],
+      "watch_from_baseline": true,
+      "authority_hint": "federal_register_notice",
+      "queries": [
+        {"label": "Rules and proposed rules amending 32 CFR Part 117 (NISPOM)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=117&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Rules and proposed rules amending 32 CFR Part 2001", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=2001&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Rules and proposed rules amending 32 CFR Part 2002 (CUI)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=2002&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Rules and proposed rules amending 32 CFR Part 2004 (NISP directive)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=2004&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Notices naming DCSA", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22Defense+Counterintelligence+and+Security+Agency%22", "scope": "oversight", "triage": true},
+        {"label": "Personnel Vetting Questionnaire", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22Personnel+Vetting+Questionnaire%22", "triage": true},
+        {"label": "Questionnaire for National Security Positions (SF-86)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22Questionnaire+for+National+Security+Positions%22", "triage": true},
+        {"label": "ODNI documents", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bagencies%5D%5B%5D=national-intelligence-office-of-the-national-director", "scope": "oversight", "triage": true}
+      ],
+      "note": "Each result's official PDF on govinfo.gov is the document. Fixed 2026-11-18: the old query named an agency the Federal Register does not have (defense-counterintelligence-and-security-agency) and got HTTP 400. Phrase and agency searches return unrelated notices, so they carry the oversight scope and their results are triaged (REQUIREMENTS.md R6-R11); the CFR-part searches need no filter."
+    },
+    {
+      "id": "ecfr-32-security",
+      "enabled": true,
+      "kind": "ecfr_versions",
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json",
+      "allowed_domains": ["ecfr.gov"],
+      "title": 32,
+      "parts": ["155", "170", "236"],
+      "acquire": false,
+      "authority_hint": "controlling_regulation",
+      "note": "Owner, 2026-12-02 (Policy watch: more security parts). 32 CFR Part 155 (Defense Industrial Personnel Security Clearance Program, the DOHA process), Part 170 (CMMC Program) and Part 236 (DoD's Defense Industrial Base cybersecurity activities). Detection only, as ecfr-amendments; the text of an amendment comes from federal-register-security-parts. A source of its own, not added to ecfr-amendments, so that its first scan records a baseline instead of reporting every part as new."
+    },
+    {
+      "id": "ecfr-5-vetting",
+      "enabled": true,
+      "kind": "ecfr_versions",
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-5.json",
+      "allowed_domains": ["ecfr.gov"],
+      "title": 5,
+      "parts": ["731", "732", "1400"],
+      "acquire": false,
+      "authority_hint": "controlling_regulation",
+      "note": "Owner, 2026-12-02 (Policy watch: more security parts). 5 CFR Part 731 (suitability and fitness), Part 732 (national security positions) and Part 1400 (designation of national security positions). Detection only; amendment text from federal-register-security-parts."
+    },
+    {
+      "id": "ecfr-48-acquisition",
+      "enabled": true,
+      "kind": "ecfr_versions",
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-48.json",
+      "allowed_domains": ["ecfr.gov"],
+      "title": 48,
+      "subparts": ["4.4", "204.73", "204.75"],
+      "sections": ["52.204-2", "52.204-21", "252.204-7012", "252.204-7019", "252.204-7020", "252.204-7021"],
+      "acquire": false,
+      "authority_hint": "controlling_regulation",
+      "note": "Owner, 2026-12-02 (Policy watch: acquisition clauses). FAR Subpart 4.4 (safeguarding classified information within industry), DFARS Subparts 204.73 (safeguarding covered defense information) and 204.75 (CMMC), and the clauses FAR 52.204-2 (security requirements), 52.204-21 (basic safeguarding), DFARS 252.204-7012 (safeguarding covered defense information and cyber incident reporting), -7019 and -7020 (NIST SP 800-171 assessments) and -7021 (CMMC). Watched by subpart and section, not by part: FAR Part 52 alone had 1,000 section versions on 2026-12-02, so a whole-part watch would report every unrelated clause change. Detection only; amendment text from federal-register-acquisition."
+    },
+    {
+      "id": "ecfr-22-itar",
+      "enabled": true,
+      "kind": "ecfr_versions",
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-22.json",
+      "allowed_domains": ["ecfr.gov"],
+      "title": 22,
+      "parts": ["120", "121", "122", "123", "124", "125", "126", "127", "128", "129", "130"],
+      "acquire": false,
+      "authority_hint": "controlling_regulation",
+      "note": "Owner, 2026-12-02 (Policy watch: export control, all ITAR parts). The International Traffic in Arms Regulations, 22 CFR Parts 120 to 130, every part eCFR holds. Detection only; amendment text from federal-register-export."
+    },
+    {
+      "id": "ecfr-15-ear",
+      "enabled": true,
+      "kind": "ecfr_versions",
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-15.json",
+      "allowed_domains": ["ecfr.gov"],
+      "title": 15,
+      "parts": ["730", "732", "734", "736", "738", "740", "742", "743", "744", "745", "746", "748", "750", "754", "756", "758", "760", "762", "764", "766", "768", "770", "772", "774"],
+      "acquire": false,
+      "authority_hint": "controlling_regulation",
+      "note": "Owner, 2026-12-02 (Policy watch: export control, all EAR parts, knowing it changes often: 11 of these parts were amended in November 2026). The Export Administration Regulations, the 24 parts eCFR holds between 15 CFR 730 and 774. Detection only; amendment text from federal-register-export."
+    },
+    {
+      "id": "federal-register-security-parts",
+      "enabled": true,
+      "kind": "federal_register",
+      "url": "https://www.federalregister.gov/api/v1/documents.json",
+      "allowed_domains": ["federalregister.gov", "govinfo.gov"],
+      "watch_from_baseline": true,
+      "verify_known": false,
+      "verify_known_note": "Owner-approved build, 2026-12-02. A Federal Register document never changes once published, so probing each listed rule for an in-place revision every scan is pure cost (about 360 HEAD requests a run); a new rule still surfaces as a new URL. Same reasoning as the DOHA sources.",
+      "authority_hint": "federal_register_notice",
+      "queries": [
+        {"label": "Rules and proposed rules amending 32 CFR Part 155 (industrial personnel security clearances)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=155&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Rules and proposed rules amending 32 CFR Part 170 (CMMC)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=170&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Rules and proposed rules amending 32 CFR Part 236 (DIB cybersecurity)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=236&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Rules and proposed rules amending 5 CFR Parts 731 and 732 (suitability; national security positions)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=5&conditions%5Bcfr%5D%5Bpart%5D=731-732&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Rules and proposed rules amending 5 CFR Part 1400 (designation of national security positions)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=5&conditions%5Bcfr%5D%5Bpart%5D=1400&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"}
+      ],
+      "note": "Owner, 2026-12-02 (Policy watch: more security parts). The final rules that carry the text of amendments ecfr-32-security and ecfr-5-vetting detect, and the proposed rules before them. A source of its own, not added to federal-register-api, so that its first scan records the existing rules as a baseline instead of reporting up to 50 per query as new."
+    },
+    {
+      "id": "federal-register-acquisition",
+      "enabled": true,
+      "kind": "federal_register",
+      "url": "https://www.federalregister.gov/api/v1/documents.json",
+      "allowed_domains": ["federalregister.gov", "govinfo.gov"],
+      "watch_from_baseline": true,
+      "verify_known": false,
+      "verify_known_note": "Owner-approved build, 2026-12-02. A Federal Register document never changes once published, so probing each listed rule for an in-place revision every scan is pure cost (about 360 HEAD requests a run); a new rule still surfaces as a new URL. Same reasoning as the DOHA sources.",
+      "authority_hint": "federal_register_notice",
+      "queries": [
+        {"label": "Every proposed FAR rule (48 CFR Parts 1 to 53)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Bcfr%5D%5Bpart%5D=1-53&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Every proposed DFARS rule (48 CFR Parts 201 to 253)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Bcfr%5D%5Bpart%5D=201-253&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Final rules amending FAR Part 4 (Subpart 4.4)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Bcfr%5D%5Bpart%5D=4&conditions%5Btype%5D%5B%5D=RULE"},
+        {"label": "Final rules amending DFARS Part 204 (Subparts 204.73 and 204.75)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Bcfr%5D%5Bpart%5D=204&conditions%5Btype%5D%5B%5D=RULE"},
+        {"label": "Final rules naming FAR 52.204-2", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%2252.204-2%22&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Btype%5D%5B%5D=RULE"},
+        {"label": "Final rules naming FAR 52.204-21", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%2252.204-21%22&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Btype%5D%5B%5D=RULE"},
+        {"label": "Final rules naming DFARS 252.204-7012", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22252.204-7012%22&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Btype%5D%5B%5D=RULE"},
+        {"label": "Final rules naming DFARS 252.204-7019", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22252.204-7019%22&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Btype%5D%5B%5D=RULE"},
+        {"label": "Final rules naming DFARS 252.204-7020", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22252.204-7020%22&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Btype%5D%5B%5D=RULE"},
+        {"label": "Final rules naming DFARS 252.204-7021", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22252.204-7021%22&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Btype%5D%5B%5D=RULE"}
+      ],
+      "note": "Owner, 2026-12-02: every proposed FAR and DFARS rule, whatever its subject (\"FAR and DFARS, every one\"; about 20 FAR and 8 DFARS proposed rules were published from 2025 to 2026-12-02), and the final rules for the subparts and clauses ecfr-48-acquisition watches. Not triaged. A CFR part range (1-53, 201-253) is how the Federal Register API takes FAR Chapter 1 and DFARS Chapter 2; checked 2026-12-02."
+    },
+    {
+      "id": "federal-register-export",
+      "enabled": true,
+      "kind": "federal_register",
+      "url": "https://www.federalregister.gov/api/v1/documents.json",
+      "allowed_domains": ["federalregister.gov", "govinfo.gov"],
+      "watch_from_baseline": true,
+      "verify_known": false,
+      "verify_known_note": "Owner-approved build, 2026-12-02. A Federal Register document never changes once published, so probing each listed rule for an in-place revision every scan is pure cost (about 360 HEAD requests a run); a new rule still surfaces as a new URL. Same reasoning as the DOHA sources.",
+      "authority_hint": "federal_register_notice",
+      "queries": [
+        {"label": "Rules and proposed rules amending the ITAR (22 CFR Parts 120 to 130)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=22&conditions%5Bcfr%5D%5Bpart%5D=120-130&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"},
+        {"label": "Rules and proposed rules amending the EAR (15 CFR Parts 730 to 774)", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=15&conditions%5Bcfr%5D%5Bpart%5D=730-774&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"}
+      ],
+      "note": "Owner, 2026-12-02 (Policy watch: export control, all ITAR and EAR parts). The rules that carry the text of amendments ecfr-22-itar and ecfr-15-ear detect, and the proposed rules before them. The part range keeps out the State Department's and Commerce's unrelated rules (checked 2026-12-02: the ITAR range returned ITAR parts only)."
+    },
+    {
+      "id": "dcsa-ncso",
+      "enabled": true,
+      "url": "https://www.dcsa.mil/Industrial-Security/NISP-Cybersecurity-Office-NCSO/",
+      "allowed_domains": ["dcsa.mil"],
+      "crawl_path_prefix": "/Industrial-Security/NISP-Cybersecurity-Office-NCSO/",
+      "max_depth": 1,
+      "max_pages": 25,
+      "watch_from_baseline": true,
+      "authority_hint": "dcsa_official_guidance_or_tool",
+      "note": "The NISP Cybersecurity Office, formerly the NISP Authorization Office (NAO). Its 'NAO Guidance & Job Aids' link and the old NAO address both landed on the general Industrial Security page on 2026-11-18, so where the DAAPM is published now is unconfirmed: do not guess its address. NAO documents sit under /Portals/128/Documents/CTP/NAO/. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "dcsa-personnel-vetting",
+      "enabled": true,
+      "url": "https://www.dcsa.mil/Personnel-Vetting/",
+      "allowed_domains": ["dcsa.mil"],
+      "crawl_path_prefix": "/Personnel-Vetting/",
+      "max_depth": 1,
+      "max_pages": 40,
+      "watch_from_baseline": true,
+      "authority_hint": "dcsa_official_guidance_or_tool",
+      "note": "DCSA personnel vetting: NBIS, eApp, continuous vetting and adjudications. The section page itself links almost no documents; they are on its subpages. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18. Repointed 2026-12-02 (owner) from /Personnel-Vetting/, which DCSA's 2026-11-30 redesign retired (404), to its renamed Background Investigations section; checked with preflight: 33 pages, 28 documents (eApp and SF-86 guides, FINs, PIPS forms). Moved later on 2026-12-02 to start at the Security & HR Professionals hub, when that section page itself began answering 404. Repointed 2026-12-04 back to /Personnel-Vetting/: DCSA renamed the section Personnel Vetting again in early December, and every Background Investigations address now answers DCSA's 404 page. The new section page was opened in a browser first (title \"Personnel Vetting\"; it links the Security & HR hub, Applicants & Employees, Trust Decision (Adjudications) and Billing Rates & Resources, all under this prefix), then checked with preflight: 32 pages, 35 documents."
+    },
+    {
+      "id": "isoo-nisppac",
+      "enabled": true,
+      "url": "https://www.archives.gov/isoo/oversight-groups/nisppac",
+      "allowed_domains": ["archives.gov"],
+      "crawl_path_prefix": "/isoo/oversight-groups/nisppac",
+      "max_depth": 1,
+      "max_pages": 25,
+      "watch_from_baseline": true,
+      "authority_hint": "isoo_oversight",
+      "note": "NISPPAC meeting minutes and presentations: DCSA often previews changes there first. Context, not authority. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "isoo-notices",
+      "enabled": true,
+      "url": "https://www.archives.gov/isoo/notices",
+      "allowed_domains": ["archives.gov"],
       "max_depth": 0,
       "max_pages": 1,
-      "authority_hint": "federal_register_notice"
+      "watch_from_baseline": true,
+      "authority_hint": "isoo_notice",
+      "note": "ISOO notices, including CUI notices. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "tw2-performance",
+      "enabled": true,
+      "url": "https://www.performance.gov/trusted-workforce/",
+      "allowed_domains": ["performance.gov"],
+      "max_depth": 0,
+      "max_pages": 1,
+      "verify_known": false,
+      "watch_from_baseline": true,
+      "authority_hint": "pac_personnel_vetting_reform",
+      "note": "Trusted Workforce 2.0 from the Performance Accountability Council: quarterly progress reports and fact sheets on assets.performance.gov. The documents themselves are on assets.performance.gov, whose robots.txt answered HTTP 403 on 2026-11-18, so the Librarian may not request them (policy unknown): a new document is detected here from the page and acquired with the browser fallback. verify_known is off because every probe there would fail. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "opm-chcoc-memos",
+      "enabled": true,
+      "url": "https://www.opm.gov/chcoc/latest-memos/",
+      "allowed_domains": ["opm.gov", "chcoc.gov"],
+      "max_depth": 0,
+      "max_pages": 1,
+      "document_path_patterns": ["^/chcoc/latest-memos/[^/]+/?$"],
+      "scope": "opm-vetting",
+      "triage": true,
+      "watch_from_baseline": true,
+      "authority_hint": "opm_memo_binds_federal_agencies",
+      "note": "OPM's CHCO Council memos. Most are about federal HR; only suitability, fitness, credentialing and vetting memos are in scope, and what passes is triaged. A memo is often a page, not a file: the page is the document. OPM memos bind federal agencies, not contractors. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "gao-reports",
+      "enabled": true,
+      "kind": "rss",
+      "url": "https://www.gao.gov/rss/reports.xml",
+      "allowed_domains": ["gao.gov"],
+      "document_pattern": "^/assets/gao-\\d{2}-\\d+\\.pdf$",
+      "scope": "oversight",
+      "triage": true,
+      "watch_from_baseline": true,
+      "authority_hint": "oversight_report_not_authority",
+      "note": "GAO's reports feed (all topics, newest 25 only, so poll at least daily). An item passing the first-pass scope has its report page read for the report PDF (not the highlights). Its report pages are built in the browser but carry the PDF links in the served HTML. Oversight: a report recommends, it never requires. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "dodig-reports",
+      "enabled": true,
+      "browser_only": true,
+      "url": "https://www.dodig.mil/reports.html/",
+      "allowed_domains": ["dodig.mil", "media.defense.gov"],
+      "scope": "oversight",
+      "triage": true,
+      "authority_hint": "oversight_report_not_authority",
+      "note": "DoD Inspector General reports. The list is built in the browser (the served page has no report links), so a direct scan skips this source and lists it as browser-only; capture it with the browser fallback and browser-import. Reports can name individuals: summaries never do. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18."
+    },
+    {
+      "id": "dod-forms-dd0001-0499",
+      "enabled": true,
+      "kind": "forms_table",
+      "url": "https://www.esd.whs.mil/Directives/forms/dd0001_0499/",
+      "allowed_domains": ["esd.whs.mil"],
+      "document_pattern": "^/Portals/54/Documents/DD/forms/dd/",
+      "scope": "dod-security-forms",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_form",
+      "note": "DD Forms 1-499, WHS DoD Forms Management Program: one document per watched row (number, title, edition date, controlled, OPR). Each watched form's page is read for its PDF under /Portals/54/Documents/DD/forms/dd/; a revision shows as a new edition date or a changed PDF. Watches DD 254, DD 441, DD 441-1. Forms watch (owner, 2026-12-01), added 2026-12-01."
+    },
+    {
+      "id": "dod-forms-dd1500-1999",
+      "enabled": true,
+      "kind": "forms_table",
+      "url": "https://www.esd.whs.mil/Directives/forms/dd1500_1999/",
+      "allowed_domains": ["esd.whs.mil"],
+      "document_pattern": "^/Portals/54/Documents/DD/forms/dd/",
+      "scope": "dod-security-forms",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_form",
+      "note": "DD Forms 1500-1999, WHS DoD Forms Management Program, read like dod-forms-dd0001-0499. Watches DD 1848. Forms watch (owner, 2026-12-01), added 2026-12-01."
+    },
+    {
+      "id": "dod-forms-dd2000-2499",
+      "enabled": true,
+      "kind": "forms_table",
+      "url": "https://www.esd.whs.mil/Directives/forms/dd2000_2499/",
+      "allowed_domains": ["esd.whs.mil"],
+      "document_pattern": "^/Portals/54/Documents/DD/forms/dd/",
+      "scope": "dod-security-forms",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_form",
+      "note": "DD Forms 2000-2499, WHS DoD Forms Management Program, read like dod-forms-dd0001-0499. Watches DD 2024, DD 2275-1/-2/-3 (controlled: no PDF, watched through the row only) and DD 2345. Forms watch (owner, 2026-12-01), added 2026-12-01."
+    },
+    {
+      "id": "dod-forms-dd2500-2999",
+      "enabled": true,
+      "kind": "forms_table",
+      "url": "https://www.esd.whs.mil/Directives/forms/dd2500_2999/",
+      "allowed_domains": ["esd.whs.mil"],
+      "document_pattern": "^/Portals/54/Documents/DD/forms/dd/",
+      "scope": "dod-security-forms",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_form",
+      "note": "DD Forms 2500-2999, WHS DoD Forms Management Program, read like dod-forms-dd0001-0499. Watches DD 2501 (controlled, ordered through DLA Document Services: no PDF, watched through the row only), DD 2625, DD 2836, DD 2843, DD 2881 and DD 2962v2. Forms watch (owner, 2026-12-01), added 2026-12-01."
+    },
+    {
+      "id": "dod-forms-dd3000-3499",
+      "enabled": true,
+      "kind": "forms_table",
+      "url": "https://www.esd.whs.mil/Directives/forms/dd3000_3499/",
+      "allowed_domains": ["esd.whs.mil"],
+      "document_pattern": "^/Portals/54/Documents/DD/forms/dd/",
+      "scope": "dod-security-forms",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_form",
+      "note": "DD Forms 3000-3499, WHS DoD Forms Management Program, read like dod-forms-dd0001-0499. Watches DD 3134 and DD 3230. Forms watch (owner, 2026-12-01), added 2026-12-01."
+    },
+    {
+      "id": "gsa-forms-library",
+      "enabled": true,
+      "kind": "forms_table",
+      "url": "https://www.gsa.gov/forms-library",
+      "allowed_domains": ["gsa.gov"],
+      "document_pattern": "^/system/files/",
+      "scope": "gsa-security-forms",
+      "watch_from_baseline": true,
+      "authority_hint": "standard_form",
+      "note": "GSA forms library, the publisher of the Standard Forms: one table of every SF, OF and GSA form (number, title, revision month); each watched form's page is read for its PDF under /system/files/. SF 700 has no PDF (ordered through GSA Global Supply) and is watched through its row only. www.gsa.gov/reference/forms redirects here. Forms watch (owner, 2026-12-01), added 2026-12-01."
+    },
+    {
+      "id": "opm-standard-forms",
+      "enabled": true,
+      "kind": "forms_table",
+      "url": "https://www.opm.gov/forms/standard-forms/",
+      "allowed_domains": ["opm.gov"],
+      "document_pattern": "^/forms/",
+      "scope": "opm-security-forms",
+      "watch_from_baseline": true,
+      "authority_hint": "standard_form",
+      "note": "OPM's standard forms (form number and title; each title links the PDF directly, and the page gives no revision date, so a revision shows as a changed PDF or title). Watches SF 86. Forms watch (owner, 2026-12-01), added 2026-12-01."
+    },
+    {
+      "id": "dod-issuances-dodi-cyber",
+      "enabled": true,
+      "kind": "issuance_table",
+      "url": "https://www.esd.whs.mil/Directives/issuances/dodi/",
+      "allowed_domains": [
+        "esd.whs.mil"
+      ],
+      "issuance_type": "I",
+      "scope": "dod-cyber",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_issuance",
+      "note": "The same WHS Instructions table dod-issuances-dodi reads, with the dod-cyber scope: the contractor-facing cybersecurity issuances. A source of its own rather than a wider dod-security, so that its first scan records the issuances it newly covers as a baseline. An issuance both scopes would cover is left to dod-issuances-dodi (dod-cyber's exclude_numbers). Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "dod-issuances-dodd-cyber",
+      "enabled": true,
+      "kind": "issuance_table",
+      "url": "https://www.esd.whs.mil/Directives/issuances/dodd/",
+      "allowed_domains": [
+        "esd.whs.mil"
+      ],
+      "issuance_type": "D",
+      "scope": "dod-cyber",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_issuance",
+      "note": "The same WHS Directives table dod-issuances-dodd reads, with the dod-cyber scope: the contractor-facing cybersecurity issuances. A source of its own rather than a wider dod-security, so that its first scan records the issuances it newly covers as a baseline. An issuance both scopes would cover is left to dod-issuances-dodd (dod-cyber's exclude_numbers). Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "dod-issuances-dodm-cyber",
+      "enabled": true,
+      "kind": "issuance_table",
+      "url": "https://www.esd.whs.mil/Directives/issuances/dodm/",
+      "allowed_domains": [
+        "esd.whs.mil"
+      ],
+      "issuance_type": "M",
+      "scope": "dod-cyber",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_issuance",
+      "note": "The same WHS Manuals table dod-issuances-dodm reads, with the dod-cyber scope: the contractor-facing cybersecurity issuances. A source of its own rather than a wider dod-security, so that its first scan records the issuances it newly covers as a baseline. An issuance both scopes would cover is left to dod-issuances-dodm (dod-cyber's exclude_numbers). Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "dpcap-rfo-deviations",
+      "enabled": true,
+      "url": "https://www.acq.osd.mil/dpap/dars/dfars_far_overhaul_class_deviations.html",
+      "allowed_domains": [
+        "acq.osd.mil"
+      ],
+      "max_depth": 0,
+      "max_pages": 1,
+      "scope": "dfars-overhaul-security",
+      "watch_from_baseline": true,
+      "authority_hint": "dfars_class_deviation",
+      "note": "DoD Defense Pricing, Contracting and Acquisition Policy (DPCAP): the Revolutionary FAR Overhaul class deviations, one per DFARS part. On 2026-12-04 the page linked 226 files for 48 parts; the dfars-overhaul-security scope keeps the signed memos for DFARS Parts 204, 239 and 240 and the clauses (Part 52). Under deviation 2026-O0025 (Revision 3, 2026-09-03) the text of DFARS 204.73 (252.204-7012) sits at 240.370, CMMC at 240.371 and classified safeguarding at 240.372, so the eCFR subparts ecfr-48-acquisition watches will not show a revision of it. A revision is a new file (its name carries _Rev<n>_). No robots.txt (404, allowed). Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "dpcap-class-deviations",
+      "enabled": true,
+      "url": "https://www.acq.osd.mil/dpap/dars/class_deviations.html",
+      "allowed_domains": [
+        "acq.osd.mil"
+      ],
+      "max_depth": 0,
+      "max_pages": 1,
+      "scope": "dfars-deviation-security",
+      "triage": true,
+      "watch_from_baseline": true,
+      "authority_hint": "dfars_class_deviation",
+      "note": "DPCAP's current DFARS class deviations (about 40 memos, 5 to 10 new a year, few on security, for example 2026-O0051 on vendor threat mitigation). First-pass filtered by subject and triaged. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "dpc-cyber-safeguarding",
+      "enabled": true,
+      "url": "https://www.acq.osd.mil/asda/dpc/cp/cyber/safeguarding.html",
+      "allowed_domains": [
+        "acq.osd.mil"
+      ],
+      "max_depth": 0,
+      "max_pages": 1,
+      "watch_from_baseline": true,
+      "authority_hint": "dfars_safeguarding_guidance",
+      "note": "DPC's page on safeguarding covered defense information: DFARS 252.204-7012 guidance, the NIST SP 800-171 DoD Assessment Methodology, USD(A&S) memos and SPRS fact sheets (13 files on 2026-12-04, the newest from 2022). Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "dodcui-policy-memoranda",
+      "enabled": true,
+      "url": "https://www.dodcui.mil/Home/CUI-Policy-Memoranda/",
+      "allowed_domains": [
+        "dodcui.mil"
+      ],
+      "max_depth": 0,
+      "max_pages": 1,
+      "watch_from_baseline": true,
+      "authority_hint": "dod_cui_policy_memo",
+      "note": "The DoD CUI Program (OUSD(I&S)) policy memoranda: 8 on 2026-12-04, 2020 to 2026-07-13, one or two a year. DoD CUI policy reaching contractors through contracts and DoDI 5200.48, published only here. Files carry ?ver= tokens and Last-Modified. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "dodcui-whats-new",
+      "enabled": true,
+      "url": "https://www.dodcui.mil/Whats-New/",
+      "allowed_domains": [
+        "dodcui.mil"
+      ],
+      "max_depth": 0,
+      "max_pages": 1,
+      "watch_from_baseline": true,
+      "authority_hint": "dod_cui_program_guidance",
+      "note": "The DoD CUI Program's What's New page: the documents it links (desktop aids, training, the registry change form, policy memos). A memo linked here and on the memoranda page is one document: dodcui-policy-memoranda reports it too. Registry web-page changes listed here are not documents and are not read. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "nsa-media-destruction-epl",
+      "enabled": true,
+      "url": "https://www.nsa.gov/Resources/Media-Destruction-Guidance/NSA-Evaluated-Products-Lists-EPLs/",
+      "allowed_domains": [
+        "nsa.gov",
+        "media.defense.gov"
+      ],
+      "max_depth": 0,
+      "max_pages": 1,
+      "scope": "nsa-media-destruction",
+      "watch_from_baseline": true,
+      "authority_hint": "nsa_media_destruction_guidance",
+      "note": "NSA's Evaluated Products Lists (shredders, disintegrators, degaussers, HDD, SSD and optical destruction devices) and the expired products list, reissued quarterly (October 2026 on 2026-12-04), and NSA/CSS Policy Manual 9-12 (2026-02-19, on media.defense.gov). 32 CFR 2001.47 allows only EPL-listed equipment to destroy classified information, and 32 CFR 117 points contractors there. A quarterly reissue is about 8 new files at once. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "nist-sp800-171-family",
+      "enabled": true,
+      "url": "https://csrc.nist.gov/pubs/sp/800/171/r3/final",
+      "allowed_domains": [
+        "csrc.nist.gov",
+        "nvlpubs.nist.gov"
+      ],
+      "max_depth": 1,
+      "max_pages": 15,
+      "crawl_path_prefix": "/pubs/sp/800/17",
+      "scope": "nist-cui-publications",
+      "watch_from_baseline": true,
+      "verify_known": false,
+      "verify_known_note": "nvlpubs.nist.gov answers HEAD with 404 (a GET works, 2026-12-04), so every known file would read as unreachable. NIST publishes a revision or update under a new address, which is still caught; a file replaced in place is not.",
+      "authority_hint": "nist_standard",
+      "note": "NIST SP 800-171 Rev. 3 and the pages one link below it under /pubs/sp/800/17: SP 800-171A, 800-172 and 800-172A Rev. 3, the drafts and Rev. 2. A new revision or draft is linked from these pages and its PDF is found one level down. The standard behind DFARS 252.204-7012 and CMMC (32 CFR 170 incorporates Rev. 2 by reference; a new revision binds contractors only once DoD adopts it). Publication pages are static; the series search pages are browser-built and not read. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "nist-sp800-88",
+      "enabled": true,
+      "url": "https://csrc.nist.gov/pubs/sp/800/88/r2/final",
+      "allowed_domains": [
+        "csrc.nist.gov",
+        "nvlpubs.nist.gov"
+      ],
+      "max_depth": 1,
+      "max_pages": 6,
+      "crawl_path_prefix": "/pubs/sp/800/88/",
+      "scope": "nist-cui-publications",
+      "watch_from_baseline": true,
+      "verify_known": false,
+      "verify_known_note": "As nist-sp800-171-family: nvlpubs.nist.gov answers HEAD with 404.",
+      "authority_hint": "nist_standard",
+      "note": "NIST SP 800-88 Rev. 2 (media sanitization) and its other versions. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "dodcio-library",
+      "enabled": true,
+      "url": "https://dodcio.defense.gov/Library/",
+      "allowed_domains": [
+        "dodcio.defense.gov",
+        "dowcio.war.gov"
+      ],
+      "max_depth": 0,
+      "max_pages": 1,
+      "scope": "dod-cio-contractor",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_cio_guidance",
+      "note": "The DoD (Department of War) CIO Library: 97 documents on 2026-12-04, nearly all internal DoD IT; the dod-cio-contractor scope keeps the few that bear on contractors. The CIO and CISO policy memos behind a CAC are not public and not read. Static HTML; robots.txt allows (with the Accept: text/plain the Librarian sends). Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "cdse-job-aids-industrial",
+      "enabled": true,
+      "url": "https://www.cdse.edu/Training/Job-Aids/Industrial-Security-Job-Aids/",
+      "allowed_domains": [
+        "cdse.edu"
+      ],
+      "max_depth": 0,
+      "max_pages": 1,
+      "watch_from_baseline": true,
+      "authority_hint": "cdse_training_aid_not_policy",
+      "note": "CDSE (part of DCSA) industrial security job aids (11 on 2026-12-04). Training aids, not policy: a job aid restates requirements, it never sets one. The listing shows no dates and the files carry no version token, so a job aid replaced under the same address is caught only by the Last-Modified check. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "cdse-job-aids-insider-threat",
+      "enabled": true,
+      "url": "https://www.cdse.edu/Training/Job-Aids/Insider-Threat-Job-Aids/",
+      "allowed_domains": [
+        "cdse.edu"
+      ],
+      "max_depth": 0,
+      "max_pages": 1,
+      "watch_from_baseline": true,
+      "authority_hint": "cdse_training_aid_not_policy",
+      "note": "CDSE (part of DCSA) insider threat job aids (54 on 2026-12-04). Training aids, not policy: a job aid restates requirements, it never sets one. The listing shows no dates and the files carry no version token, so a job aid replaced under the same address is caught only by the Last-Modified check. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "cdse-job-aids-cybersecurity",
+      "enabled": true,
+      "url": "https://www.cdse.edu/Training/Job-Aids/Cybersecurity-Job-Aids/",
+      "allowed_domains": [
+        "cdse.edu"
+      ],
+      "max_depth": 0,
+      "max_pages": 1,
+      "watch_from_baseline": true,
+      "authority_hint": "cdse_training_aid_not_policy",
+      "note": "CDSE (part of DCSA) cybersecurity job aids (9 on 2026-12-04). Training aids, not policy: a job aid restates requirements, it never sets one. The listing shows no dates and the files carry no version token, so a job aid replaced under the same address is caught only by the Last-Modified check. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "omb-memoranda",
+      "enabled": true,
+      "url": "https://www.whitehouse.gov/omb/information-resources/guidance/memoranda/",
+      "allowed_domains": [
+        "whitehouse.gov"
+      ],
+      "max_depth": 0,
+      "max_pages": 1,
+      "scope": "omb-security",
+      "triage": true,
+      "watch_from_baseline": true,
+      "authority_hint": "omb_memo_binds_federal_agencies",
+      "note": "OMB M-memoranda (about 20 a year; 48 listed on 2026-12-04), first-pass filtered by subject and triaged. They bind federal agencies; their reach to contractors is through contracts. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "dc3-dcise",
+      "enabled": true,
+      "url": "https://www.dc3.mil/Missions/DIB-Cybersecurity/DIB-Cybersecurity-DCISE/",
+      "allowed_domains": [
+        "dc3.mil"
+      ],
+      "max_depth": 0,
+      "max_pages": 1,
+      "watch_from_baseline": true,
+      "authority_hint": "dc3_dib_cybersecurity_tool",
+      "note": "The DoD Cyber Crime Center's DIB Cybersecurity (DCISE) page: the Cyber Resilience Analysis self-assessment and its crosswalks (5 files on 2026-12-04). dibnet.dod.mil now redirects here. Tools, not policy; threat products go to DIB CS members only. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "federal-register-far-overhaul",
+      "enabled": true,
+      "kind": "federal_register",
+      "url": "https://www.federalregister.gov/api/v1/documents.json",
+      "allowed_domains": [
+        "federalregister.gov",
+        "govinfo.gov"
+      ],
+      "watch_from_baseline": true,
+      "verify_known": false,
+      "verify_known_note": "A Federal Register document never changes once published, so probing each listed rule for an in-place revision every scan is pure cost; a new document still surfaces as a new URL. Same reasoning as federal-register-acquisition.",
+      "authority_hint": "federal_register_notice",
+      "queries": [
+        {
+          "label": "Final rules amending FAR Part 40 (information security and supply chain security; the overhaul's home of Subpart 4.4)",
+          "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Bcfr%5D%5Bpart%5D=40&conditions%5Btype%5D%5B%5D=RULE"
+        },
+        {
+          "label": "Final rules amending DFARS Part 240 (the overhaul's home of 204.73, 204.75 and classified safeguarding)",
+          "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=48&conditions%5Bcfr%5D%5Bpart%5D=240&conditions%5Btype%5D%5B%5D=RULE"
+        }
+      ],
+      "note": "The formal home of the safeguarding text after the Revolutionary FAR Overhaul: FAR Part 40 (40.302 safeguarding classified information within industry, 40.303 basic safeguarding) and DFARS Part 240. Proposed rules for both are already in federal-register-acquisition (every proposed FAR and DFARS rule); its final-rule queries search the old clause numbers, which a later amendment under the new numbers would not name. On 2026-12-04: 3 final rules for Part 40, none for Part 240. A source of its own so that its first scan records a baseline. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "ecfr-48-far-overhaul",
+      "enabled": true,
+      "kind": "ecfr_versions",
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-48.json",
+      "allowed_domains": [
+        "ecfr.gov"
+      ],
+      "title": 48,
+      "parts": [
+        "40"
+      ],
+      "acquire": false,
+      "authority_hint": "controlling_regulation",
+      "note": "FAR Part 40 (12 versions on 2026-12-04, newest 2024-11-12). DFARS Part 240 is not in the eCFR yet (0 versions, and the versioner answers a part with none as an error, which would fail the whole source), so it is left out: the final rule that creates it reaches federal-register-far-overhaul, and Part 240 is added here once eCFR carries it. Detection only; the amendment text arrives through federal-register-far-overhaul. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "federal-register-circia",
+      "enabled": true,
+      "kind": "federal_register",
+      "url": "https://www.federalregister.gov/api/v1/documents.json",
+      "allowed_domains": [
+        "federalregister.gov",
+        "govinfo.gov"
+      ],
+      "watch_from_baseline": true,
+      "verify_known": false,
+      "verify_known_note": "A Federal Register document never changes once published, so probing each listed rule for an in-place revision every scan is pure cost; a new document still surfaces as a new URL. Same reasoning as federal-register-acquisition.",
+      "authority_hint": "federal_register_notice",
+      "queries": [
+        {
+          "label": "Rules and proposed rules for 6 CFR Part 226 (CIRCIA cyber incident reporting)",
+          "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=6&conditions%5Bcfr%5D%5Bpart%5D=226&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"
+        }
+      ],
+      "note": "CISA's Cyber Incident Reporting for Critical Infrastructure Act rule (6 CFR Part 226): the 2024-04-04 proposed rule and the 2026 town hall notices on 2026-12-04; the final rule is pending. The defense industrial base is a critical infrastructure sector, so the final rule sets incident reporting beside DFARS 252.204-7012. CISA's own site refuses scripts (HTTP 403). Not in the eCFR yet. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "federal-register-executive-orders",
+      "enabled": true,
+      "kind": "federal_register",
+      "url": "https://www.federalregister.gov/api/v1/documents.json",
+      "allowed_domains": [
+        "federalregister.gov",
+        "govinfo.gov"
+      ],
+      "watch_from_baseline": true,
+      "verify_known": false,
+      "verify_known_note": "A Federal Register document never changes once published, so probing each listed rule for an in-place revision every scan is pure cost; a new document still surfaces as a new URL. Same reasoning as federal-register-acquisition.",
+      "authority_hint": "federal_register_notice",
+      "queries": [
+        {
+          "label": "Executive orders naming classified national security information",
+          "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&conditions%5Bterm%5D=%22classified+national+security+information%22",
+          "triage": true
+        },
+        {
+          "label": "Executive orders naming security clearances",
+          "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&conditions%5Bterm%5D=%22security+clearance%22",
+          "triage": true
+        },
+        {
+          "label": "Executive orders naming personnel vetting",
+          "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&conditions%5Bterm%5D=%22personnel+vetting%22",
+          "triage": true
+        },
+        {
+          "label": "Executive orders naming insider threat",
+          "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&conditions%5Bterm%5D=%22insider+threat%22",
+          "triage": true
+        },
+        {
+          "label": "Executive orders naming controlled unclassified information",
+          "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&conditions%5Bterm%5D=%22controlled+unclassified+information%22",
+          "triage": true
+        },
+        {
+          "label": "Executive orders naming the National Industrial Security Program",
+          "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&conditions%5Bterm%5D=%22National+Industrial+Security+Program%22",
+          "triage": true
+        },
+        {
+          "label": "Executive orders naming cybersecurity",
+          "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&conditions%5Bterm%5D=%22cybersecurity%22",
+          "triage": true
+        }
+      ],
+      "note": "Executive orders on the program's base (EO 12829, 12968, 13526, 13556, 13587 and their successors) and on cybersecurity, found by phrase in the order's text. Most orders a phrase finds are unrelated (the 2025 law-firm orders, quantum, AI, advisory committees), so every result is triaged. No other source asks for presidential documents. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+    },
+    {
+      "id": "dodcio-cmmc",
+      "enabled": true,
+      "url": "https://dodcio.defense.gov/CMMC/",
+      "allowed_domains": ["dodcio.defense.gov", "dowcio.war.gov"],
+      "max_depth": 1,
+      "max_pages": 8,
+      "crawl_path_prefix": "/CMMC/",
+      "scope": "dod-cio-cmmc",
+      "watch_from_baseline": true,
+      "authority_hint": "dod_cio_cmmc_program_guidance",
+      "note": "The DoD (Department of War) CIO's CMMC program: the CMMC page and the pages one link below it under /CMMC/ (Resources & Documentation, About, Contact). On 2026-12-04 they listed 11 documents: the CMMC memos (including the 2026-07-13 suspension of Phase II, published nowhere else), the FAQs, the Level 1 and 2 scoping and assessment guides, the model overview, the CMMC 101 brief, the alignment to NIST and the SPRS sheet, under /Portals/0/Documents/CMMC/ and /Portals/0/Documents/Library/. DoD CIO is moving to dowcio.war.gov: the FAQ is already linked there as well, so both hosts are allowed. dc3.mil links (the DIB CSaaS sheet) are outside the allowed hosts. Static HTML; robots.txt allows (it answers only with the Accept: text/plain the Librarian sends). Files give Last-Modified, no ETag. Policy Watch CMMC watch (owner, 2026-12-04; fso-policy-watch docs/REQUIREMENTS.md R38), added 2026-12-04."
     },
     {
       "id": "official-reference-verification",

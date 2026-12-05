@@ -1,0 +1,1121 @@
+{
+  "schema_version": 2,
+  "source_id": "federal-register-api",
+  "scanned_at": "2026-12-02T18:24:18Z",
+  "documents": {
+    "https://www.govinfo.gov/content/pkg/FR-2023-12-13/pdf/2023-27171.pdf": {
+      "inferred_filename": "2023-27171.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 23:16:13 GMT",
+      "content_length": "303335",
+      "listing_key": "FR 2023-27171",
+      "listing_fingerprint": "0f1ab69217ed79a7974b61e9b9b8f5bb"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2021-08-19/pdf/2021-17688.pdf": {
+      "inferred_filename": "2021-17688.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:30:42 GMT",
+      "content_length": "231164",
+      "listing_key": "FR 2021-17688",
+      "listing_fingerprint": "46b5e7aec7759d6e6081017e50d3cc16"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2020-12-21/pdf/2020-27698.pdf": {
+      "inferred_filename": "2020-27698.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:13:25 GMT",
+      "content_length": "584407",
+      "listing_key": "FR 2020-27698",
+      "listing_fingerprint": "044a75b3ba2574d9bd78555eb973e86e"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2019-09-11/pdf/2019-19518.pdf": {
+      "inferred_filename": "2019-19518.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:28:38 GMT",
+      "content_length": "205312",
+      "listing_key": "FR 2019-19518",
+      "listing_fingerprint": "d67289299ceb4cc6ec66cfa2628566ea"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2014-04-09/pdf/2014-07826.pdf": {
+      "inferred_filename": "2014-07826.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:09:48 GMT",
+      "content_length": "286188",
+      "listing_key": "FR 2014-07826",
+      "listing_fingerprint": "bb9aaa7730fd6a63f1a520a94030c2f9"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2022-03-29/pdf/2022-06548.pdf": {
+      "inferred_filename": "2022-06548.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:48:31 GMT",
+      "content_length": "240740",
+      "listing_key": "FR 2022-06548",
+      "listing_fingerprint": "d011f67cfd62d7dd9e140ffec5ef6d79"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2010-06-28/pdf/2010-15443.pdf": {
+      "inferred_filename": "2010-15443.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 02:55:20 GMT",
+      "content_length": "241968",
+      "listing_key": "FR 2010-15443",
+      "listing_fingerprint": "48b28cdf788c3fdf11120a4799623f91"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2004-04-01/pdf/04-7317.pdf": {
+      "inferred_filename": "04-7317.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:43:07 GMT",
+      "content_length": "157100",
+      "listing_key": "FR 04-7317",
+      "listing_fingerprint": "b031dfeaf0744114c35723c7415144fb"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2003-09-22/pdf/03-24047.pdf": {
+      "inferred_filename": "03-24047.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 01:55:09 GMT",
+      "content_length": "202408",
+      "listing_key": "FR 03-24047",
+      "listing_fingerprint": "4f46abe606e158f8088854d514b83e59"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2000-03-28/pdf/00-7604.pdf": {
+      "inferred_filename": "00-7604.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 01:43:53 GMT",
+      "content_length": "215633",
+      "listing_key": "FR 00-7604",
+      "listing_fingerprint": "a09b1117501bdcfb1bf85f371db71aff"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-1999-11-16/pdf/99-29863.pdf": {
+      "inferred_filename": "99-29863.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 01:09:06 GMT",
+      "content_length": "108824",
+      "listing_key": "FR 99-29863",
+      "listing_fingerprint": "22fafff757d48f935a822f3ebdcb61ae"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-1999-09-13/pdf/99-23800.pdf": {
+      "inferred_filename": "99-23800.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 01:10:54 GMT",
+      "content_length": "134790",
+      "listing_key": "FR 99-23800",
+      "listing_fingerprint": "d373d39d7cc9bc62be13597bad4c5cc1"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-1995-10-13/pdf/95-25363.pdf": {
+      "inferred_filename": "95-25363.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:54:04 GMT",
+      "content_length": "230447",
+      "listing_key": "FR 95-25363",
+      "listing_fingerprint": "26f22955a81df4ebdaa947bbdc55b6fe"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2016-09-14/pdf/2016-21665.pdf": {
+      "inferred_filename": "2016-21665.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 23:40:23 GMT",
+      "content_length": "290066",
+      "listing_key": "FR 2016-21665",
+      "listing_fingerprint": "5d45f42e7874ddbf2538bf483cff398d"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2015-05-08/pdf/2015-10260.pdf": {
+      "inferred_filename": "2015-10260.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 20:16:41 GMT",
+      "content_length": "262846",
+      "listing_key": "FR 2015-10260",
+      "listing_fingerprint": "87310d06a73a5293f8a2b83953abaf7c"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2006-09-07/pdf/E6-14761.pdf": {
+      "inferred_filename": "E6-14761.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 02:47:47 GMT",
+      "content_length": "139423",
+      "listing_key": "FR E6-14761",
+      "listing_fingerprint": "fcc93d6c7296b39b9437decb08676ede"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2018-05-07/pdf/2018-09465.pdf": {
+      "inferred_filename": "2018-09465.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:51:13 GMT",
+      "content_length": "291751",
+      "listing_key": "FR 2018-09465",
+      "listing_fingerprint": "3f8b4e33dd7dff4908430e44d3e5e811"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2017-01-11/pdf/2017-00152.pdf": {
+      "inferred_filename": "2017-00152.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 20:50:52 GMT",
+      "content_length": "256878",
+      "listing_key": "FR 2017-00152",
+      "listing_fingerprint": "a579c3726c3eab5ba9bfd2f7ce824fba"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2010-04-06/pdf/2010-7776.pdf": {
+      "inferred_filename": "2010-7776.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 02:57:41 GMT",
+      "content_length": "150051",
+      "listing_key": "FR 2010-7776",
+      "listing_fingerprint": "ac9b494525bd10d4104c1c37706f4798"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2010-01-12/pdf/2010-394.pdf": {
+      "inferred_filename": "2010-394.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 02:59:29 GMT",
+      "content_length": "139776",
+      "listing_key": "FR 2010-394",
+      "listing_fingerprint": "a772eb6977f1e0c26d845d96fa21f8aa"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2009-11-30/pdf/E9-28517.pdf": {
+      "inferred_filename": "E9-28517.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 03:00:29 GMT",
+      "content_length": "141560",
+      "listing_key": "FR E9-28517",
+      "listing_fingerprint": "deade48cf8c847951518412787433148"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2006-04-10/pdf/06-3383.pdf": {
+      "inferred_filename": "06-3383.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 02:46:59 GMT",
+      "content_length": "147941",
+      "listing_key": "FR 06-3383",
+      "listing_fingerprint": "f52ea6561defcfe415851fb7b0b80b50"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2006-01-27/pdf/E6-815.pdf": {
+      "inferred_filename": "E6-815.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:07:10 GMT",
+      "content_length": "150817",
+      "listing_key": "FR E6-815",
+      "listing_fingerprint": "7054806eec910274754739e8f1a3cf13"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-1999-09-24/pdf/99-24813.pdf": {
+      "inferred_filename": "99-24813.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 01:01:27 GMT",
+      "content_length": "136826",
+      "listing_key": "FR 99-24813",
+      "listing_fingerprint": "b4117bf009fa72a242988bda4f43af45"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2026-10-28/pdf/2026-21938.pdf": {
+      "inferred_filename": "2026-21938.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 28 Oct 2026 15:41:05 GMT",
+      "content_length": "187174",
+      "listing_key": "FR 2026-21938",
+      "listing_fingerprint": "73cc4da8a3c1f280c29f8be71e7d43a3"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2026-09-02/pdf/2026-17941.pdf": {
+      "inferred_filename": "2026-17941.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 02 Sep 2026 05:01:30 GMT",
+      "content_length": "194623",
+      "listing_key": "FR 2026-17941",
+      "listing_fingerprint": "708e99d37df09c21994c54442bb3100b"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2026-08-24/pdf/2026-17199.pdf": {
+      "inferred_filename": "2026-17199.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 29 Sep 2026 22:42:27 GMT",
+      "content_length": "188659",
+      "listing_key": "FR 2026-17199",
+      "listing_fingerprint": "fb2ecf04daf954f576be0e02d6406fea"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2026-08-03/pdf/2026-15650.pdf": {
+      "inferred_filename": "2026-15650.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 03 Aug 2026 19:51:13 GMT",
+      "content_length": "380645",
+      "listing_key": "FR 2026-15650",
+      "listing_fingerprint": "704fab5f282936c1f9aa2bdfcf15b703"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2026-06-30/pdf/2026-13154.pdf": {
+      "inferred_filename": "2026-13154.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 30 Jun 2026 16:23:48 GMT",
+      "content_length": "331404",
+      "listing_key": "FR 2026-13154",
+      "listing_fingerprint": "737f3d4c3c02f9cf900a3fa880532b44"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2026-06-26/pdf/2026-12974.pdf": {
+      "inferred_filename": "2026-12974.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 26 Jun 2026 08:50:57 GMT",
+      "content_length": "222982",
+      "listing_key": "FR 2026-12974",
+      "listing_fingerprint": "87626317fc922866045fcc51f9127602"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2026-02-06/pdf/2026-02449.pdf": {
+      "inferred_filename": "2026-02449.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 06 Feb 2026 16:26:47 GMT",
+      "content_length": "294115",
+      "listing_key": "FR 2026-02449",
+      "listing_fingerprint": "40c6a936aa594ff2efce1df41c2fc63b"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2026-01-30/pdf/2026-01815.pdf": {
+      "inferred_filename": "2026-01815.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 30 Jan 2026 13:08:41 GMT",
+      "content_length": "191479",
+      "listing_key": "FR 2026-01815",
+      "listing_fingerprint": "73e78fc36f953d8b7ea556abaa34ac83"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2026-01-23/pdf/2026-01236.pdf": {
+      "inferred_filename": "2026-01236.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 26 Jan 2026 16:29:28 GMT",
+      "content_length": "251175",
+      "listing_key": "FR 2026-01236",
+      "listing_fingerprint": "1c43f985f8ad6880efd5ba2aea0f9b91"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2025-12-16/pdf/2025-22980.pdf": {
+      "inferred_filename": "2025-22980.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 16 Dec 2025 16:31:26 GMT",
+      "content_length": "189018",
+      "listing_key": "FR 2025-22980",
+      "listing_fingerprint": "ecc7842ca95c4624e34bdd809c74abf2"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2025-09-02/pdf/2025-16679.pdf": {
+      "inferred_filename": "2025-16679.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:07:44 GMT",
+      "content_length": "288029",
+      "listing_key": "FR 2025-16679",
+      "listing_fingerprint": "71268f5fb08e2c919a54b535ddca486e"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2025-07-07/pdf/2025-12501.pdf": {
+      "inferred_filename": "2025-12501.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:09:42 GMT",
+      "content_length": "194987",
+      "listing_key": "FR 2025-12501",
+      "listing_fingerprint": "c799e29bb9b6072c1217e4ae0162e437"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2025-07-03/pdf/2025-12490.pdf": {
+      "inferred_filename": "2025-12490.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:08:07 GMT",
+      "content_length": "186857",
+      "listing_key": "FR 2025-12490",
+      "listing_fingerprint": "c298e98a00673b94de9087ef64d67acd"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2025-06-03/pdf/2025-10067.pdf": {
+      "inferred_filename": "2025-10067.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:10:48 GMT",
+      "content_length": "276746",
+      "listing_key": "FR 2025-10067",
+      "listing_fingerprint": "27e8d1e129f55bffbd40afef8ba5dc64"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2024-12-18/pdf/2024-29799.pdf": {
+      "inferred_filename": "2024-29799.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 21:42:29 GMT",
+      "content_length": "326474",
+      "listing_key": "FR 2024-29799",
+      "listing_fingerprint": "c7142344eddcc305853338b3b413feac"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2024-12-17/pdf/2024-29615.pdf": {
+      "inferred_filename": "2024-29615.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:34:54 GMT",
+      "content_length": "187120",
+      "listing_key": "FR 2024-29615",
+      "listing_fingerprint": "a68e02a7f46ac6e7255ab5db71692ee4"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2024-11-19/pdf/2024-26856.pdf": {
+      "inferred_filename": "2024-26856.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:33:08 GMT",
+      "content_length": "175373",
+      "listing_key": "FR 2024-26856",
+      "listing_fingerprint": "d02622a21555422c2d04f6be3b8a4501"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2024-10-15/pdf/2024-22905.pdf": {
+      "inferred_filename": "2024-22905.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:24:59 GMT",
+      "content_length": "11455373",
+      "listing_key": "FR 2024-22905",
+      "listing_fingerprint": "f2df6eea7739b816e58d030487d41cfd"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2024-09-30/pdf/2024-22313.pdf": {
+      "inferred_filename": "2024-22313.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:24:03 GMT",
+      "content_length": "188861",
+      "listing_key": "FR 2024-22313",
+      "listing_fingerprint": "cbb0751288a2c188b15dc6b83b9e9944"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2024-05-20/pdf/2024-11023.pdf": {
+      "inferred_filename": "2024-11023.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 23:51:19 GMT",
+      "content_length": "194256",
+      "listing_key": "FR 2024-11023",
+      "listing_fingerprint": "564d72db36f46261c0ec230bc115c446"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2024-05-20/pdf/2024-11020.pdf": {
+      "inferred_filename": "2024-11020.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 23:51:19 GMT",
+      "content_length": "175327",
+      "listing_key": "FR 2024-11020",
+      "listing_fingerprint": "05bdebb0968277e4131435872669c997"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-12/pdf/2026-23044.pdf": {
+      "inferred_filename": "2026-23044.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 11 Nov 2026 08:36:15 GMT",
+      "content_length": "196409",
+      "listing_key": "FR 2026-23044",
+      "listing_fingerprint": "38cec58f557795d93ca50aa1dc066b4c"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2026-07-09/pdf/2026-13868.pdf": {
+      "inferred_filename": "2026-13868.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 09 Jul 2026 16:10:30 GMT",
+      "content_length": "211363",
+      "listing_key": "FR 2026-13868",
+      "listing_fingerprint": "a97b0ad5d4989c7eb1c86edd3ada1545"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2025-08-05/pdf/2025-14825.pdf": {
+      "inferred_filename": "2025-14825.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 05 Nov 2025 16:55:24 GMT",
+      "content_length": "238670",
+      "listing_key": "FR 2025-14825",
+      "listing_fingerprint": "8e5f7df77cf3f6fb3febe50d904cd667"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2024-11-25/pdf/2024-27464.pdf": {
+      "inferred_filename": "2024-27464.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:33:29 GMT",
+      "content_length": "200184",
+      "listing_key": "FR 2024-27464",
+      "listing_fingerprint": "23c703938bbaaaa46bed66f1ebe72955"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2024-09-11/pdf/2024-20563.pdf": {
+      "inferred_filename": "2024-20563.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:23:09 GMT",
+      "content_length": "204072",
+      "listing_key": "FR 2024-20563",
+      "listing_fingerprint": "ca3b5068657f5f926f833f3c75ba93c6"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2024-06-28/pdf/2024-14297.pdf": {
+      "inferred_filename": "2024-14297.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 23:53:27 GMT",
+      "content_length": "244720",
+      "listing_key": "FR 2024-14297",
+      "listing_fingerprint": "10002a8b1d48250cc6218930e49afb14"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2023-08-07/pdf/2023-16806.pdf": {
+      "inferred_filename": "2023-16806.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 22:36:48 GMT",
+      "content_length": "180850",
+      "listing_key": "FR 2023-16806",
+      "listing_fingerprint": "9bc4991915e090ab2ac91d2604a58672"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2023-05-25/pdf/2023-11119.pdf": {
+      "inferred_filename": "2023-11119.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 22:32:54 GMT",
+      "content_length": "214495",
+      "listing_key": "FR 2023-11119",
+      "listing_fingerprint": "348c513892c953f1239a2b987af75f40"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2023-02-28/pdf/2023-04106.pdf": {
+      "inferred_filename": "2023-04106.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 21:46:04 GMT",
+      "content_length": "218169",
+      "listing_key": "FR 2023-04106",
+      "listing_fingerprint": "cfc1d6be74d674ee841f6461bb8f5caf"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2023-01-31/pdf/2023-01650.pdf": {
+      "inferred_filename": "2023-01650.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 21:44:50 GMT",
+      "content_length": "409626",
+      "listing_key": "FR 2023-01650",
+      "listing_fingerprint": "a58bbf7ebf50cf031aa1fb1c52765f11"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2022-11-23/pdf/2022-25566.pdf": {
+      "inferred_filename": "2022-25566.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 21:21:03 GMT",
+      "content_length": "232821",
+      "listing_key": "FR 2022-25566",
+      "listing_fingerprint": "381b7460ca5a12c5bb69f4adf8ee0e6c"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2024-02-22/pdf/2024-03586.pdf": {
+      "inferred_filename": "2024-03586.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 23:41:35 GMT",
+      "content_length": "1354496",
+      "listing_key": "FR 2024-03586",
+      "listing_fingerprint": "9f6404605a69eecca17eafcb37033dd9"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2022-10-17/pdf/2022-22470.pdf": {
+      "inferred_filename": "2022-22470.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 20:51:16 GMT",
+      "content_length": "1232269",
+      "listing_key": "FR 2022-22470",
+      "listing_fingerprint": "8a7012d5b4b03cc0a01a0796e6988b6d"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2022-09-02/pdf/2022-19077.pdf": {
+      "inferred_filename": "2022-19077.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 20:17:28 GMT",
+      "content_length": "256177",
+      "listing_key": "FR 2022-19077",
+      "listing_fingerprint": "de6177c7d63fe495c06075d6aba01302"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2022-08-22/pdf/2022-17943.pdf": {
+      "inferred_filename": "2022-17943.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 20:09:27 GMT",
+      "content_length": "220703",
+      "listing_key": "FR 2022-17943",
+      "listing_fingerprint": "259f98042df9dbec055136171cc31db0"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2022-07-28/pdf/2022-16144.pdf": {
+      "inferred_filename": "2022-16144.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:54:11 GMT",
+      "content_length": "304532",
+      "listing_key": "FR 2022-16144",
+      "listing_fingerprint": "6e524d903e37f93f10c058e8bf6edf8a"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2021-12-28/pdf/2021-28117.pdf": {
+      "inferred_filename": "2021-28117.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:39:56 GMT",
+      "content_length": "223093",
+      "listing_key": "FR 2021-28117",
+      "listing_fingerprint": "e66fcc4538786afba5efa83d502edefc"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2021-12-28/pdf/2021-28116.pdf": {
+      "inferred_filename": "2021-28116.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:39:56 GMT",
+      "content_length": "308723",
+      "listing_key": "FR 2021-28116",
+      "listing_fingerprint": "c1fccaacf85d0429b94032fcc357e37b"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2021-05-07/pdf/2021-09749.pdf": {
+      "inferred_filename": "2021-09749.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:23:31 GMT",
+      "content_length": "186538",
+      "listing_key": "FR 2021-09749",
+      "listing_fingerprint": "a797a3a62793a8e4709e2656c6c5361e"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2020-12-07/pdf/2020-26775.pdf": {
+      "inferred_filename": "2020-26775.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:12:25 GMT",
+      "content_length": "464860",
+      "listing_key": "FR 2020-26775",
+      "listing_fingerprint": "8c9cf18130a6388a3017cbf85a058c0a"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2020-09-16/pdf/2020-20321.pdf": {
+      "inferred_filename": "2020-20321.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:13:25 GMT",
+      "content_length": "239551",
+      "listing_key": "FR 2020-20321",
+      "listing_fingerprint": "feecd8f3570d90783ba6306ae6b439c1"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2019-11-21/pdf/2019-25188.pdf": {
+      "inferred_filename": "2019-25188.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:25:54 GMT",
+      "content_length": "189172",
+      "listing_key": "FR 2019-25188",
+      "listing_fingerprint": "6e9f300d933e61b40297c584a59300e5"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2019-06-12/pdf/2019-12362.pdf": {
+      "inferred_filename": "2019-12362.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:30:39 GMT",
+      "content_length": "214345",
+      "listing_key": "FR 2019-12362",
+      "listing_fingerprint": "209eb16c7a867cb5a65ccb731237c492"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2019-03-22/pdf/2019-05540.pdf": {
+      "inferred_filename": "2019-05540.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:32:16 GMT",
+      "content_length": "198218",
+      "listing_key": "FR 2019-05540",
+      "listing_fingerprint": "620198d5082e191cd3dc3da9dfb7760a"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2018-09-27/pdf/2018-21072.pdf": {
+      "inferred_filename": "2018-21072.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:45:05 GMT",
+      "content_length": "223209",
+      "listing_key": "FR 2018-21072",
+      "listing_fingerprint": "6f50f3f57fb52905bbcace0a7a9a2cbe"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2018-08-23/pdf/2018-18290.pdf": {
+      "inferred_filename": "2018-18290.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:34:10 GMT",
+      "content_length": "218518",
+      "listing_key": "FR 2018-18290",
+      "listing_fingerprint": "94a9d46a96e0b44377b00d9570ad15d1"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2018-08-14/pdf/2018-17431.pdf": {
+      "inferred_filename": "2018-17431.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:46:48 GMT",
+      "content_length": "198703",
+      "listing_key": "FR 2018-17431",
+      "listing_fingerprint": "fbbb893f6df416f974a2b7f6f9ba8932"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2018-03-21/pdf/2018-05699.pdf": {
+      "inferred_filename": "2018-05699.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:52:58 GMT",
+      "content_length": "218238",
+      "listing_key": "FR 2018-05699",
+      "listing_fingerprint": "fe3547f8de508de5203d17b94422478f"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2018-01-24/pdf/2018-01258.pdf": {
+      "inferred_filename": "2018-01258.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:42:46 GMT",
+      "content_length": "196070",
+      "listing_key": "FR 2018-01258",
+      "listing_fingerprint": "374a3afc9ca27ad696ede2d6b00f0ce3"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2016-11-07/pdf/2016-26663.pdf": {
+      "inferred_filename": "2016-26663.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 20:43:56 GMT",
+      "content_length": "444742",
+      "listing_key": "FR 2016-26663",
+      "listing_fingerprint": "3f15e688be9b222b28951cda05c93253"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2016-09-27/pdf/2016-21874.pdf": {
+      "inferred_filename": "2016-21874.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 23:40:03 GMT",
+      "content_length": "403908",
+      "listing_key": "FR 2016-21874",
+      "listing_fingerprint": "53ed39e655e2d89c629cae6626006446"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2016-05-19/pdf/2016-11703.pdf": {
+      "inferred_filename": "2016-11703.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 20:49:11 GMT",
+      "content_length": "205579",
+      "listing_key": "FR 2016-11703",
+      "listing_fingerprint": "75631ba51ff829f4a77eef3a07be3410"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2015-10-09/pdf/2015-25788.pdf": {
+      "inferred_filename": "2015-25788.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 23:50:02 GMT",
+      "content_length": "200415",
+      "listing_key": "FR 2015-25788",
+      "listing_fingerprint": "82c951880960528833cc328dbc6a3750"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2015-08-31/pdf/2015-21627.pdf": {
+      "inferred_filename": "2015-21627.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 20:15:30 GMT",
+      "content_length": "205475",
+      "listing_key": "FR 2015-21627",
+      "listing_fingerprint": "b0374788f625b1e7474ace33b4ca1e44"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2014-07-30/pdf/2014-17944.pdf": {
+      "inferred_filename": "2014-17944.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:00:45 GMT",
+      "content_length": "213812",
+      "listing_key": "FR 2014-17944",
+      "listing_fingerprint": "30315a2a9450b39accadaf6a6bdb89b5"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2014-05-29/pdf/2014-12388.pdf": {
+      "inferred_filename": "2014-12388.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:08:28 GMT",
+      "content_length": "219125",
+      "listing_key": "FR 2014-12388",
+      "listing_fingerprint": "28e8c784dc685ce9e333967bf1f8e59b"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2014-03-31/pdf/2014-06595.pdf": {
+      "inferred_filename": "2014-06595.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:10:15 GMT",
+      "content_length": "205952",
+      "listing_key": "FR 2014-06595",
+      "listing_fingerprint": "c2e67416785a7522d1335ed79530d380"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2014-01-29/pdf/2014-01874.pdf": {
+      "inferred_filename": "2014-01874.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:11:29 GMT",
+      "content_length": "195883",
+      "listing_key": "FR 2014-01874",
+      "listing_fingerprint": "c9c79e4ef5c6e6240a623931099bafa7"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2014-01-02/pdf/2013-31356.pdf": {
+      "inferred_filename": "2013-31356.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:12:36 GMT",
+      "content_length": "422713",
+      "listing_key": "FR 2013-31356",
+      "listing_fingerprint": "4085824af6ed49b7b13aad09990394af"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2013-09-12/pdf/2013-22231.pdf": {
+      "inferred_filename": "2013-22231.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:15:50 GMT",
+      "content_length": "212924",
+      "listing_key": "FR 2013-22231",
+      "listing_fingerprint": "946adc277644b83899bd5651a16df299"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2013-07-18/pdf/2013-17240.pdf": {
+      "inferred_filename": "2013-17240.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:17:21 GMT",
+      "content_length": "205694",
+      "listing_key": "FR 2013-17240",
+      "listing_fingerprint": "d06cf7e74b1c16f692687d3ec6eb100a"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2013-03-12/pdf/2013-05611.pdf": {
+      "inferred_filename": "2013-05611.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:20:57 GMT",
+      "content_length": "197028",
+      "listing_key": "FR 2013-05611",
+      "listing_fingerprint": "111692ac64f4c231ce3b224e4a36fb00"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2012-08-20/pdf/2012-20379.pdf": {
+      "inferred_filename": "2012-20379.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:26:38 GMT",
+      "content_length": "232076",
+      "listing_key": "FR 2012-20379",
+      "listing_fingerprint": "79bbee3dca9b099df43bb8666ac3d1ff"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2012-02-15/pdf/2012-3508.pdf": {
+      "inferred_filename": "2012-3508.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:32:11 GMT",
+      "content_length": "145184",
+      "listing_key": "FR 2012-3508",
+      "listing_fingerprint": "487b5d045b5adfd440b63923df43679b"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2011-02-28/pdf/2011-4353.pdf": {
+      "inferred_filename": "2011-4353.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:45:04 GMT",
+      "content_length": "151929",
+      "listing_key": "FR 2011-4353",
+      "listing_fingerprint": "33f1f6f5926554314451b3f28a51e5c0"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2010-12-14/pdf/2010-31373.pdf": {
+      "inferred_filename": "2010-31373.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:47:23 GMT",
+      "content_length": "163252",
+      "listing_key": "FR 2010-31373",
+      "listing_fingerprint": "bf9b4a19162f3bed0e6842f537f1d65e"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2010-04-29/pdf/2010-10007.pdf": {
+      "inferred_filename": "2010-10007.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 02:56:48 GMT",
+      "content_length": "145991",
+      "listing_key": "FR 2010-10007",
+      "listing_fingerprint": "218ccecd208a443ef14c21f28885f588"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2021-11-30/pdf/2021-26120.pdf": {
+      "inferred_filename": "2021-26120.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:38:40 GMT",
+      "content_length": "205796",
+      "listing_key": "FR 2021-26120",
+      "listing_fingerprint": "e8f0e230cec653ee9428fd2bad5938e1"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2021-11-05/pdf/2021-24267.pdf": {
+      "inferred_filename": "2021-24267.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:37:50 GMT",
+      "content_length": "186396",
+      "listing_key": "FR 2021-24267",
+      "listing_fingerprint": "e6ccc93dc3e9820e96b47ffc8673a35e"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2019-07-01/pdf/2019-12987.pdf": {
+      "inferred_filename": "2019-12987.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:30:51 GMT",
+      "content_length": "232214",
+      "listing_key": "FR 2019-12987",
+      "listing_fingerprint": "247d30c03d7a06d15fd8153deb17888c"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2018-12-28/pdf/2018-26048.pdf": {
+      "inferred_filename": "2018-26048.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:33:11 GMT",
+      "content_length": "229228",
+      "listing_key": "FR 2018-26048",
+      "listing_fingerprint": "80ea0262af92463b5983ba2869311a73"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2018-11-29/pdf/2018-25970.pdf": {
+      "inferred_filename": "2018-25970.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:39:27 GMT",
+      "content_length": "205989",
+      "listing_key": "FR 2018-25970",
+      "listing_fingerprint": "0c918709d358d88f1f23997351de4dae"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2018-07-20/pdf/2018-15592.pdf": {
+      "inferred_filename": "2018-15592.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:47:49 GMT",
+      "content_length": "199089",
+      "listing_key": "FR 2018-15592",
+      "listing_fingerprint": "a2fe8e126f39993c1b8440bd2ac27ab6"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2018-02-12/pdf/2018-02805.pdf": {
+      "inferred_filename": "2018-02805.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 19:42:26 GMT",
+      "content_length": "172761",
+      "listing_key": "FR 2018-02805",
+      "listing_fingerprint": "3fc8d8c0a03c19062e1a48bdeadf8175"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2014-10-30/pdf/2014-25846.pdf": {
+      "inferred_filename": "2014-25846.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 22 Sep 2025 23:58:07 GMT",
+      "content_length": "178196",
+      "listing_key": "FR 2014-25846",
+      "listing_fingerprint": "e2dc82ab094ebfdaf0ae20ab0891184d"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2013-08-28/pdf/2013-20992.pdf": {
+      "inferred_filename": "2013-20992.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:16:05 GMT",
+      "content_length": "197235",
+      "listing_key": "FR 2013-20992",
+      "listing_fingerprint": "27fe53d6adf62c76d2588e35ce611afe"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2013-01-25/pdf/2013-01544.pdf": {
+      "inferred_filename": "2013-01544.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:21:53 GMT",
+      "content_length": "199587",
+      "listing_key": "FR 2013-01544",
+      "listing_fingerprint": "e5b179cab0b5bec46176db71596c6df8"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2013-01-07/pdf/2012-31541.pdf": {
+      "inferred_filename": "2012-31541.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 00:22:29 GMT",
+      "content_length": "173773",
+      "listing_key": "FR 2012-31541",
+      "listing_fingerprint": "1dcbd28f949178a05ab8e6092f396b83"
+    }
+  },
+  "document_urls": [
+    "https://www.govinfo.gov/content/pkg/FR-1995-10-13/pdf/95-25363.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-1999-09-13/pdf/99-23800.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-1999-09-24/pdf/99-24813.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-1999-11-16/pdf/99-29863.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2000-03-28/pdf/00-7604.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2003-09-22/pdf/03-24047.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2004-04-01/pdf/04-7317.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2006-01-27/pdf/E6-815.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2006-04-10/pdf/06-3383.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2006-09-07/pdf/E6-14761.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2009-11-30/pdf/E9-28517.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2010-01-12/pdf/2010-394.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2010-04-06/pdf/2010-7776.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2010-04-29/pdf/2010-10007.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2010-06-28/pdf/2010-15443.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2010-12-14/pdf/2010-31373.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2011-02-28/pdf/2011-4353.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2012-02-15/pdf/2012-3508.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2012-08-20/pdf/2012-20379.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2013-01-07/pdf/2012-31541.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2013-01-25/pdf/2013-01544.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2013-03-12/pdf/2013-05611.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2013-07-18/pdf/2013-17240.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2013-08-28/pdf/2013-20992.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2013-09-12/pdf/2013-22231.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2014-01-02/pdf/2013-31356.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2014-01-29/pdf/2014-01874.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2014-03-31/pdf/2014-06595.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2014-04-09/pdf/2014-07826.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2014-05-29/pdf/2014-12388.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2014-07-30/pdf/2014-17944.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2014-10-30/pdf/2014-25846.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2015-05-08/pdf/2015-10260.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2015-08-31/pdf/2015-21627.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2015-10-09/pdf/2015-25788.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2016-05-19/pdf/2016-11703.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2016-09-14/pdf/2016-21665.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2016-09-27/pdf/2016-21874.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2016-11-07/pdf/2016-26663.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2017-01-11/pdf/2017-00152.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2018-01-24/pdf/2018-01258.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2018-02-12/pdf/2018-02805.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2018-03-21/pdf/2018-05699.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2018-05-07/pdf/2018-09465.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2018-07-20/pdf/2018-15592.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2018-08-14/pdf/2018-17431.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2018-08-23/pdf/2018-18290.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2018-09-27/pdf/2018-21072.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2018-11-29/pdf/2018-25970.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2018-12-28/pdf/2018-26048.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2019-03-22/pdf/2019-05540.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2019-06-12/pdf/2019-12362.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2019-07-01/pdf/2019-12987.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2019-09-11/pdf/2019-19518.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2019-11-21/pdf/2019-25188.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2020-09-16/pdf/2020-20321.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2020-12-07/pdf/2020-26775.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2020-12-21/pdf/2020-27698.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2021-05-07/pdf/2021-09749.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2021-08-19/pdf/2021-17688.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2021-11-05/pdf/2021-24267.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2021-11-30/pdf/2021-26120.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2021-12-28/pdf/2021-28116.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2021-12-28/pdf/2021-28117.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2022-03-29/pdf/2022-06548.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2022-07-28/pdf/2022-16144.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2022-08-22/pdf/2022-17943.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2022-09-02/pdf/2022-19077.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2022-10-17/pdf/2022-22470.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2022-11-23/pdf/2022-25566.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2023-01-31/pdf/2023-01650.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2023-02-28/pdf/2023-04106.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2023-05-25/pdf/2023-11119.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2023-08-07/pdf/2023-16806.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2023-12-13/pdf/2023-27171.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2024-02-22/pdf/2024-03586.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2024-05-20/pdf/2024-11020.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2024-05-20/pdf/2024-11023.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2024-06-28/pdf/2024-14297.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2024-09-11/pdf/2024-20563.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2024-09-30/pdf/2024-22313.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2024-10-15/pdf/2024-22905.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2024-11-19/pdf/2024-26856.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2024-11-25/pdf/2024-27464.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2024-12-17/pdf/2024-29615.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2024-12-18/pdf/2024-29799.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2025-06-03/pdf/2025-10067.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2025-07-03/pdf/2025-12490.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2025-07-07/pdf/2025-12501.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2025-08-05/pdf/2025-14825.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2025-09-02/pdf/2025-16679.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2025-12-16/pdf/2025-22980.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2026-01-23/pdf/2026-01236.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2026-01-30/pdf/2026-01815.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2026-02-06/pdf/2026-02449.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2026-06-26/pdf/2026-12974.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2026-06-30/pdf/2026-13154.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2026-07-09/pdf/2026-13868.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2026-08-03/pdf/2026-15650.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2026-08-24/pdf/2026-17199.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2026-09-02/pdf/2026-17941.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2026-10-28/pdf/2026-21938.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-12/pdf/2026-23044.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=117&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "9396",
+      "final_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=117&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE",
+      "redirect_chain": [],
+      "sha256": "a97f3a89a35bfce349f734a0cb17ecc5572b31c517367f65a8bc07d589a07f47"
+    },
+    {
+      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=2001&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "15054",
+      "final_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=2001&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE",
+      "redirect_chain": [],
+      "sha256": "848e868b2d085d7db4e76fc5be27365135b1a9404522e20bce78b6c4ba598feb"
+    },
+    {
+      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=2002&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "5860",
+      "final_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=2002&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE",
+      "redirect_chain": [],
+      "sha256": "917598499a15651009d7de971b8b87ca93137a1e4de27e27cf9f98ae7b82ba8e"
+    },
+    {
+      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=2004&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "20042",
+      "final_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=32&conditions%5Bcfr%5D%5Bpart%5D=2004&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE",
+      "redirect_chain": [],
+      "sha256": "935fdcb31113dec9985ac3a128fde0a9654f75739be20cac0a56c5e85909840b"
+    },
+    {
+      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22Defense+Counterintelligence+and+Security+Agency%22",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "102832",
+      "final_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22Defense+Counterintelligence+and+Security+Agency%22",
+      "redirect_chain": [],
+      "sha256": "c32a00cf4076710af38ce2745a8ce71c27f8df7afd9f452f866c407e612e6627"
+    },
+    {
+      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22Personnel+Vetting+Questionnaire%22",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "32068",
+      "final_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22Personnel+Vetting+Questionnaire%22",
+      "redirect_chain": [],
+      "sha256": "954a970ac2a14337ef03628ac7cadb2dd0fc631f714728b2fd41b06c133f8c35"
+    },
+    {
+      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22Questionnaire+for+National+Security+Positions%22",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "116140",
+      "final_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22Questionnaire+for+National+Security+Positions%22",
+      "redirect_chain": [],
+      "sha256": "aa0e91a2413160055d4e9c131475f6c1a59335ab1a2b9e0bc40cb63415e072ed"
+    },
+    {
+      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bagencies%5D%5B%5D=national-intelligence-office-of-the-national-director",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "93710",
+      "final_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bagencies%5D%5B%5D=national-intelligence-office-of-the-national-director",
+      "redirect_chain": [],
+      "sha256": "780829407bed611d49ddf00fe51248a0eb4add40e8a6c93f3a0537e6f73a22b1"
+    }
+  ]
+}

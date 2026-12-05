@@ -1,0 +1,71 @@
+{
+  "schema_version": 2,
+  "source_id": "ecfr-32-security",
+  "scanned_at": "2026-12-02T18:24:18Z",
+  "documents": {
+    "https://www.ecfr.gov/current/title-32/part-155": {
+      "inferred_filename": "part-155",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null,
+      "listing_key": "32 CFR 155",
+      "listing_fingerprint": "a15421d82a84076a3f89618bdf02fb3e"
+    },
+    "https://www.ecfr.gov/current/title-32/part-170": {
+      "inferred_filename": "part-170",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null,
+      "listing_key": "32 CFR 170",
+      "listing_fingerprint": "8adadba19223c4c91c9356af871b72f6"
+    },
+    "https://www.ecfr.gov/current/title-32/part-236": {
+      "inferred_filename": "part-236",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null,
+      "listing_key": "32 CFR 236",
+      "listing_fingerprint": "e7c5369bcf5ae83240e4d38f1c8c97aa"
+    }
+  },
+  "document_urls": [
+    "https://www.ecfr.gov/current/title-32/part-155",
+    "https://www.ecfr.gov/current/title-32/part-170",
+    "https://www.ecfr.gov/current/title-32/part-236"
+  ],
+  "pages": [
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json?part=155",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "2054",
+      "final_url": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json?part=155",
+      "redirect_chain": [],
+      "sha256": "a5f6eb5a5f53b75916e1b7d0ec06cddec753d5a8ef81deb097a6e0f2d7a87738"
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json?part=170",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "6239",
+      "final_url": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json?part=170",
+      "redirect_chain": [],
+      "sha256": "5ede7b14da41219dbd425785e2fd85ec946611906edd937889bbe8366003d841"
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json?part=236",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "5359",
+      "final_url": "https://www.ecfr.gov/api/versioner/v1/versions/title-32.json?part=236",
+      "redirect_chain": [],
+      "sha256": "b3ca265074e5a592ace579c05d1c03009f18fd14a303737ed4106ca7c8b55c51"
+    }
+  ]
+}

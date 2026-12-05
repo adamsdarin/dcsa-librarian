@@ -1,0 +1,77 @@
+{
+  "schema_version": 2,
+  "source_id": "tw2-performance",
+  "scanned_at": "2026-12-02T13:02:51Z",
+  "documents": {
+    "https://assets.performance.gov/files/PV_Basics_Fact_Sheet.pdf": {
+      "inferred_filename": "PV_Basics_Fact_Sheet.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://assets.performance.gov/files/Personnel_Vetting_QPR_(FY26-Q3).pdf": {
+      "inferred_filename": "Personnel_Vetting_QPR_(FY26-Q3).pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://assets.performance.gov/files/QPR_Legacy_Metrics_(FY26-Q3).pdf": {
+      "inferred_filename": "QPR_Legacy_Metrics_(FY26-Q3).pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://assets.performance.gov/files/FY26_Q2_Personnel_Vetting_QPR.pdf": {
+      "inferred_filename": "FY26_Q2_Personnel_Vetting_QPR.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://assets.performance.gov/files/QPR_Legacy_Metrics_(FY26-Q2).pdf": {
+      "inferred_filename": "QPR_Legacy_Metrics_(FY26-Q2).pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://assets.performance.gov/files/FY26_Q1_Personnel_Vetting_QPR.pdf": {
+      "inferred_filename": "FY26_Q1_Personnel_Vetting_QPR.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://assets.performance.gov/files/FY26_Q1_Personnel_Vetting_QPR_(Legacy_Metrics).pdf": {
+      "inferred_filename": "FY26_Q1_Personnel_Vetting_QPR_(Legacy_Metrics).pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    }
+  },
+  "document_urls": [
+    "https://assets.performance.gov/files/FY26_Q1_Personnel_Vetting_QPR.pdf",
+    "https://assets.performance.gov/files/FY26_Q1_Personnel_Vetting_QPR_(Legacy_Metrics).pdf",
+    "https://assets.performance.gov/files/FY26_Q2_Personnel_Vetting_QPR.pdf",
+    "https://assets.performance.gov/files/PV_Basics_Fact_Sheet.pdf",
+    "https://assets.performance.gov/files/Personnel_Vetting_QPR_(FY26-Q3).pdf",
+    "https://assets.performance.gov/files/QPR_Legacy_Metrics_(FY26-Q2).pdf",
+    "https://assets.performance.gov/files/QPR_Legacy_Metrics_(FY26-Q3).pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.performance.gov/trusted-workforce/",
+      "content_type": "text/html",
+      "etag": "W/\"2523ace922325a73037b60522963a3a8\"",
+      "last_modified": "Mon, 31 Aug 2026 19:32:02 GMT",
+      "content_length": "",
+      "final_url": "https://www.performance.gov/trusted-workforce/",
+      "redirect_chain": [],
+      "sha256": "701efeb7484bb19757c321b17a55022e3a5fe43632ac15739ac0e69dd257e1cd"
+    }
+  ]
+}

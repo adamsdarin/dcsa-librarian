@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "source_id": "dodcui-policy-memoranda",
+  "scanned_at": "2026-12-04T20:09:49Z",
+  "documents": {
+    "https://www.dodcui.mil/Portals/109/Documents/Policy%20Docs/20260713%20Reduction%20of%20Mandatory%20CUI%20Training%20Requirements%20to%20Restore%20Mission%20Focus.pdf?ver=9sbNzx9R86PQn8DYcNAi7A%3d%3d": {
+      "inferred_filename": "20260713 Reduction of Mandatory CUI Training Requirements to Restore Mission Focus.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 14 Jul 2026 12:03:59 GMT",
+      "content_length": "587278"
+    },
+    "https://www.dodcui.mil/Portals/109/Documents/Policy%20Docs/25-P-0992%20cleared%20Prohibition%20on%20Application%20of%20FOUO%20Marking%20SIGNED.pdf?ver=k2SOpQQW-RcRmIhvOdbKIQ%3d%3d": {
+      "inferred_filename": "25-P-0992 cleared Prohibition on Application of FOUO Marking SIGNED.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 18 Jul 2025 12:00:40 GMT",
+      "content_length": "337620"
+    },
+    "https://www.dodcui.mil/Portals/109/Documents/Policy%20Docs/Revised%20Policy%20on%20Sharing%20CUI%20with%20Foreign%20Entities%2020240131.pdf?ver=dMLU7reRmCf6tV99YodMtg%3d%3d": {
+      "inferred_filename": "Revised Policy on Sharing CUI with Foreign Entities 20240131.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 16 Feb 2024 14:32:19 GMT",
+      "content_length": "749358"
+    },
+    "https://www.dodcui.mil/Portals/109/Documents/Policy%20Docs/Clarifying%20Guidance%20for%20CUI%20Training%2020230630.pdf?ver=XZ6dlHStjNC148IKD7tSzg%3d%3d": {
+      "inferred_filename": "Clarifying Guidance for CUI Training 20230630.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 11 Mar 2024 13:48:02 GMT",
+      "content_length": "611933"
+    },
+    "https://www.dodcui.mil/Portals/109/Documents/Policy%20Docs/Use%20of%20Non-Government%20Owned%20Mobile%20Devices.pdf?ver=ltmIJSA4uKMmOILIxKHwrA%3d%3d": {
+      "inferred_filename": "Use of Non-Government Owned Mobile Devices.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 21 Feb 2023 13:45:27 GMT",
+      "content_length": "686725"
+    },
+    "https://www.dodcui.mil/Portals/109/Documents/Policy%20Docs/Clarifying%20Guidance%20for%20Marking%20and%20Handling_CTI%2020210331.pdf?ver=HXGACULisTzB7tYu7MtHIg%3d%3d": {
+      "inferred_filename": "Clarifying Guidance for Marking and Handling_CTI 20210331.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 17 Feb 2023 18:36:09 GMT",
+      "content_length": "270976"
+    },
+    "https://www.dodcui.mil/Portals/109/Documents/23-S-2813%20cleared%20Clarification%20of%20CUI%20Policy%20Regarding%20Disclosures%20to%20Members%20of%20Foreign%20Governments.pdf?ver=Rs6oKxR-BFW9GOtEqepEZQ%3d%3d": {
+      "inferred_filename": "23-S-2813 cleared Clarification of CUI Policy Regarding Disclosures to Members of Foreign Governments.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 20 Jul 2023 17:42:49 GMT",
+      "content_length": "269153"
+    },
+    "https://www.dodcui.mil/Portals/109/Documents/Policy%20Docs/Authorized%20Telework%20Capabilities.pdf?ver=T4q9f0UXtuiMA-CyB1IZyA%3d%3d": {
+      "inferred_filename": "Authorized Telework Capabilities.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 21 Feb 2023 13:45:36 GMT",
+      "content_length": "398896"
+    }
+  },
+  "document_urls": [
+    "https://www.dodcui.mil/Portals/109/Documents/23-S-2813%20cleared%20Clarification%20of%20CUI%20Policy%20Regarding%20Disclosures%20to%20Members%20of%20Foreign%20Governments.pdf?ver=Rs6oKxR-BFW9GOtEqepEZQ%3d%3d",
+    "https://www.dodcui.mil/Portals/109/Documents/Policy%20Docs/20260713%20Reduction%20of%20Mandatory%20CUI%20Training%20Requirements%20to%20Restore%20Mission%20Focus.pdf?ver=9sbNzx9R86PQn8DYcNAi7A%3d%3d",
+    "https://www.dodcui.mil/Portals/109/Documents/Policy%20Docs/25-P-0992%20cleared%20Prohibition%20on%20Application%20of%20FOUO%20Marking%20SIGNED.pdf?ver=k2SOpQQW-RcRmIhvOdbKIQ%3d%3d",
+    "https://www.dodcui.mil/Portals/109/Documents/Policy%20Docs/Authorized%20Telework%20Capabilities.pdf?ver=T4q9f0UXtuiMA-CyB1IZyA%3d%3d",
+    "https://www.dodcui.mil/Portals/109/Documents/Policy%20Docs/Clarifying%20Guidance%20for%20CUI%20Training%2020230630.pdf?ver=XZ6dlHStjNC148IKD7tSzg%3d%3d",
+    "https://www.dodcui.mil/Portals/109/Documents/Policy%20Docs/Clarifying%20Guidance%20for%20Marking%20and%20Handling_CTI%2020210331.pdf?ver=HXGACULisTzB7tYu7MtHIg%3d%3d",
+    "https://www.dodcui.mil/Portals/109/Documents/Policy%20Docs/Revised%20Policy%20on%20Sharing%20CUI%20with%20Foreign%20Entities%2020240131.pdf?ver=dMLU7reRmCf6tV99YodMtg%3d%3d",
+    "https://www.dodcui.mil/Portals/109/Documents/Policy%20Docs/Use%20of%20Non-Government%20Owned%20Mobile%20Devices.pdf?ver=ltmIJSA4uKMmOILIxKHwrA%3d%3d"
+  ],
+  "pages": [
+    {
+      "url": "https://www.dodcui.mil/Home/CUI-Policy-Memoranda/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "35842",
+      "final_url": "https://www.dodcui.mil/Home/CUI-Policy-Memoranda/",
+      "redirect_chain": [],
+      "sha256": "efb9f8029a785e88885aa43d5d062b7b926c0e1ba6bae90438c543969ab638a7"
+    }
+  ]
+}
