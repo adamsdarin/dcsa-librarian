@@ -549,14 +549,14 @@
     {
       "id": "dcsa-personnel-vetting",
       "enabled": true,
-      "url": "https://www.dcsa.mil/Background-Investigations/Background-Investigations-for-Security-HR-Professionals/",
+      "url": "https://www.dcsa.mil/Personnel-Vetting/",
       "allowed_domains": ["dcsa.mil"],
-      "crawl_path_prefix": "/Background-Investigations/",
+      "crawl_path_prefix": "/Personnel-Vetting/",
       "max_depth": 1,
       "max_pages": 40,
       "watch_from_baseline": true,
       "authority_hint": "dcsa_official_guidance_or_tool",
-      "note": "DCSA personnel vetting: NBIS, eApp, continuous vetting and adjudications. The section page itself links almost no documents; they are on its subpages. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18. Repointed 2026-12-02 (owner) from /Personnel-Vetting/, which DCSA's 2026-11-30 redesign retired (404), to /Background-Investigations/; checked with preflight: 33 pages, 28 documents (eApp and SF-86 guides, FINs, PIPS forms). Moved later on 2026-12-02 to start at the Security & HR Professionals hub: the section page /Background-Investigations/ itself began answering 404 (in a browser too) while its child pages, still linked from the dcsa.mil home page, loaded; the crawl prefix keeps the whole section in scope. The same afternoon dcsa.mil also answered 404 to the Librarian (not to a browser) for that hub, after many scans that day: check the next scheduled run before concluding the page is gone."
+      "note": "DCSA personnel vetting: NBIS, eApp, continuous vetting and adjudications. The section page itself links almost no documents; they are on its subpages. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18. Repointed 2026-12-02 (owner) from /Personnel-Vetting/, which DCSA's 2026-11-30 redesign retired (404), to its renamed Background Investigations section; checked with preflight: 33 pages, 28 documents (eApp and SF-86 guides, FINs, PIPS forms). Moved later on 2026-12-02 to start at the Security & HR Professionals hub, when that section page itself began answering 404. Repointed 2026-12-04 back to /Personnel-Vetting/: DCSA renamed the section Personnel Vetting again in early December, and every Background Investigations address now answers DCSA's 404 page. The new section page was opened in a browser first (title \"Personnel Vetting\"; it links the Security & HR hub, Applicants & Employees, Trust Decision (Adjudications) and Billing Rates & Resources, all under this prefix), then checked with preflight: 32 pages, 35 documents."
     },
     {
       "id": "isoo-nisppac",
