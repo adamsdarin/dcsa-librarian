@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dod-issuances-dodm",
-  "scanned_at": "2026-12-02T12:18:55Z",
+  "scanned_at": "2026-12-04T09:56:18Z",
   "documents": {
     "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodm/510521m_vol1.PDF?ver=F5-9H2ogpwypm25E3o7Tnw%3d%3d": {
       "inferred_filename": "510521m_vol1.PDF",
@@ -275,7 +275,7 @@
       "content_length": "",
       "final_url": "https://www.esd.whs.mil/Directives/issuances/dodm/",
       "redirect_chain": [],
-      "sha256": "d821c26e2020ce56f682c69dc8f4c2c29e6d1805c44690f9a94d185780a9898f"
+      "sha256": "004115d428e2867d609e7a5d5b0b38f5e1af2147a99f11f428208d8f83acbaaf"
     }
   ]
 }

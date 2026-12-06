@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dod-issuances-dtm",
-  "scanned_at": "2026-12-02T12:18:55Z",
+  "scanned_at": "2026-12-04T09:56:18Z",
   "documents": {
     "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dtm/DTM-24-004.PDF?ver=xjHWilUsiMyXVOt7kR3t_g%3d%3d": {
       "inferred_filename": "DTM-24-004.PDF",
@@ -27,7 +27,7 @@
       "redirect_chain": [
         "https://www.esd.whs.mil/DD/DoD-Issuances/DTM/"
       ],
-      "sha256": "b6c8034eb48e00c139cb4e65c13860934a07cde082a516b6146ae08e43568016"
+      "sha256": "f7b71e2d28e913a460e2103462e5b20d38c7239732bfd74fc9e3ac8e13c658e4"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dod-forms-dd0001-0499",
-  "scanned_at": "2026-12-02T15:13:28Z",
+  "scanned_at": "2026-12-04T10:49:04Z",
   "documents": {
     "https://www.esd.whs.mil/Portals/54/Documents/DD/forms/dd/dd0254.pdf": {
       "inferred_filename": "dd0254.pdf",
@@ -45,37 +45,37 @@
       "content_length": "",
       "final_url": "https://www.esd.whs.mil/Directives/forms/dd0001_0499/",
       "redirect_chain": [],
-      "sha256": "cdd93c90a4e2d9cb3cfcbce47bfc1e8145f0c8f87101e9dd57498418d4b9b0f9"
+      "sha256": "399f2f2be8b4a21a4b97b8ae5db22cfa41a2e9665188ec79ef6bd71a2c443cd6"
     },
     {
       "url": "https://www.esd.whs.mil/Directives/forms/dd0001_0499/DD254/",
       "content_type": "text/html",
       "etag": "",
       "last_modified": "",
-      "content_length": "44553",
+      "content_length": "43931",
       "final_url": "https://www.esd.whs.mil/Directives/forms/dd0001_0499/DD254/",
       "redirect_chain": [],
-      "sha256": "9d4b8cce9c1e1daae19a216d0196ea8ac729ac1a1a4526fba618fd8d8173680c"
+      "sha256": "c853c56c4bf661a64e3797efc9fdbd29c8b8458bcd66d404090ce0dc3c21756c"
     },
     {
       "url": "https://www.esd.whs.mil/Directives/forms/dd0001_0499/DD441/",
       "content_type": "text/html",
       "etag": "",
       "last_modified": "",
-      "content_length": "43645",
+      "content_length": "",
       "final_url": "https://www.esd.whs.mil/Directives/forms/dd0001_0499/DD441/",
       "redirect_chain": [],
-      "sha256": "173be7641fa503c9c1998eebb045d07ac4ff2362713d083ce5375c7106b36eef"
+      "sha256": "8eb8d9b4df6343cce53c630002a8b1827f7e64cb7e0fa2fc28a9d5e2d527a05c"
     },
     {
       "url": "https://www.esd.whs.mil/Directives/forms/dd0001_0499/DD441-1/",
       "content_type": "text/html",
       "etag": "",
       "last_modified": "",
-      "content_length": "43651",
+      "content_length": "43754",
       "final_url": "https://www.esd.whs.mil/Directives/forms/dd0001_0499/DD441-1/",
       "redirect_chain": [],
-      "sha256": "864567bc71d8d55a4be2cdfc25a4df3ae3775ea90608b7bcc97a7c9e1e62c6c0"
+      "sha256": "afb46af46a91169546766ee19f05fab7c7ac233ccbb738655c1f403241770ac3"
     }
   ]
 }

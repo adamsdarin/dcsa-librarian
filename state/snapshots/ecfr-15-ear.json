@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "ecfr-15-ear",
-  "scanned_at": "2026-12-02T18:24:18Z",
+  "scanned_at": "2026-12-04T11:06:15Z",
   "documents": {
     "https://www.ecfr.gov/current/title-15/part-730": {
       "inferred_filename": "part-730",
@@ -217,7 +217,7 @@
       "last_modified": null,
       "content_length": null,
       "listing_key": "15 CFR 774",
-      "listing_fingerprint": "f73c7afe6fe709c4e1e596c1c8120511"
+      "listing_fingerprint": "89c82bb36b2b6b4c9c81a6de58ce8325"
     }
   },
   "document_urls": [
@@ -482,10 +482,10 @@
       "content_type": "application/json",
       "etag": "",
       "last_modified": "",
-      "content_length": "48257",
+      "content_length": "48540",
       "final_url": "https://www.ecfr.gov/api/versioner/v1/versions/title-15.json?part=774",
       "redirect_chain": [],
-      "sha256": "59389f83ac4d55f8a5031601968f9e509be75e6d128a8f1b5bae409f84f0a8d6"
+      "sha256": "2dc7b0c83f6509aa7ed355c87788e1124d153be8ba87eb728c7da5296493afe0"
     }
   ]
 }
