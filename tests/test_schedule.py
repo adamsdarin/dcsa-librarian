@@ -350,6 +350,91 @@ class ScheduledRunTests(unittest.TestCase):
             # an incomplete scan must not suppress the remaining polls
             self.assertIsNone(summary["period_marker"])
 
+    def _opt_out_of_probing(self, registry: Path) -> None:
+        data = json.loads(registry.read_text(encoding="utf-8"))
+        data["sources"][0]["verify_known"] = False
+        registry.write_text(json.dumps(data), encoding="utf-8")
+
+    def test_a_source_opted_out_of_probing_is_not_failed_for_it(self) -> None:
+        # Trusted Workforce files sit on a host whose robots.txt refuses the
+        # Librarian, so the registry turns probing off; its listing still reads.
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            registry, schedule = self._fixture(root)
+            self._opt_out_of_probing(registry)
+            with mock.patch("library_custodian.discovery.Fetcher", StubFetcher):
+                StubFetcher.links = ["/docs/known.pdf"]
+                StubFetcher.fail = False
+                self._run(root, registry, schedule, "2026-03-29T14:00:00")
+                summary, code = self._run(root, registry, schedule, "2026-03-30T14:00:00")
+
+            self.assertEqual(code, EXIT_NO_FINDINGS)
+            self.assertEqual(summary["sources_errored"], [])
+            self.assertEqual(summary["sources_not_probed"], ["dcsa-test"])
+            text = render_text_summary(summary, code)
+            self.assertIn("not probed", text)
+            self.assertIn("dcsa-test", text)
+
+    def test_a_source_opted_out_of_probing_still_reports_a_new_document(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            registry, schedule = self._fixture(root)
+            self._opt_out_of_probing(registry)
+            with mock.patch("library_custodian.discovery.Fetcher", StubFetcher):
+                StubFetcher.links = ["/docs/known.pdf"]
+                StubFetcher.fail = False
+                self._run(root, registry, schedule, "2026-03-29T14:00:00")
+                StubFetcher.links = ["/docs/known.pdf", "/docs/new-report.pdf"]
+                summary, code = self._run(root, registry, schedule, "2026-03-30T14:00:00")
+
+            self.assertEqual(code, EXIT_FINDINGS)
+            self.assertIn("https://www.dcsa.mil/docs/new-report.pdf", summary["findings"]["new_urls"])
+
+    def test_a_probed_source_whose_files_cannot_be_verified_still_fails(self) -> None:
+        class NoFingerprintFetcher(StubFetcher):
+            def head(self, url: str) -> dict[str, str]:
+                return {"content_type": "application/pdf", "etag": "", "last_modified": "", "content_length": "", "final_url": url}
+
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            registry, schedule = self._fixture(root)
+            with mock.patch("library_custodian.discovery.Fetcher", NoFingerprintFetcher):
+                NoFingerprintFetcher.links = ["/docs/known.pdf"]
+                NoFingerprintFetcher.fail = False
+                self._run(root, registry, schedule, "2026-03-29T14:00:00")
+                summary, code = self._run(root, registry, schedule, "2026-03-30T14:00:00")
+
+            self.assertEqual(code, EXIT_SOURCE_ERROR)
+            self.assertEqual(summary["sources_errored"], ["dcsa-test"])
+            self.assertEqual(summary["sources_not_probed"], [])
+
+    def test_an_excluded_document_does_not_fail_its_source_after_the_baseline(self) -> None:
+        # DCSA's footer links an excluded strategy PDF on every page, and a dead
+        # link may be excluded too: neither is probed, so neither can be verified.
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            registry, schedule = self._fixture(root)
+            exclusions = root / "exclusions.json"
+            exclusions.write_text(json.dumps({"exclusions": [
+                {"url": "https://www.dcsa.mil/docs/excluded.pdf", "reason": "test", "decided_by": "test"}
+            ]}), encoding="utf-8")
+
+            def run(when: str) -> tuple[dict, int]:
+                return run_scheduled_job(
+                    job_id="watch", schedule_path=schedule, library_root=None, registry_path=registry,
+                    state_dir=root / "state", quarantine_dir=root / "quarantine", exclusions_path=exclusions,
+                    now=datetime.fromisoformat(when).replace(tzinfo=timezone.utc),
+                )
+
+            with mock.patch("library_custodian.discovery.Fetcher", StubFetcher):
+                StubFetcher.links = ["/docs/known.pdf", "/docs/excluded.pdf"]
+                StubFetcher.fail = False
+                run("2026-03-29T14:00:00")
+                summary, code = run("2026-03-30T14:00:00")
+
+            self.assertEqual(code, EXIT_NO_FINDINGS)
+            self.assertEqual(summary["sources_errored"], [])
+
 
 class DoctorJobTests(unittest.TestCase):
     def _schedule(self, root: Path) -> Path:

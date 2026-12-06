@@ -1,0 +1,81 @@
+{
+  "schema_version": 2,
+  "source_id": "dod-forms-dd0001-0499",
+  "scanned_at": "2026-12-02T15:13:28Z",
+  "documents": {
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/forms/dd/dd0254.pdf": {
+      "inferred_filename": "dd0254.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 20 Feb 2026 18:06:00 GMT",
+      "content_length": "63373",
+      "listing_key": "DD 254",
+      "listing_fingerprint": "c2165e76e4caf58f04c363c586721186"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/forms/dd/dd0441.pdf": {
+      "inferred_filename": "dd0441.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 17 Nov 2025 19:36:53 GMT",
+      "content_length": "58996",
+      "listing_key": "DD 441",
+      "listing_fingerprint": "b3e06d3972af59e86e5d89d9f86085e2"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/forms/dd/dd0441-1.pdf": {
+      "inferred_filename": "dd0441-1.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 17 Nov 2025 19:36:55 GMT",
+      "content_length": "48862",
+      "listing_key": "DD 441-1",
+      "listing_fingerprint": "60c86f69a3586c801b44a3cd8586806b"
+    }
+  },
+  "document_urls": [
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/forms/dd/dd0254.pdf",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/forms/dd/dd0441-1.pdf",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/forms/dd/dd0441.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.esd.whs.mil/Directives/forms/dd0001_0499/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.esd.whs.mil/Directives/forms/dd0001_0499/",
+      "redirect_chain": [],
+      "sha256": "cdd93c90a4e2d9cb3cfcbce47bfc1e8145f0c8f87101e9dd57498418d4b9b0f9"
+    },
+    {
+      "url": "https://www.esd.whs.mil/Directives/forms/dd0001_0499/DD254/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "44553",
+      "final_url": "https://www.esd.whs.mil/Directives/forms/dd0001_0499/DD254/",
+      "redirect_chain": [],
+      "sha256": "9d4b8cce9c1e1daae19a216d0196ea8ac729ac1a1a4526fba618fd8d8173680c"
+    },
+    {
+      "url": "https://www.esd.whs.mil/Directives/forms/dd0001_0499/DD441/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "43645",
+      "final_url": "https://www.esd.whs.mil/Directives/forms/dd0001_0499/DD441/",
+      "redirect_chain": [],
+      "sha256": "173be7641fa503c9c1998eebb045d07ac4ff2362713d083ce5375c7106b36eef"
+    },
+    {
+      "url": "https://www.esd.whs.mil/Directives/forms/dd0001_0499/DD441-1/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "43651",
+      "final_url": "https://www.esd.whs.mil/Directives/forms/dd0001_0499/DD441-1/",
+      "redirect_chain": [],
+      "sha256": "864567bc71d8d55a4be2cdfc25a4df3ae3775ea90608b7bcc97a7c9e1e62c6c0"
+    }
+  ]
+}

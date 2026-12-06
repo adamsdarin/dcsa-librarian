@@ -9,7 +9,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfoNotFoundError
 
 from .audit import audit_library
-from .discovery import discover, import_browser_capture, preflight, render_preflight_text
+from .discovery import capture_listing, discover, import_browser_capture, preflight, render_preflight_text
 from .runner import run_scheduled_job
 from .schedule import RUNNERS, load_schedule, render
 
@@ -47,6 +47,8 @@ def build_parser() -> argparse.ArgumentParser:
     scan.add_argument("--quarantine-dir", type=Path, default=PROJECT_ROOT / "quarantine")
     scan.add_argument("--source", action="append", dest="sources")
     scan.add_argument("--download", action="store_true", help="Download missing candidates into quarantine; never publishes")
+    scan.add_argument("--download-match", help="With --download, fetch only documents whose URL, link text or filename contains this; the rest are still reported")
+    scan.add_argument("--backfill", action="store_true", help="Also offer documents a watch_from_baseline source listed before it was first scanned (a deliberate catch-up run)")
     scan.add_argument(
         "--verify-known",
         action=argparse.BooleanOptionalAction,
@@ -59,6 +61,11 @@ def build_parser() -> argparse.ArgumentParser:
     check.add_argument("--registry", type=Path, default=PROJECT_ROOT / "config" / "source_registry.json")
     check.add_argument("--match", help="Only list documents whose URL, link text or filename contains this")
     check.add_argument("--json", action="store_true", help="Emit the raw result instead of the readable report")
+
+    listing = commands.add_parser("capture-listing", help="Save one source's listing page in the browser-capture format, by direct request")
+    listing.add_argument("--source", required=True, help="Source id from config/source_registry.json")
+    listing.add_argument("--output", type=Path, required=True, help="Where to write the capture (JSON)")
+    listing.add_argument("--registry", type=Path, default=PROJECT_ROOT / "config" / "source_registry.json")
 
     commands.add_parser("selftest", help="Run the project's own tests to confirm this install works")
 
@@ -93,6 +100,16 @@ def build_parser() -> argparse.ArgumentParser:
     browser_import.add_argument("--capture", type=Path, required=True)
     browser_import.add_argument("--registry", type=Path, default=PROJECT_ROOT / "config" / "source_registry.json")
     browser_import.add_argument("--state-dir", type=Path, default=PROJECT_ROOT / "state")
+
+    exclude = commands.add_parser("exclude", help="Record a reviewed decision to keep a document out of the corpus; optionally remove its quarantined copy")
+    exclude.add_argument("--url", required=True, help="The document's official address, as discovery reported it")
+    exclude.add_argument("--reason", required=True, help="Why it is out of scope, in words a later reader can check")
+    exclude.add_argument("--decided-by", required=True, help="Who decided: the agent or person")
+    exclude.add_argument("--title")
+    exclude.add_argument("--source", dest="source_id", help="Source id from config/source_registry.json")
+    exclude.add_argument("--quarantined", type=Path, help="The quarantined copy to remove; its .intake.json must name the same URL")
+    exclude.add_argument("--exclusions", type=Path, default=PROJECT_ROOT / "config" / "catalog_exclusions.json")
+    exclude.add_argument("--quarantine-dir", type=Path, default=PROJECT_ROOT / "quarantine")
 
     doha = commands.add_parser("doha-provenance", help="Record official DOHA source URLs for library decisions from captured listing pages, and list listed decisions the library lacks")
     doha.add_argument("--library", type=Path, required=True)
@@ -160,6 +177,8 @@ def _run(argv: list[str] | None = None) -> int:
             download=args.download,
             verify_known=args.verify_known,
             exclusions_path=args.exclusions.resolve() if args.exclusions else None,
+            download_match=args.download_match,
+            backfill=args.backfill,
         )
         print(json.dumps(report, indent=2))
         return 1 if any(source["status"] == "error" for source in report["sources"]) else 0
@@ -171,6 +190,18 @@ def _run(argv: list[str] | None = None) -> int:
             return 64
         print(json.dumps(result, indent=2) if args.json else render_preflight_text(result), end="" if not args.json else "\n")
         return 0 if result.get("reachable") else 1
+    if args.command == "capture-listing":
+        try:
+            result = capture_listing(args.registry.resolve(), args.source, args.output.resolve())
+        except KeyError as exc:
+            print(exc.args[0], file=sys.stderr)
+            return 64
+        except Exception as exc:
+            # Unreachable is not "nothing listed": say so and write no file.
+            print(f"capture-listing failed: {type(exc).__name__}: {exc}", file=sys.stderr)
+            return 1
+        print(json.dumps(result, indent=2))
+        return 0
     if args.command == "selftest":
         import unittest
 
@@ -206,6 +237,17 @@ def _run(argv: list[str] | None = None) -> int:
             state_dir=args.state_dir.resolve(),
         )
         print(json.dumps(report, indent=2))
+        return 0
+    if args.command == "exclude":
+        from .exclusions import record_exclusion
+        try:
+            result = record_exclusion(args.exclusions.resolve(), args.url, args.reason, args.decided_by, title=args.title,
+                                      source_id=args.source_id, quarantined=args.quarantined,
+                                      quarantine_dir=args.quarantine_dir.resolve())
+        except ValueError as exc:
+            print(f"exclude refused, nothing changed: {exc}", file=sys.stderr)
+            return 2
+        print(json.dumps(result, indent=2))
         return 0
     if args.command == "doha-acquire":
         from .discovery import make_run_dir

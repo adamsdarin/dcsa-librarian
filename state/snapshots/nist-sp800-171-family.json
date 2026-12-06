@@ -1,0 +1,195 @@
+{
+  "schema_version": 2,
+  "source_id": "nist-sp800-171-family",
+  "scanned_at": "2026-12-04T20:09:49Z",
+  "documents": {
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r3.pdf": {
+      "inferred_filename": "NIST.SP.800-171r3.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://csrc.nist.gov/files/projects/protecting-controlled-unclassified-information/documents/FAQ/FAQ-SP800-171R3-171AR3.pdf": {
+      "inferred_filename": "FAQ-SP800-171R3-171AR3.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r2.pdf": {
+      "inferred_filename": "NIST.SP.800-171r2.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171Ar3.pdf": {
+      "inferred_filename": "NIST.SP.800-171Ar3.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-172Ar3.pdf": {
+      "inferred_filename": "NIST.SP.800-172Ar3.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-172r3.pdf": {
+      "inferred_filename": "NIST.SP.800-172r3.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://csrc.nist.gov/csrc/media/Publications/sp/800-171/rev-3/draft/documents/call-for-comments-CUI-series-analysis.pdf": {
+      "inferred_filename": "call-for-comments-CUI-series-analysis.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://csrc.nist.gov/files/pubs/sp/800/171/r3/ipd/docs/call-for-comments-cui-series-analysis.pdf": {
+      "inferred_filename": "call-for-comments-cui-series-analysis.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://csrc.nist.gov/csrc/media/Publications/sp/800-171/rev-3/draft/documents/sp800-171r3-ipd-faq.pdf": {
+      "inferred_filename": "sp800-171r3-ipd-faq.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r3.ipd.pdf": {
+      "inferred_filename": "NIST.SP.800-171r3.ipd.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://csrc.nist.gov/files/pubs/sp/800/171/r3/ipd/docs/sp800-171r3-ipd-faq.pdf": {
+      "inferred_filename": "sp800-171r3-ipd-faq.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://csrc.nist.gov/files/pubs/sp/800/171/r3/fpd/docs/sp800-171r3-fpd-faq.pdf": {
+      "inferred_filename": "sp800-171r3-fpd-faq.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r3.fpd.pdf": {
+      "inferred_filename": "NIST.SP.800-171r3.fpd.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    }
+  },
+  "document_urls": [
+    "https://csrc.nist.gov/csrc/media/Publications/sp/800-171/rev-3/draft/documents/call-for-comments-CUI-series-analysis.pdf",
+    "https://csrc.nist.gov/csrc/media/Publications/sp/800-171/rev-3/draft/documents/sp800-171r3-ipd-faq.pdf",
+    "https://csrc.nist.gov/files/projects/protecting-controlled-unclassified-information/documents/FAQ/FAQ-SP800-171R3-171AR3.pdf",
+    "https://csrc.nist.gov/files/pubs/sp/800/171/r3/fpd/docs/sp800-171r3-fpd-faq.pdf",
+    "https://csrc.nist.gov/files/pubs/sp/800/171/r3/ipd/docs/call-for-comments-cui-series-analysis.pdf",
+    "https://csrc.nist.gov/files/pubs/sp/800/171/r3/ipd/docs/sp800-171r3-ipd-faq.pdf",
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171Ar3.pdf",
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r2.pdf",
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r3.fpd.pdf",
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r3.ipd.pdf",
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r3.pdf",
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-172Ar3.pdf",
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-172r3.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/171/r3/final",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://csrc.nist.gov/pubs/sp/800/171/r3/final",
+      "redirect_chain": [],
+      "sha256": "f522cdb0d5cec52e730801d48ed8d593f0e78c2ed9e1cd99174a445801fcfb0e"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final",
+      "redirect_chain": [],
+      "sha256": "6117f523173b70e711a1ee9717c157b5956f3b39670b99f7fdd517a5e09cc9d2"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/171/a/r3/final",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://csrc.nist.gov/pubs/sp/800/171/a/r3/final",
+      "redirect_chain": [],
+      "sha256": "26fc4cd295982ae1de4a8b73c6ba5dd264a7404d905cbe6ecd333d7c8ac4232a"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/172/a/r3/final",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://csrc.nist.gov/pubs/sp/800/172/a/r3/final",
+      "redirect_chain": [],
+      "sha256": "9c6d01fd41bd95838a967b4f0ce9e4cfbe724dd2d66d2dba4679fa1d5f0b54ef"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/172/r3/final",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://csrc.nist.gov/pubs/sp/800/172/r3/final",
+      "redirect_chain": [],
+      "sha256": "eb4e92530fe9e78d901bb6237d5d7e7ad57c33bd8b17d972d28eed5bde50e1a5"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/171/r3/iprd",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://csrc.nist.gov/pubs/sp/800/171/r3/iprd",
+      "redirect_chain": [],
+      "sha256": "033f644ac5363490b4b9fdbb73e2e30b40d7ea397e2fb7e7d73997f37e29b982"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/171/r3/ipd",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://csrc.nist.gov/pubs/sp/800/171/r3/ipd",
+      "redirect_chain": [],
+      "sha256": "ea6622a1e7df0d75093bd9f3989fe6f3a6f25f3e6ddcb11783cab6b4c97560d4"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/171/r3/fpd",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://csrc.nist.gov/pubs/sp/800/171/r3/fpd",
+      "redirect_chain": [],
+      "sha256": "6bac105beb84f871d132f2e892c4c6c0f3c762c336b53735b06ce4d7f6207346"
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "schema_version": 2,
+  "source_id": "dod-issuances-dodd",
+  "scanned_at": "2026-12-02T12:18:55Z",
+  "documents": {
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/510542p.PDF?ver=RVj5LUDEAHphL6TCVasuZA%3d%3d": {
+      "inferred_filename": "510542p.PDF",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 21 Apr 2026 18:19:03 GMT",
+      "content_length": "403830",
+      "listing_key": "D 5105.42",
+      "listing_fingerprint": "dba886ee27cbc15f9f6874df81ceb4ca"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/511121p.pdf": {
+      "inferred_filename": "511121p.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 14 Jul 2020 19:20:25 GMT",
+      "content_length": "99063",
+      "listing_key": "D 5111.21",
+      "listing_fingerprint": "f058cebf9b291aa1783dbaba514a9702"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/514301p.pdf?ver=2019-07-01-092756-170": {
+      "inferred_filename": "514301p.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 06 Apr 2020 16:28:40 GMT",
+      "content_length": "308326",
+      "listing_key": "D 5143.01",
+      "listing_fingerprint": "414c99d1539b6696cb633166f53c139e"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520027p.pdf": {
+      "inferred_filename": "520027p.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 18 Apr 2017 16:15:33 GMT",
+      "content_length": "29963",
+      "listing_key": "D 5200.27",
+      "listing_fingerprint": "391af729b6a71a38c75ec9ff989073f2"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520031e.pdf?ver=sJ2m2YNy2f0aUf6fnZymvg%3d%3d": {
+      "inferred_filename": "520031e.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 21 Sep 2020 19:48:54 GMT",
+      "content_length": "151344",
+      "listing_key": "D 5200.31",
+      "listing_fingerprint": "5749f32e3cda867f56454eb7f6d4879c"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520037p.PDF?ver=6bUKd1-XwoCriO_O6ADQ7A%3d%3d": {
+      "inferred_filename": "520037p.PDF",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 24 Jan 2025 15:19:59 GMT",
+      "content_length": "376323",
+      "listing_key": "D 5200.37",
+      "listing_fingerprint": "69e88284d1f4900cf65a1cca361740b6"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520041E.pdf": {
+      "inferred_filename": "520041E.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 18 Apr 2017 16:15:33 GMT",
+      "content_length": "128117",
+      "listing_key": "D 5200.41",
+      "listing_fingerprint": "bd8c601fc62d7b9119a13d8f2fad09f0"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520043e.pdf?ver=2020-07-14-152741-107": {
+      "inferred_filename": "520043e.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 14 Jul 2020 19:27:41 GMT",
+      "content_length": "146617",
+      "listing_key": "D 5200.43",
+      "listing_fingerprint": "8c8906cb35483d66f686fa81abc65174"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520047E.PDF?ver=dn6WWtr6ADd_PmzB4dM9hw%3d%3d": {
+      "inferred_filename": "520047E.PDF",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 22 Dec 2020 18:09:46 GMT",
+      "content_length": "402684",
+      "listing_key": "D 5200.47",
+      "listing_fingerprint": "fdd443c7a1d828cb35c119f81f631a43"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520502e.pdf?ver=2020-08-20-150856-547": {
+      "inferred_filename": "520502e.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 20 Aug 2020 19:08:56 GMT",
+      "content_length": "154687",
+      "listing_key": "D 5205.02",
+      "listing_fingerprint": "275c322936dd2c14b91b73ec5ffb38e6"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520507p.PDF?ver=fw5iN8u0ltbxN6gZNM81Ew%3d%3d": {
+      "inferred_filename": "520507p.PDF",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 12 Sep 2024 10:03:18 GMT",
+      "content_length": "1149812",
+      "listing_key": "D 5205.07",
+      "listing_fingerprint": "d30139e064edd8c2cdb82ab13605a251"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520512p.PDF?ver=eIoMDt4v2cEwfnH9lcvDgQ%3d%3d": {
+      "inferred_filename": "520512p.PDF",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 27 Nov 2024 14:24:27 GMT",
+      "content_length": "309836",
+      "listing_key": "D 5205.12",
+      "listing_fingerprint": "370f5d47c09c8442f88501f5b1f4b513"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520514p.pdf?ver=2019-02-05-084012-033": {
+      "inferred_filename": "520514p.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 05 Feb 2019 13:40:12 GMT",
+      "content_length": "132526",
+      "listing_key": "D 5205.14",
+      "listing_fingerprint": "8ebaf66fb7a455a719ff2c28b15e09d3"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520515e.pdf?ver=2019-04-11-094414-557": {
+      "inferred_filename": "520515e.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 11 Apr 2019 13:44:14 GMT",
+      "content_length": "142293",
+      "listing_key": "D 5205.15",
+      "listing_fingerprint": "ef1f0ceec6dcba12450c0d029f4d3267"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/S-520561_placeholder.pdf?ver=0yFi2YtMrCaav8p0VyLkxw%3d%3d": {
+      "inferred_filename": "S-520561_placeholder.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 26 Jan 2024 14:22:13 GMT",
+      "content_length": "83322",
+      "listing_key": "D 5205.61",
+      "listing_fingerprint": "f8e9a969692fd374d7116f768ab0f3dc"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520575p.pdf?ver=2019-02-13-092230-440": {
+      "inferred_filename": "520575p.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 13 Feb 2019 14:22:30 GMT",
+      "content_length": "118834",
+      "listing_key": "D 5205.75",
+      "listing_fingerprint": "a52c6cbeb63922fdfe90c25c1cfad7b2"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520582p.pdf?ver=2019-02-04-144847-587": {
+      "inferred_filename": "520582p.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 04 Feb 2019 19:48:47 GMT",
+      "content_length": "145793",
+      "listing_key": "D 5205.82",
+      "listing_fingerprint": "ae093d25119cccac45100f7990ff7862"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/S-521036_placeholder.pdf?ver=vx3j8Y1SvT3XS_AZ6tk9CA%3d%3d": {
+      "inferred_filename": "S-521036_placeholder.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 26 Jan 2024 14:21:39 GMT",
+      "content_length": "92329",
+      "listing_key": "D 5210.36",
+      "listing_fingerprint": "a33111002d9dca55ed6ffc47e4599e13"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/521041_UCNI_placeholder.pdf?ver=bhMlzcmchd8_p40GU0cXuQ%3d%3d": {
+      "inferred_filename": "521041_UCNI_placeholder.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 05 Oct 2023 15:43:30 GMT",
+      "content_length": "96403",
+      "listing_key": "D 5210.41",
+      "listing_fingerprint": "671b10b7b770b152d6858ce1d8495264"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/521048p.PDF?ver=h6f2iPfDChZ0m31mrtbr_A%3d%3d": {
+      "inferred_filename": "521048p.PDF",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 01 Oct 2020 11:23:00 GMT",
+      "content_length": "88901",
+      "listing_key": "D 5210.48",
+      "listing_fingerprint": "48f1357df464c0b7da09b49875512a82"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/521050p.pdf?ver=2020-09-18-151610-770": {
+      "inferred_filename": "521050p.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 18 Sep 2020 19:16:10 GMT",
+      "content_length": "73290",
+      "listing_key": "D 5210.50",
+      "listing_fingerprint": "9d2bc49689b16fba7a9780af7a0a3bb5"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/521055p.pdf": {
+      "inferred_filename": "521055p.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 18 Apr 2017 16:15:33 GMT",
+      "content_length": "21953",
+      "listing_key": "D 5210.55",
+      "listing_fingerprint": "fe2e5df7f213f4a0b4285ce287cb5584"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/521056p.PDF?ver=PIvIb3eht0obgolnD0UCEw%3d%3d": {
+      "inferred_filename": "521056p.PDF",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 06 Nov 2020 14:42:29 GMT",
+      "content_length": "280252",
+      "listing_key": "D 5210.56",
+      "listing_fingerprint": "86ae8b35ab46dd94017adce02748b3c9"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/S-521081_placeholder.pdf?ver=qAB_BovxfiNcC2d7FeVIjw%3d%3d": {
+      "inferred_filename": "S-521081_placeholder.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 12 Jun 2023 13:39:03 GMT",
+      "content_length": "165365",
+      "listing_key": "D 5210.81",
+      "listing_fingerprint": "8d17b9c5e40e554e678734ab43901edc"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/S-521093_placeholder.pdf?ver=xbAc-aCA96egdxZKhAAP6Q%3d%3d": {
+      "inferred_filename": "S-521093_placeholder.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 12 Jun 2023 13:39:04 GMT",
+      "content_length": "242502",
+      "listing_key": "D 5210.93",
+      "listing_fingerprint": "b97fd60c99eb5017e1b1cb121fcfc052"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/522006p.pdf?ver=2019-04-03-105534-323": {
+      "inferred_filename": "522006p.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 03 Apr 2019 14:55:34 GMT",
+      "content_length": "206693",
+      "listing_key": "DODD 5220.6",
+      "listing_fingerprint": "d40365b5ec6bd62d2d58381954b4e675"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/523020p.pdf": {
+      "inferred_filename": "523020p.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 18 Apr 2017 16:15:34 GMT",
+      "content_length": "584292",
+      "listing_key": "D 5230.20",
+      "listing_fingerprint": "bcdae1028889eab9445fa747a6943744"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/523025p.pdf?ver=2019-02-25-133644-407": {
+      "inferred_filename": "523025p.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 25 Feb 2019 18:36:44 GMT",
+      "content_length": "85367",
+      "listing_key": "D 5230.25",
+      "listing_fingerprint": "36336f26a8365161da41f498979ce6f7"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/524001p.PDF?ver=UpTwJ66AyyBgvy7wFyTGbA%3d%3d": {
+      "inferred_filename": "524001p.PDF",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 27 Sep 2024 14:58:46 GMT",
+      "content_length": "391001",
+      "listing_key": "D 5240.01",
+      "listing_fingerprint": "d302640ef2e3f9678ebee3c563f00570"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/524002p.PDF?ver=1WLY14wgDFAEi-tpq8yoHA%3d%3d": {
+      "inferred_filename": "524002p.PDF",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 07 Mar 2025 13:05:41 GMT",
+      "content_length": "196998",
+      "listing_key": "D 5240.02",
+      "listing_fingerprint": "0cd65e4e498c7dd4d087540524bc30a9"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/524006e.pdf?ver=2020-08-31-154340-217": {
+      "inferred_filename": "524006e.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 31 Aug 2020 19:43:40 GMT",
+      "content_length": "163114",
+      "listing_key": "D 5240.06",
+      "listing_fingerprint": "74fcf8b289ae8b6c78d7910c1031ca4b"
+    }
+  },
+  "document_urls": [
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/510542p.PDF?ver=RVj5LUDEAHphL6TCVasuZA%3d%3d",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/511121p.pdf",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/514301p.pdf?ver=2019-07-01-092756-170",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520027p.pdf",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520031e.pdf?ver=sJ2m2YNy2f0aUf6fnZymvg%3d%3d",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520037p.PDF?ver=6bUKd1-XwoCriO_O6ADQ7A%3d%3d",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520041E.pdf",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520043e.pdf?ver=2020-07-14-152741-107",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520047E.PDF?ver=dn6WWtr6ADd_PmzB4dM9hw%3d%3d",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520502e.pdf?ver=2020-08-20-150856-547",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520507p.PDF?ver=fw5iN8u0ltbxN6gZNM81Ew%3d%3d",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520512p.PDF?ver=eIoMDt4v2cEwfnH9lcvDgQ%3d%3d",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520514p.pdf?ver=2019-02-05-084012-033",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520515e.pdf?ver=2019-04-11-094414-557",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520575p.pdf?ver=2019-02-13-092230-440",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/520582p.pdf?ver=2019-02-04-144847-587",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/521041_UCNI_placeholder.pdf?ver=bhMlzcmchd8_p40GU0cXuQ%3d%3d",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/521048p.PDF?ver=h6f2iPfDChZ0m31mrtbr_A%3d%3d",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/521050p.pdf?ver=2020-09-18-151610-770",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/521055p.pdf",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/521056p.PDF?ver=PIvIb3eht0obgolnD0UCEw%3d%3d",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/522006p.pdf?ver=2019-04-03-105534-323",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/523020p.pdf",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/523025p.pdf?ver=2019-02-25-133644-407",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/524001p.PDF?ver=UpTwJ66AyyBgvy7wFyTGbA%3d%3d",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/524002p.PDF?ver=1WLY14wgDFAEi-tpq8yoHA%3d%3d",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/524006e.pdf?ver=2020-08-31-154340-217",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/S-520561_placeholder.pdf?ver=0yFi2YtMrCaav8p0VyLkxw%3d%3d",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/S-521036_placeholder.pdf?ver=vx3j8Y1SvT3XS_AZ6tk9CA%3d%3d",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/S-521081_placeholder.pdf?ver=qAB_BovxfiNcC2d7FeVIjw%3d%3d",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/S-521093_placeholder.pdf?ver=xbAc-aCA96egdxZKhAAP6Q%3d%3d"
+  ],
+  "pages": [
+    {
+      "url": "https://www.esd.whs.mil/Directives/issuances/dodd/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.esd.whs.mil/Directives/issuances/dodd/",
+      "redirect_chain": [],
+      "sha256": "0fa026329c3d61bd0376bf5853f676e3b73ba8cdbc201f98e27ad9ae7fc480f9"
+    }
+  ]
+}

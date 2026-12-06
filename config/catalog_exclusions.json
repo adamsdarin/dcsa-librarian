@@ -7,6 +7,20 @@
       "reason": "Agency strategy document, not FSO practice material. Reached from the FCL section only because document links are collected from anywhere on an allowed domain, not just under the source's crawl_path_prefix. Kept as catalog metadata under the same rule that keeps course launchers and third-party links out of the corpus.",
       "decided_at": "2026-09-13",
       "decided_by": "library owner"
+    },
+    {
+      "url": "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/FINs/FY09/fin-9-06.pdf",
+      "reason": "Dead link on DCSA's Background Investigations pages: HTTP 404 on 2026-12-02",
+      "decided_at": "2026-12-02",
+      "decided_by": "owner, in chat 2026-12-02",
+      "source_id": "dcsa-personnel-vetting"
+    },
+    {
+      "url": "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-threat-implem-guide-critical-man-job-aid.pdf",
+      "reason": "Dead link, not a scope decision: CDSE's Insider Threat Job Aids page links this job aid, but the address returned HTTP 404 on 2026-12-04 while the page's other 53 job aids answered. The library already holds the file by name with no address on record, so every scan tries to fetch it and fails the whole source. Recorded here only to stop that; remove this entry when CDSE fixes the link (a fix under a new address is reported as new on its own).",
+      "decided_at": "2026-12-04",
+      "decided_by": "Claude (Policy Watch R39 setup)",
+      "source_id": "cdse-job-aids-insider-threat"
     }
   ]
 }

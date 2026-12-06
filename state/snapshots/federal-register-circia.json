@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "source_id": "federal-register-circia",
+  "scanned_at": "2026-12-04T20:03:49Z",
+  "documents": {
+    "https://www.govinfo.gov/content/pkg/FR-2026-05-26/pdf/2026-10417.pdf": {
+      "inferred_filename": "2026-10417.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null,
+      "listing_key": "FR 2026-10417",
+      "listing_fingerprint": "52de4ba509822e4f2a905408713dc633"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2026-02-13/pdf/2026-02948.pdf": {
+      "inferred_filename": "2026-02948.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null,
+      "listing_key": "FR 2026-02948",
+      "listing_fingerprint": "ede39163bee8a20d8b93ebcbe1ff2e58"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2024-06-03/pdf/2024-12084.pdf": {
+      "inferred_filename": "2024-12084.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null,
+      "listing_key": "FR 2024-12084",
+      "listing_fingerprint": "d7553c74cafc83fee5368aac792ea31d"
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2024-04-04/pdf/2024-06526.pdf": {
+      "inferred_filename": "2024-06526.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null,
+      "listing_key": "FR 2024-06526",
+      "listing_fingerprint": "4ce3466016cfb81df01ae1815237a00d"
+    }
+  },
+  "document_urls": [
+    "https://www.govinfo.gov/content/pkg/FR-2024-04-04/pdf/2024-06526.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2024-06-03/pdf/2024-12084.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2026-02-13/pdf/2026-02948.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2026-05-26/pdf/2026-10417.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=6&conditions%5Bcfr%5D%5Bpart%5D=226&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE",
+      "content_type": "application/json",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "6990",
+      "final_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bcfr%5D%5Btitle%5D=6&conditions%5Bcfr%5D%5Bpart%5D=226&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE",
+      "redirect_chain": [],
+      "sha256": "2b5c04dc0d3c62987015a1442b9d2797b3cc598b5008183f1bf82aeb8fc2977b"
+    }
+  ]
+}

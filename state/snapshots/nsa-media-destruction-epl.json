@@ -1,0 +1,93 @@
+{
+  "schema_version": 2,
+  "source_id": "nsa-media-destruction-epl",
+  "scanned_at": "2026-12-04T20:09:49Z",
+  "documents": {
+    "https://media.defense.gov/2026/Mar/10/2003897016/-1/-1/0/PM%209-12%2020260219.PDF": {
+      "inferred_filename": "PM 9-12 20260219.PDF",
+      "sha256": null,
+      "etag": "0x8DE7EB84E277619",
+      "last_modified": "Tue, 10 Mar 2026 15:18:38 GMT",
+      "content_length": "352572"
+    },
+    "https://www.nsa.gov/Portals/75/documents/resources/everyone/media-destruction/September%202026%20Quarterly%20Updates/NSAEPLHardDiskDriveSanitizationDevicesAndDeformersOctober2026.pdf?ver=QpA5jrSsLvUNEXJtzPaHwg%3d%3d": {
+      "inferred_filename": "NSAEPLHardDiskDriveSanitizationDevicesAndDeformersOctober2026.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Sun, 20 Sep 2026 03:04:59 GMT",
+      "content_length": "723557"
+    },
+    "https://www.nsa.gov/Portals/75/documents/resources/everyone/media-destruction/September%202026%20Quarterly%20Updates/NSAEPLMagneticDegaussersOctober2026.pdf?ver=BxFT9y-PVQ9RulyA_Zwtmg%3d%3d": {
+      "inferred_filename": "NSAEPLMagneticDegaussersOctober2026.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Sun, 20 Sep 2026 03:04:59 GMT",
+      "content_length": "628608"
+    },
+    "https://www.nsa.gov/Portals/75/documents/resources/everyone/media-destruction/September%202026%20Quarterly%20Updates/NSAEPLOpticalSanitizationDevicesOctober2026.pdf?ver=jW-J-a1FGR3o3Ky5pGm84Q%3d%3d": {
+      "inferred_filename": "NSAEPLOpticalSanitizationDevicesOctober2026.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Sun, 20 Sep 2026 03:04:59 GMT",
+      "content_length": "753743"
+    },
+    "https://www.nsa.gov/Portals/75/documents/resources/everyone/media-destruction/September%202026%20Quarterly%20Updates/NSAEPLPaperDisintegratorsOctober2026.pdf?ver=r3PBuzRaOA2ZvirfdEtIug%3d%3d": {
+      "inferred_filename": "NSAEPLPaperDisintegratorsOctober2026.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Sun, 20 Sep 2026 03:04:59 GMT",
+      "content_length": "389547"
+    },
+    "https://www.nsa.gov/Portals/75/documents/resources/everyone/media-destruction/September%202026%20Quarterly%20Updates/NSAEPLPaperShreddersOctober2026.pdf?ver=mKExOU9pEnDz6pkBjICcWA%3d%3d": {
+      "inferred_filename": "NSAEPLPaperShreddersOctober2026.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Sun, 20 Sep 2026 03:05:00 GMT",
+      "content_length": "800181"
+    },
+    "https://www.nsa.gov/Portals/75/documents/resources/everyone/media-destruction/September%202026%20Quarterly%20Updates/NSAEPLPunchedTapeDisintegratorsOctober2026.pdf?ver=XtiuRqQdCrHCT3pdOKzSuA%3d%3d": {
+      "inferred_filename": "NSAEPLPunchedTapeDisintegratorsOctober2026.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Sun, 20 Sep 2026 03:05:01 GMT",
+      "content_length": "648602"
+    },
+    "https://www.nsa.gov/Portals/75/documents/resources/everyone/media-destruction/September%202026%20Quarterly%20Updates/NSAEPLSolidStateSanitizationDevicesOctober2026.pdf?ver=caMoSsiAjH7BTqLhIAqtRQ%3d%3d": {
+      "inferred_filename": "NSAEPLSolidStateSanitizationDevicesOctober2026.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Sun, 20 Sep 2026 03:05:02 GMT",
+      "content_length": "730234"
+    },
+    "https://www.nsa.gov/Portals/75/documents/resources/everyone/media-destruction/September%202026%20Quarterly%20Updates/NSAEPLExpiredProductsListOctober2026.pdf?ver=QpA5jrSsLvUNEXJtzPaHwg%3d%3d": {
+      "inferred_filename": "NSAEPLExpiredProductsListOctober2026.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Sun, 20 Sep 2026 03:04:59 GMT",
+      "content_length": "866808"
+    }
+  },
+  "document_urls": [
+    "https://media.defense.gov/2026/Mar/10/2003897016/-1/-1/0/PM%209-12%2020260219.PDF",
+    "https://www.nsa.gov/Portals/75/documents/resources/everyone/media-destruction/September%202026%20Quarterly%20Updates/NSAEPLExpiredProductsListOctober2026.pdf?ver=QpA5jrSsLvUNEXJtzPaHwg%3d%3d",
+    "https://www.nsa.gov/Portals/75/documents/resources/everyone/media-destruction/September%202026%20Quarterly%20Updates/NSAEPLHardDiskDriveSanitizationDevicesAndDeformersOctober2026.pdf?ver=QpA5jrSsLvUNEXJtzPaHwg%3d%3d",
+    "https://www.nsa.gov/Portals/75/documents/resources/everyone/media-destruction/September%202026%20Quarterly%20Updates/NSAEPLMagneticDegaussersOctober2026.pdf?ver=BxFT9y-PVQ9RulyA_Zwtmg%3d%3d",
+    "https://www.nsa.gov/Portals/75/documents/resources/everyone/media-destruction/September%202026%20Quarterly%20Updates/NSAEPLOpticalSanitizationDevicesOctober2026.pdf?ver=jW-J-a1FGR3o3Ky5pGm84Q%3d%3d",
+    "https://www.nsa.gov/Portals/75/documents/resources/everyone/media-destruction/September%202026%20Quarterly%20Updates/NSAEPLPaperDisintegratorsOctober2026.pdf?ver=r3PBuzRaOA2ZvirfdEtIug%3d%3d",
+    "https://www.nsa.gov/Portals/75/documents/resources/everyone/media-destruction/September%202026%20Quarterly%20Updates/NSAEPLPaperShreddersOctober2026.pdf?ver=mKExOU9pEnDz6pkBjICcWA%3d%3d",
+    "https://www.nsa.gov/Portals/75/documents/resources/everyone/media-destruction/September%202026%20Quarterly%20Updates/NSAEPLPunchedTapeDisintegratorsOctober2026.pdf?ver=XtiuRqQdCrHCT3pdOKzSuA%3d%3d",
+    "https://www.nsa.gov/Portals/75/documents/resources/everyone/media-destruction/September%202026%20Quarterly%20Updates/NSAEPLSolidStateSanitizationDevicesOctober2026.pdf?ver=caMoSsiAjH7BTqLhIAqtRQ%3d%3d"
+  ],
+  "pages": [
+    {
+      "url": "https://www.nsa.gov/Resources/Media-Destruction-Guidance/NSA-Evaluated-Products-Lists-EPLs/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.nsa.gov/Resources/Media-Destruction-Guidance/NSA-Evaluated-Products-Lists-EPLs/",
+      "redirect_chain": [],
+      "sha256": "d57410673289deac50f64f95a952289b72dca28f3c77f0013087786426c26eeb"
+    }
+  ]
+}
