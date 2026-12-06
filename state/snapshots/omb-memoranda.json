@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "source_id": "omb-memoranda",
+  "scanned_at": "2026-12-04T20:09:49Z",
+  "documents": {
+    "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf": {
+      "inferred_filename": "M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+      "sha256": null,
+      "etag": "\"a6dc57c20e92f7fe\"",
+      "last_modified": "Thu, 25 Jun 2026 12:59:27 GMT",
+      "content_length": "283167"
+    },
+    "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf": {
+      "inferred_filename": "M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+      "sha256": null,
+      "etag": "\"cd2097fb337f7960\"",
+      "last_modified": "Fri, 22 May 2026 21:07:27 GMT",
+      "content_length": "362175"
+    },
+    "https://www.whitehouse.gov/wp-content/uploads/2026/01/M-26-05-Adopting-a-Risk-based-Approach-to-Software-and-Hardware-Security.pdf": {
+      "inferred_filename": "M-26-05-Adopting-a-Risk-based-Approach-to-Software-and-Hardware-Security.pdf",
+      "sha256": null,
+      "etag": "\"7e05b07e1bfdd0fa\"",
+      "last_modified": "Fri, 23 Jan 2026 21:52:06 GMT",
+      "content_length": "250392"
+    },
+    "https://www.whitehouse.gov/wp-content/uploads/2025/11/M-26-02-Ensuring-Government-Use-of-Secure-Unmanned-Aircraft-Systems-and-Supporting-United-States-Producers.pdf": {
+      "inferred_filename": "M-26-02-Ensuring-Government-Use-of-Secure-Unmanned-Aircraft-Systems-and-Supporting-United-States-Producers.pdf",
+      "sha256": null,
+      "etag": "\"6d7fbdcadfb0cfbc\"",
+      "last_modified": "Fri, 21 Nov 2025 21:58:58 GMT",
+      "content_length": "376605"
+    },
+    "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-26-Overhauling-the-Federal-Acquisition-Regulation-002.pdf": {
+      "inferred_filename": "M-25-26-Overhauling-the-Federal-Acquisition-Regulation-002.pdf",
+      "sha256": null,
+      "etag": "\"1263e66f9b98c8ab\"",
+      "last_modified": "Wed, 07 May 2025 19:18:07 GMT",
+      "content_length": "725168"
+    }
+  },
+  "document_urls": [
+    "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-26-Overhauling-the-Federal-Acquisition-Regulation-002.pdf",
+    "https://www.whitehouse.gov/wp-content/uploads/2025/11/M-26-02-Ensuring-Government-Use-of-Secure-Unmanned-Aircraft-Systems-and-Supporting-United-States-Producers.pdf",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/01/M-26-05-Adopting-a-Risk-based-Approach-to-Software-and-Hardware-Security.pdf",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.whitehouse.gov/omb/information-resources/guidance/memoranda/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.whitehouse.gov/omb/information-resources/guidance/memoranda/",
+      "redirect_chain": [],
+      "sha256": "87dc5f96eae3974317efd881e486ab8fe4bdc087f28e119d748caace3f2ed51f"
+    }
+  ]
+}

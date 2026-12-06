@@ -1,0 +1,17 @@
+{
+  "schema_version": 2,
+  "source_id": "dodig-reports",
+  "scanned_at": "2026-12-02T11:19:09Z",
+  "scan_mode": "browser",
+  "documents": {},
+  "document_urls": [],
+  "pages": [
+    {
+      "url": "https://www.dodig.mil/reports.html/",
+      "title": "DoW OIG Reports",
+      "captured_at": "2026-12-02T11:22:00Z",
+      "content_fingerprint": "99965b46d1dc728093873d87ffb39e1184bb531882462efe16ca899bd136a9c9",
+      "link_count": 10
+    }
+  ]
+}

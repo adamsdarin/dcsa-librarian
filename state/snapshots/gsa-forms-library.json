@@ -1,0 +1,141 @@
+{
+  "schema_version": 2,
+  "source_id": "gsa-forms-library",
+  "scanned_at": "2026-12-02T15:13:28Z",
+  "documents": {
+    "https://www.gsa.gov/system/files/2024-06/SF312-23.pdf": {
+      "inferred_filename": "SF312-23.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 11 Jun 2024 13:53:04 GMT",
+      "content_length": "709631",
+      "listing_key": "SF 312",
+      "listing_fingerprint": "7fd652c4330f01c97c712a1949129d24"
+    },
+    "https://www.gsa.gov/system/files/2026-07/SF328-26a.pdf": {
+      "inferred_filename": "SF328-26a.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 29 Jul 2026 16:59:50 GMT",
+      "content_length": "57143",
+      "listing_key": "SF 328",
+      "listing_fingerprint": "fa28ad3ec25855f2471b921b1957e926"
+    },
+    "https://www.gsa.gov/reference/forms/security-container-information": {
+      "inferred_filename": "security-container-information",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null,
+      "listing_key": "SF 700",
+      "listing_fingerprint": "5ad1166369c70370ae7d9e42911fce06"
+    },
+    "https://www.gsa.gov/system/files/SF701.pdf": {
+      "inferred_filename": "SF701.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 08 May 2023 15:46:05 GMT",
+      "content_length": "98397",
+      "listing_key": "SF 701",
+      "listing_fingerprint": "25ad20128d93275fa0011f3382dcb555"
+    },
+    "https://www.gsa.gov/system/files/SF702-20_0.pdf": {
+      "inferred_filename": "SF702-20_0.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 08 May 2023 15:46:05 GMT",
+      "content_length": "756476",
+      "listing_key": "SF 702",
+      "listing_fingerprint": "4f7d01d40a3fd6d680ea26398539d6ce"
+    },
+    "https://www.gsa.gov/system/files/2025-05/SF714-22a.pdf": {
+      "inferred_filename": "SF714-22a.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 09 May 2025 15:24:50 GMT",
+      "content_length": "1093351",
+      "listing_key": "SF 714",
+      "listing_fingerprint": "47e807d117055c78a56ffb4faa8c4956"
+    }
+  },
+  "document_urls": [
+    "https://www.gsa.gov/reference/forms/security-container-information",
+    "https://www.gsa.gov/system/files/2024-06/SF312-23.pdf",
+    "https://www.gsa.gov/system/files/2025-05/SF714-22a.pdf",
+    "https://www.gsa.gov/system/files/2026-07/SF328-26a.pdf",
+    "https://www.gsa.gov/system/files/SF701.pdf",
+    "https://www.gsa.gov/system/files/SF702-20_0.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.gsa.gov/forms-library",
+      "content_type": "text/html",
+      "etag": "\"1796224324\"",
+      "last_modified": "Wed, 02 Dec 2026 15:12:04 GMT",
+      "content_length": "1070851",
+      "final_url": "https://www.gsa.gov/forms-library",
+      "redirect_chain": [],
+      "sha256": "002471848de8cef0ba81aaf7a16649b85907359bc9449ad96be47ebfb02d08da"
+    },
+    {
+      "url": "https://www.gsa.gov/reference/forms/classified-information-nondisclosure-agreement-1",
+      "content_type": "text/html",
+      "etag": "\"1796222339\"",
+      "last_modified": "Wed, 02 Dec 2026 14:38:59 GMT",
+      "content_length": "165153",
+      "final_url": "https://www.gsa.gov/reference/forms/classified-information-nondisclosure-agreement-1",
+      "redirect_chain": [],
+      "sha256": "bca726ae89c1bd83887380a82905ee6021344e61ba07f5f902ab00893689e7d3"
+    },
+    {
+      "url": "https://www.gsa.gov/reference/forms/certificate-pertaining-to-foreign-interests",
+      "content_type": "text/html",
+      "etag": "\"1796222341\"",
+      "last_modified": "Wed, 02 Dec 2026 14:39:01 GMT",
+      "content_length": "167269",
+      "final_url": "https://www.gsa.gov/reference/forms/certificate-pertaining-to-foreign-interests",
+      "redirect_chain": [],
+      "sha256": "ec298a478465fb185c4edbca48c85eed020aaf72891952590a195c6077c1c257"
+    },
+    {
+      "url": "https://www.gsa.gov/reference/forms/security-container-information",
+      "content_type": "text/html",
+      "etag": "\"1796222344\"",
+      "last_modified": "Wed, 02 Dec 2026 14:39:04 GMT",
+      "content_length": "166414",
+      "final_url": "https://www.gsa.gov/reference/forms/security-container-information",
+      "redirect_chain": [],
+      "sha256": "867db37cb633a96f8ee55bc171e43d8ab235d23fe17b114ce8e4de29986c4786"
+    },
+    {
+      "url": "https://www.gsa.gov/reference/forms/activity-security-checklist",
+      "content_type": "text/html",
+      "etag": "\"1796222299\"",
+      "last_modified": "Wed, 02 Dec 2026 14:38:19 GMT",
+      "content_length": "165055",
+      "final_url": "https://www.gsa.gov/reference/forms/activity-security-checklist",
+      "redirect_chain": [],
+      "sha256": "71859960da82da202c7a9df3d074dc5f2c9c0dbdffcb17ddcc913caa0b37771c"
+    },
+    {
+      "url": "https://www.gsa.gov/reference/forms/security-container-check-sheet",
+      "content_type": "text/html",
+      "etag": "\"1796222348\"",
+      "last_modified": "Wed, 02 Dec 2026 14:39:08 GMT",
+      "content_length": "165026",
+      "final_url": "https://www.gsa.gov/reference/forms/security-container-check-sheet",
+      "redirect_chain": [],
+      "sha256": "b6b603f5e09df5e88e123b47364dc92d5e0a4226941a6a474297a4369e8d581c"
+    },
+    {
+      "url": "https://www.gsa.gov/reference/forms/financial-disclosure-report",
+      "content_type": "text/html",
+      "etag": "\"1796222350\"",
+      "last_modified": "Wed, 02 Dec 2026 14:39:10 GMT",
+      "content_length": "164988",
+      "final_url": "https://www.gsa.gov/reference/forms/financial-disclosure-report",
+      "redirect_chain": [],
+      "sha256": "834286098a94bf8680d9a014902d25152a77aeea2c5d53d4d9609857bef40abd"
+    }
+  ]
+}

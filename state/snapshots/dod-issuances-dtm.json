@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "source_id": "dod-issuances-dtm",
+  "scanned_at": "2026-12-02T12:18:55Z",
+  "documents": {
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dtm/DTM-24-004.PDF?ver=xjHWilUsiMyXVOt7kR3t_g%3d%3d": {
+      "inferred_filename": "DTM-24-004.PDF",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 04 Aug 2025 16:11:27 GMT",
+      "content_length": "409614",
+      "listing_key": "DTM 24-004",
+      "listing_fingerprint": "a8127e8bcd9e885bf2591d3dd1734e19"
+    }
+  },
+  "document_urls": [
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dtm/DTM-24-004.PDF?ver=xjHWilUsiMyXVOt7kR3t_g%3d%3d"
+  ],
+  "pages": [
+    {
+      "url": "https://www.esd.whs.mil/Directives/issuances/dtm/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.esd.whs.mil/DD/DoD-Issuances/DTM/",
+      "redirect_chain": [
+        "https://www.esd.whs.mil/DD/DoD-Issuances/DTM/"
+      ],
+      "sha256": "b6c8034eb48e00c139cb4e65c13860934a07cde082a516b6146ae08e43568016"
+    }
+  ]
+}

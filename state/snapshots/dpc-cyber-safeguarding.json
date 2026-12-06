@@ -1,0 +1,125 @@
+{
+  "schema_version": 2,
+  "source_id": "dpc-cyber-safeguarding",
+  "scanned_at": "2026-12-04T20:09:49Z",
+  "documents": {
+    "https://www.acq.osd.mil/dpap/policy/policyvault/USA000807-22-DPC.pdf": {
+      "inferred_filename": "USA000807-22-DPC.pdf",
+      "sha256": null,
+      "etag": "\"67ae59c5-32beb\"",
+      "last_modified": "Thu, 13 Feb 2025 20:44:53 GMT",
+      "content_length": "207851"
+    },
+    "https://www.acq.osd.mil/dpap/policy/policyvault/USA002524-20-DPC.pdf": {
+      "inferred_filename": "USA002524-20-DPC.pdf",
+      "sha256": null,
+      "etag": "\"67ae59c4-fb6d5\"",
+      "last_modified": "Thu, 13 Feb 2025 20:44:52 GMT",
+      "content_length": "1029845"
+    },
+    "https://www.acq.osd.mil/dpap/policy/policyvault/USA001243-20-DPC.pdf": {
+      "inferred_filename": "USA001243-20-DPC.pdf",
+      "sha256": null,
+      "etag": "\"67ae59c5-a5321\"",
+      "last_modified": "Thu, 13 Feb 2025 20:44:53 GMT",
+      "content_length": "676641"
+    },
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/14Nov2019-USD(A&S)-Memo-Assessing-Contractor-Implementation-of-Cybersecurity-Requirements.pdf": {
+      "inferred_filename": "14Nov2019-USD(A&S)-Memo-Assessing-Contractor-Implementation-of-Cybersecurity-Requirements.pdf",
+      "sha256": null,
+      "etag": "\"663aa039-10842f\"",
+      "last_modified": "Tue, 07 May 2024 21:42:17 GMT",
+      "content_length": "1082415"
+    },
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/USA000261-19-USD-Signed-TAB-A.pdf": {
+      "inferred_filename": "USA000261-19-USD-Signed-TAB-A.pdf",
+      "sha256": null,
+      "etag": "\"663aa039-18afe\"",
+      "last_modified": "Tue, 07 May 2024 21:42:17 GMT",
+      "content_length": "101118"
+    },
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/USA000140-19-TAB-A-USD(AS)-Signed-Memo.pdf": {
+      "inferred_filename": "USA000140-19-TAB-A-USD(AS)-Signed-Memo.pdf",
+      "sha256": null,
+      "etag": "\"663aa039-15de2\"",
+      "last_modified": "Tue, 07 May 2024 21:42:17 GMT",
+      "content_length": "89570"
+    },
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/USA003377-18-ASD(A)-Signed-Memo-w-attach.pdf": {
+      "inferred_filename": "USA003377-18-ASD(A)-Signed-Memo-w-attach.pdf",
+      "sha256": null,
+      "etag": "\"663aa039-161153\"",
+      "last_modified": "Tue, 07 May 2024 21:42:17 GMT",
+      "content_length": "1446227"
+    },
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/section-889/Guidance_for_Assessing_Compliance_and_Enhancing_Protections.pdf": {
+      "inferred_filename": "Guidance_for_Assessing_Compliance_and_Enhancing_Protections.pdf",
+      "sha256": null,
+      "etag": "\"663aa039-b4d4f\"",
+      "last_modified": "Tue, 07 May 2024 21:42:17 GMT",
+      "content_length": "740687"
+    },
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/DoD-Guidance-for-Reviewing-System-Security-Plans-and-the-NIST-SP-800-11-6-2018.pdf": {
+      "inferred_filename": "DoD-Guidance-for-Reviewing-System-Security-Plans-and-the-NIST-SP-800-11-6-2018.pdf",
+      "sha256": null,
+      "etag": "\"663aa03a-97b12\"",
+      "last_modified": "Tue, 07 May 2024 21:42:18 GMT",
+      "content_length": "621330"
+    },
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/Assess-Compliance-and-Enhance-Protection-of-Contractor-System-with-Attachments-11-6-2018.pdf": {
+      "inferred_filename": "Assess-Compliance-and-Enhance-Protection-of-Contractor-System-with-Attachments-11-6-2018.pdf",
+      "sha256": null,
+      "etag": "\"663aa03a-101917\"",
+      "last_modified": "Tue, 07 May 2024 21:42:18 GMT",
+      "content_length": "1054999"
+    },
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/NIST-SP-800-171-Assessment-Methodology-Version-1.2.1-6.24.2020.pdf": {
+      "inferred_filename": "NIST-SP-800-171-Assessment-Methodology-Version-1.2.1-6.24.2020.pdf",
+      "sha256": null,
+      "etag": "\"686c0648-5b6e5\"",
+      "last_modified": "Mon, 07 Jul 2025 17:39:20 GMT",
+      "content_length": "374501"
+    },
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/Factsheet-DFARS_Case_2019-D041_Assessing_Contractor_Implementation_of_Cybersecurity_Requirements.pdf": {
+      "inferred_filename": "Factsheet-DFARS_Case_2019-D041_Assessing_Contractor_Implementation_of_Cybersecurity_Requirements.pdf",
+      "sha256": null,
+      "etag": "\"663aa039-6082e\"",
+      "last_modified": "Tue, 07 May 2024 21:42:17 GMT",
+      "content_length": "395310"
+    },
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/SPRS_FactSheet.pdf": {
+      "inferred_filename": "SPRS_FactSheet.pdf",
+      "sha256": null,
+      "etag": "\"663aa039-5f643\"",
+      "last_modified": "Tue, 07 May 2024 21:42:17 GMT",
+      "content_length": "390723"
+    }
+  },
+  "document_urls": [
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/14Nov2019-USD(A&S)-Memo-Assessing-Contractor-Implementation-of-Cybersecurity-Requirements.pdf",
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/Assess-Compliance-and-Enhance-Protection-of-Contractor-System-with-Attachments-11-6-2018.pdf",
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/DoD-Guidance-for-Reviewing-System-Security-Plans-and-the-NIST-SP-800-11-6-2018.pdf",
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/Factsheet-DFARS_Case_2019-D041_Assessing_Contractor_Implementation_of_Cybersecurity_Requirements.pdf",
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/NIST-SP-800-171-Assessment-Methodology-Version-1.2.1-6.24.2020.pdf",
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/SPRS_FactSheet.pdf",
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/USA000140-19-TAB-A-USD(AS)-Signed-Memo.pdf",
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/USA000261-19-USD-Signed-TAB-A.pdf",
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/USA003377-18-ASD(A)-Signed-Memo-w-attach.pdf",
+    "https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/section-889/Guidance_for_Assessing_Compliance_and_Enhancing_Protections.pdf",
+    "https://www.acq.osd.mil/dpap/policy/policyvault/USA000807-22-DPC.pdf",
+    "https://www.acq.osd.mil/dpap/policy/policyvault/USA001243-20-DPC.pdf",
+    "https://www.acq.osd.mil/dpap/policy/policyvault/USA002524-20-DPC.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.acq.osd.mil/asda/dpc/cp/cyber/safeguarding.html",
+      "content_type": "text/html",
+      "etag": "\"6ad612fe-a8bf\"",
+      "last_modified": "Mon, 19 Oct 2026 12:54:22 GMT",
+      "content_length": "43199",
+      "final_url": "https://www.acq.osd.mil/asda/dpc/cp/cyber/safeguarding.html",
+      "redirect_chain": [],
+      "sha256": "720fedf46baae28bd09009f77aac1716869d01e40fa16e0b544a8e20bd6bfd80"
+    }
+  ]
+}

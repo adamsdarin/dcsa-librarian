@@ -36,6 +36,188 @@
       "once_per_period": "month",
       "expect": "voi",
       "rationale": "DCSA targets month-end but slips: observed issues are dated 260130, 260227 and 260331, and the March issue surfaced around 2 April. The exact release date is not knowable in advance, so the window is polled rather than a single date scheduled. The window closes only on a finding matching `expect` - an unrelated document posted mid-window must not end the polling before the awaited issue is published. `expect` is `voi` rather than `voi newsletter` because DCSA has renamed this publication repeatedly: observed live on 2026-09-07 are `VOI_January_2016.pdf`, `Voice-of-Industry_June2023.pdf`, `260831 VOI Newsletter.pdf` and `251031 VOI Bulletin.pdf`. The substring `voi` matches all four (`Voice` begins with it) and matched 129 of the 166 documents on that page, all of them genuine issues."
+    },
+    {
+      "id": "policy-watch-dod",
+      "description": "DoD Directives, Instructions, Manuals and DTMs on security topics.",
+      "action": "discover",
+      "local_times": [
+        "05:10"
+      ],
+      "days_of_month": "*",
+      "sources": [
+        "dod-issuances-dodd",
+        "dod-issuances-dodi",
+        "dod-issuances-dodm",
+        "dod-issuances-dtm",
+        "dod-issuances-dodi-cyber",
+        "dod-issuances-dodd-cyber",
+        "dod-issuances-dodm-cyber"
+      ],
+      "once_per_period": null,
+      "expect": null,
+      "rationale": "Issuances appear on any working day (14 in the four weeks to 2026-11-17). Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18. The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
+    },
+    {
+      "id": "policy-watch-odni",
+      "description": "ODNI and Security Executive Agent policy, and NCSC personnel security and insider threat publications.",
+      "action": "discover",
+      "local_times": [
+        "05:40"
+      ],
+      "days_of_month": "*",
+      "sources": [
+        "odni-secea-personnel-vetting-policy",
+        "odni-icd-policies",
+        "odni-ncsc-resources"
+      ],
+      "once_per_period": null,
+      "expect": null,
+      "rationale": "ODNI publishes rarely; weekly is enough. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18. The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
+    },
+    {
+      "id": "policy-watch-nisp",
+      "description": "DCSA guidance, CFR amendments and Federal Register notices.",
+      "action": "discover",
+      "local_times": [
+        "05:40"
+      ],
+      "days_of_month": "*",
+      "sources": [
+        "dcsa-niss-isls",
+        "dcsa-ncso",
+        "dcsa-personnel-vetting",
+        "ecfr-amendments",
+        "federal-register-api",
+        "ecfr-32-security",
+        "ecfr-5-vetting",
+        "ecfr-48-acquisition",
+        "ecfr-22-itar",
+        "ecfr-15-ear",
+        "federal-register-security-parts",
+        "federal-register-acquisition",
+        "federal-register-export",
+        "federal-register-far-overhaul",
+        "ecfr-48-far-overhaul",
+        "federal-register-circia",
+        "federal-register-executive-orders",
+        "dcsa-cui-resources",
+        "dcsa-cui-policy-training"
+      ],
+      "once_per_period": null,
+      "expect": null,
+      "rationale": "Owner, 2026-12-02: the regulations Policy watch follows now also include 32 CFR 155, 170 and 236, 5 CFR 731, 732 and 1400, the FAR and DFARS safeguarding subparts and clauses, every ITAR and EAR part, and every proposed FAR and DFARS rule; each addition is a source of its own so that its first scan records a baseline. dcsa-niss-isls is watch_from_baseline since its repoint on 2026-12-02. The NISP Tools page stays with the VOI watch and is not scanned twice. ISOO and the PAC PMO's Trusted Workforce page moved to their own jobs on 2026-12-01 (owner: one task per source, each cancelled on its own). Policy Watch (fso-policy-watch docs/REQUIREMENTS.md), added 2026-11-18. The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
+    },
+    {
+      "id": "policy-watch-isoo",
+      "description": "ISOO notices and NISPPAC minutes and presentations (National Archives).",
+      "action": "discover",
+      "local_times": [
+        "05:10"
+      ],
+      "days_of_month": "*",
+      "sources": [
+        "isoo-notices",
+        "isoo-nisppac"
+      ],
+      "once_per_period": null,
+      "expect": null,
+      "rationale": "Owner, 2026-12-01: ISOO checked weekly by its own task (isoo-watch), cancelled on its own. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md). The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
+    },
+    {
+      "id": "policy-watch-pac-pmo",
+      "description": "Trusted Workforce 2.0 publications from the Performance Accountability Council Program Management Office (performance.gov).",
+      "action": "discover",
+      "local_times": [
+        "05:10"
+      ],
+      "days_of_month": "*",
+      "sources": [
+        "tw2-performance"
+      ],
+      "once_per_period": null,
+      "expect": null,
+      "rationale": "Owner, 2026-12-01: the PAC PMO checked weekly by its own task (pac-pmo-watch), cancelled on its own; the owner confirmed performance.gov/trusted-workforce/ as the page. Its documents are on assets.performance.gov, which refuses scripts in robots.txt, so a new one found here is acquired with the browser fallback. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md). The source is watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
+    },
+    {
+      "id": "policy-watch-forms",
+      "description": "Security forms FSOs use, by form number: DD forms from the WHS DoD Forms Management Program, the GSA Standard Forms (SF 312, 328, 700, 701, 702, 714) and OPM's SF 86.",
+      "action": "discover",
+      "local_times": [
+        "05:10"
+      ],
+      "days_of_month": "*",
+      "sources": [
+        "dod-forms-dd0001-0499",
+        "dod-forms-dd1500-1999",
+        "dod-forms-dd2000-2499",
+        "dod-forms-dd2500-2999",
+        "dod-forms-dd3000-3499",
+        "gsa-forms-library",
+        "opm-standard-forms"
+      ],
+      "once_per_period": null,
+      "expect": null,
+      "rationale": "Owner, 2026-12-01: \"cover if and when DoD forms get updated\"; the owner accepted a watchlist of the security forms FSOs use (not every form), checked weekly by its own task (forms-watch), cancelled on its own. The watchlist is the registry scopes dod-security-forms, gsa-security-forms and opm-security-forms; nothing outside it is requested beyond the listing pages. A revision shows as a new edition or revision date on the listing, or a changed PDF. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md). The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
+    },
+    {
+      "id": "policy-watch-cmmc",
+      "description": "The DoD (Department of War) CIO's CMMC program pages: CMMC memos, scoping and assessment guides, the model overview, FAQs and briefs.",
+      "action": "discover",
+      "local_times": [
+        "05:10"
+      ],
+      "days_of_month": "*",
+      "sources": [
+        "dodcio-cmmc"
+      ],
+      "once_per_period": null,
+      "expect": null,
+      "rationale": "Owner, 2026-12-04: \"add this link to a new monitored link and a new scheduled task similar to the other policy watch tasks\", the link being the DoD CIO CMMC page; checked on weekdays by its own task (cmmc-watch), cancelled on its own. The 2026-07-13 memo suspending CMMC Phase II was published only there, so the CMMC rule and DFARS subparts already watched never showed it. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R38). The source is watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
+    },
+    {
+      "id": "policy-watch-cyber",
+      "description": "Contractor cybersecurity, CUI and related guidance: DoD acquisition (DPCAP) deviations and safeguarding guidance, the DoD CUI Program, NSA's media destruction lists, NIST SP 800-171/172/88, the DoD CIO Library, CDSE job aids, OMB memoranda and DC3's DIB cybersecurity tools.",
+      "action": "discover",
+      "local_times": [
+        "05:10"
+      ],
+      "days_of_month": "*",
+      "sources": [
+        "dpcap-rfo-deviations",
+        "dpcap-class-deviations",
+        "dpc-cyber-safeguarding",
+        "dodcui-policy-memoranda",
+        "dodcui-whats-new",
+        "nsa-media-destruction-epl",
+        "nist-sp800-171-family",
+        "nist-sp800-88",
+        "dodcio-library",
+        "cdse-job-aids-industrial",
+        "cdse-job-aids-insider-threat",
+        "cdse-job-aids-cybersecurity",
+        "omb-memoranda",
+        "dc3-dcise"
+      ],
+      "once_per_period": null,
+      "expect": null,
+      "rationale": "Owner, 2026-12-04: \"add all of them\", the source candidates in fso-policy-watch docs/SOURCE-CANDIDATES.md; one task (cyber-cui-watch) for the new offices, as that document proposed, rather than one each. The DCSA, regulation and WHS candidates joined policy-watch-nisp and policy-watch-dod. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39). The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
+    },
+    {
+      "id": "policy-watch-oversight",
+      "description": "GAO reports and OPM CHCO memos, first-pass filtered; DoD Inspector General is browser-only and captured separately.",
+      "action": "discover",
+      "local_times": [
+        "05:50"
+      ],
+      "days_of_month": "*",
+      "sources": [
+        "gao-reports",
+        "opm-chcoc-memos"
+      ],
+      "once_per_period": null,
+      "expect": null,
+      "rationale": "GAO's feed holds only its newest 25 reports across every topic, so this job must run at least daily or a report can scroll off unseen. What it quarantines is triaged against config/triage_rubric.json before any intake. Policy Watch (fsotools-website docs/policy-watch/REQUIREMENTS.md), added 2026-11-18. The sources are watch_from_baseline: the first run only records what is listed, and later runs report and download only what appears or changes. Declared daily; the desktop task that calls scheduled-scan decides the real cadence, because this declaration has days of the month and no weekdays."
     }
   ]
 }

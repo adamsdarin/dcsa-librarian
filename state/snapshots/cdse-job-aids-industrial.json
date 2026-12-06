@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "source_id": "cdse-job-aids-industrial",
+  "scanned_at": "2026-12-04T20:09:49Z",
+  "documents": {
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/security-incident-job-aid.pdf": {
+      "inferred_filename": "security-incident-job-aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 26 Jun 2026 16:46:44 GMT",
+      "content_length": "1715021"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/Industrial-Security-Program-Annual-Planner.pdf": {
+      "inferred_filename": "Industrial-Security-Program-Annual-Planner.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 05 Jan 2026 15:50:52 GMT",
+      "content_length": "1021259"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/Standard-Practice-Procedures.pdf": {
+      "inferred_filename": "Standard-Practice-Procedures.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 01 Jul 2025 20:01:51 GMT",
+      "content_length": "444768"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/NISP_Acronyms.pdf": {
+      "inferred_filename": "NISP_Acronyms.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 11 Feb 2025 23:41:24 GMT",
+      "content_length": "302337"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/CDSE_MARS_Job_Aid.pdf": {
+      "inferred_filename": "CDSE_MARS_Job_Aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 28 Mar 2024 16:51:27 GMT",
+      "content_length": "926287"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/glossary/Industrial-glossary.pdf": {
+      "inferred_filename": "Industrial-glossary.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 11 Mar 2024 13:54:24 GMT",
+      "content_length": "882985"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/CDSE_RR_JobAid.pdf": {
+      "inferred_filename": "CDSE_RR_JobAid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 07 Oct 2026 21:17:44 GMT",
+      "content_length": "216853"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/FSO_brochure.pdf": {
+      "inferred_filename": "FSO_brochure.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 23 Sep 2022 11:59:01 GMT",
+      "content_length": "315287"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/ISJ0184-Security-Guide-to-NCP.pdf": {
+      "inferred_filename": "ISJ0184-Security-Guide-to-NCP.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 26 May 2022 11:02:02 GMT",
+      "content_length": "300857"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/32CFR_Part117_NISPOM_Rule_Cross_Reference_Tool.xlsx": {
+      "inferred_filename": "32CFR_Part117_NISPOM_Rule_Cross_Reference_Tool.xlsx",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 04 Oct 2021 11:33:42 GMT",
+      "content_length": "618093"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/designated-gov-rep.pdf": {
+      "inferred_filename": "designated-gov-rep.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:09:07 GMT",
+      "content_length": "225328"
+    }
+  },
+  "document_urls": [
+    "https://www.cdse.edu/Portals/124/Documents/glossary/Industrial-glossary.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/32CFR_Part117_NISPOM_Rule_Cross_Reference_Tool.xlsx",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/CDSE_MARS_Job_Aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/CDSE_RR_JobAid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/FSO_brochure.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/ISJ0184-Security-Guide-to-NCP.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/Industrial-Security-Program-Annual-Planner.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/NISP_Acronyms.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/Standard-Practice-Procedures.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/designated-gov-rep.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/security-incident-job-aid.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.cdse.edu/Training/Job-Aids/Industrial-Security-Job-Aids/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "46259",
+      "final_url": "https://www.cdse.edu/Training/Job-Aids/Industrial-Security-Job-Aids/",
+      "redirect_chain": [],
+      "sha256": "b5d445c0d87fd3797752f4449cf3de73f17b7b35db9d22a2b6bfe7ac9b6be69a"
+    }
+  ]
+}

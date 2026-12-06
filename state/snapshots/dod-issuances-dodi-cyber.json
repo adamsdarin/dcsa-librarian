@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "source_id": "dod-issuances-dodi-cyber",
+  "scanned_at": "2026-12-04T20:03:49Z",
+  "documents": {
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/500090p.PDF?ver=MIG3uLnzXl31QcvXJTZ5uA%3d%3d": {
+      "inferred_filename": "500090p.PDF",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 31 Dec 2020 16:31:41 GMT",
+      "content_length": "534598",
+      "listing_key": "I 5000.90",
+      "listing_fingerprint": "268ef0a5271496a54d985df543b44733"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/851001p.pdf?ver=5YnACrAlUCPZ_qeq4T5nlg%3d%3d": {
+      "inferred_filename": "851001p.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 19 Jul 2022 17:36:24 GMT",
+      "content_length": "710287",
+      "listing_key": "I 8510.01",
+      "listing_fingerprint": "caaffec9f86a5437404e31be16fd5802"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/853001p.pdf?ver=2019-02-26-101530-693": {
+      "inferred_filename": "853001p.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 26 Feb 2019 15:15:30 GMT",
+      "content_length": "646384",
+      "listing_key": "I 8530.01",
+      "listing_fingerprint": "34d201418f3714209a4f345a6887e464"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/858201p.pdf?ver=2019-12-09-143118-860": {
+      "inferred_filename": "858201p.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 09 Dec 2019 19:31:18 GMT",
+      "content_length": "545667",
+      "listing_key": "I 8582.01",
+      "listing_fingerprint": "52e61ce293172b0faa5b7915876fa039"
+    }
+  },
+  "document_urls": [
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/500090p.PDF?ver=MIG3uLnzXl31QcvXJTZ5uA%3d%3d",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/851001p.pdf?ver=5YnACrAlUCPZ_qeq4T5nlg%3d%3d",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/853001p.pdf?ver=2019-02-26-101530-693",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/858201p.pdf?ver=2019-12-09-143118-860"
+  ],
+  "pages": [
+    {
+      "url": "https://www.esd.whs.mil/Directives/issuances/dodi/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.esd.whs.mil/Directives/issuances/dodi/",
+      "redirect_chain": [],
+      "sha256": "6e53eb05d98c8c26e32062580d0c913fabf1af2eb5701005244bf26c1fdd1410"
+    }
+  ]
+}

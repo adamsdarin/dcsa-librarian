@@ -1,0 +1,41 @@
+{
+  "schema_version": 2,
+  "source_id": "dod-issuances-dodm-cyber",
+  "scanned_at": "2026-12-04T20:03:49Z",
+  "documents": {
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodm/814003p.PDF?ver=Yi_dR4VeVd7-yxrty2REFQ%3d%3d": {
+      "inferred_filename": "814003p.PDF",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 15 Feb 2023 18:07:15 GMT",
+      "content_length": "408825",
+      "listing_key": "M 8140.03",
+      "listing_fingerprint": "9e2ad4932c59bca0f68a7e8a14c37873"
+    },
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodm/853001p.PDF?ver=BFUagWhkQR8fBXzxRjIqxQ%3d%3d": {
+      "inferred_filename": "853001p.PDF",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 31 May 2023 18:08:51 GMT",
+      "content_length": "747662",
+      "listing_key": "M 8530.01",
+      "listing_fingerprint": "4d8f6c298cfcedeeb18b0a7405c4af64"
+    }
+  },
+  "document_urls": [
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodm/814003p.PDF?ver=Yi_dR4VeVd7-yxrty2REFQ%3d%3d",
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodm/853001p.PDF?ver=BFUagWhkQR8fBXzxRjIqxQ%3d%3d"
+  ],
+  "pages": [
+    {
+      "url": "https://www.esd.whs.mil/Directives/issuances/dodm/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.esd.whs.mil/Directives/issuances/dodm/",
+      "redirect_chain": [],
+      "sha256": "1a2abee2206ebe914baa67d4f8153073674722b01cf4b2eee906825b56daea71"
+    }
+  ]
+}

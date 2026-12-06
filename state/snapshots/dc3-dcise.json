@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "source_id": "dc3-dcise",
+  "scanned_at": "2026-12-04T20:09:49Z",
+  "documents": {
+    "https://www.dc3.mil/Portals/100/Documents/DC3/Missions/DCISE/Cyber%20Resilience%20Analysis%20(CRA)/Cyber%20Resilience%20Analysis%20Question%20Set%20and%20Guidance%20v3.61-DC3-Apr2024-2-1.pdf?ver=GiCLb9_i_x5c6l6I6iuiKg%3d%3d": {
+      "inferred_filename": "Cyber Resilience Analysis Question Set and Guidance v3.61-DC3-Apr2024-2-1.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Sep 2025 20:17:09 GMT",
+      "content_length": "2949645"
+    },
+    "https://www.dc3.mil/Portals/100/Documents/DC3/Missions/DCISE/Cyber%20Resilience%20Analysis%20(CRA)/Cyber%20Resilience%20Analysis%20Self-Assessment%20User%20Guide%20Rev.2-dc3-1.pdf?ver=JyBKuIjLDHlReEZZ8UDVeg%3d%3d": {
+      "inferred_filename": "Cyber Resilience Analysis Self-Assessment User Guide Rev.2-dc3-1.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 07 Oct 2025 16:05:41 GMT",
+      "content_length": "3475550"
+    },
+    "https://www.dc3.mil/Portals/100/Documents/DC3/Missions/DCISE/Cyber%20Resilience%20Analysis%20(CRA)/Cyber%20Resilience%20Analysis-Crosswalk%20CMMC%202.0-DC3-v3.61-Apr2024-2-1.pdf?ver=uzOSf0adp3Q8e1-h78mepQ%3d%3d": {
+      "inferred_filename": "Cyber Resilience Analysis-Crosswalk CMMC 2.0-DC3-v3.61-Apr2024-2-1.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 17 Nov 2025 14:58:49 GMT",
+      "content_length": "2238051"
+    },
+    "https://www.dc3.mil/Portals/100/Documents/DC3/Missions/DCISE/Cyber%20Resilience%20Analysis%20(CRA)/Cyber%20Resilience%20Analysis-Crosswalk%20NIST%20CSF%20Ransomware-March%202022-1.pdf": {
+      "inferred_filename": "Cyber Resilience Analysis-Crosswalk NIST CSF Ransomware-March 2022-1.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 07 Oct 2025 15:56:15 GMT",
+      "content_length": "2446714"
+    },
+    "https://www.dc3.mil/Portals/100/Documents/DC3/Missions/DCISE/Cyber%20Resilience%20Analysis%20(CRA)/CRA%20v3.6.1a-1.pdf": {
+      "inferred_filename": "CRA v3.6.1a-1.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 03 Sep 2026 13:23:52 GMT",
+      "content_length": "12145972"
+    }
+  },
+  "document_urls": [
+    "https://www.dc3.mil/Portals/100/Documents/DC3/Missions/DCISE/Cyber%20Resilience%20Analysis%20(CRA)/CRA%20v3.6.1a-1.pdf",
+    "https://www.dc3.mil/Portals/100/Documents/DC3/Missions/DCISE/Cyber%20Resilience%20Analysis%20(CRA)/Cyber%20Resilience%20Analysis%20Question%20Set%20and%20Guidance%20v3.61-DC3-Apr2024-2-1.pdf?ver=GiCLb9_i_x5c6l6I6iuiKg%3d%3d",
+    "https://www.dc3.mil/Portals/100/Documents/DC3/Missions/DCISE/Cyber%20Resilience%20Analysis%20(CRA)/Cyber%20Resilience%20Analysis%20Self-Assessment%20User%20Guide%20Rev.2-dc3-1.pdf?ver=JyBKuIjLDHlReEZZ8UDVeg%3d%3d",
+    "https://www.dc3.mil/Portals/100/Documents/DC3/Missions/DCISE/Cyber%20Resilience%20Analysis%20(CRA)/Cyber%20Resilience%20Analysis-Crosswalk%20CMMC%202.0-DC3-v3.61-Apr2024-2-1.pdf?ver=uzOSf0adp3Q8e1-h78mepQ%3d%3d",
+    "https://www.dc3.mil/Portals/100/Documents/DC3/Missions/DCISE/Cyber%20Resilience%20Analysis%20(CRA)/Cyber%20Resilience%20Analysis-Crosswalk%20NIST%20CSF%20Ransomware-March%202022-1.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.dc3.mil/Missions/DIB-Cybersecurity/DIB-Cybersecurity-DCISE/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dc3.mil/Missions/DIB-Cybersecurity/DIB-Cybersecurity-DCISE/",
+      "redirect_chain": [],
+      "sha256": "e6353b7ec1c72ea800d49e892ba944e65f47f5123778715cd46ff86d3b8e1448"
+    }
+  ]
+}

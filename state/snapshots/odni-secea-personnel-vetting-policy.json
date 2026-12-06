@@ -1,6 +1,107 @@
 {
+  "schema_version": 2,
   "source_id": "odni-secea-personnel-vetting-policy",
-  "scanned_at": "2026-09-04T16:24:01Z",
+  "scanned_at": "2026-12-02T15:19:10Z",
+  "documents": {
+    "https://archive.dni.gov/files/NCSC/documents/Regulations/07-30-24_NCSC_SecEA_Policy_System_Memo_SSD.pdf": {
+      "inferred_filename": "07-30-24_NCSC_SecEA_Policy_System_Memo_SSD.pdf",
+      "sha256": null,
+      "etag": "\"91da7ec79de0160a967fa48605ed6862:1768315372.315769\"",
+      "last_modified": "Tue, 13 Jan 2026 14:42:52 GMT",
+      "content_length": "237999"
+    },
+    "https://archive.dni.gov/files/NCSC/documents/Regulations/SEAD_1.pdf": {
+      "inferred_filename": "SEAD_1.pdf",
+      "sha256": null,
+      "etag": "\"abaa219ec29c023cdffceb64f854b98c:1768315378.367223\"",
+      "last_modified": "Tue, 13 Jan 2026 14:42:58 GMT",
+      "content_length": "1426630"
+    },
+    "https://archive.dni.gov/files/NCSC/documents/Regulations/Security-Executive-Agent-Directive-2-20201005.pdf": {
+      "inferred_filename": "Security-Executive-Agent-Directive-2-20201005.pdf",
+      "sha256": null,
+      "etag": "\"e97c7edeaf87990ee889b6fd080f59e5:1768315378.906186\"",
+      "last_modified": "Tue, 13 Jan 2026 14:42:58 GMT",
+      "content_length": "486064"
+    },
+    "https://archive.dni.gov/files/NCSC/documents/Regulations/SEAD-3-Reporting-U.pdf": {
+      "inferred_filename": "SEAD-3-Reporting-U.pdf",
+      "sha256": null,
+      "etag": "\"fa51e2a2a8228217e88ceeaa6727ec4c:1768315377.167751\"",
+      "last_modified": "Tue, 13 Jan 2026 14:42:57 GMT",
+      "content_length": "5334527"
+    },
+    "https://archive.dni.gov/files/NCSC/documents/Regulations/SEAD-4-Adjudicative-Guidelines-U.pdf": {
+      "inferred_filename": "SEAD-4-Adjudicative-Guidelines-U.pdf",
+      "sha256": null,
+      "etag": "\"b9fa37214027551849bfd0873201e02a:1768315377.633346\"",
+      "last_modified": "Tue, 13 Jan 2026 14:42:58 GMT",
+      "content_length": "14683851"
+    },
+    "https://archive.dni.gov/files/NCSC/documents/Regulations/SEAD_5.pdf": {
+      "inferred_filename": "SEAD_5.pdf",
+      "sha256": null,
+      "etag": "\"575819c52d038ef1d1552e2d653da446:1768315378.52097\"",
+      "last_modified": "Tue, 13 Jan 2026 14:42:58 GMT",
+      "content_length": "3141072"
+    },
+    "https://archive.dni.gov/files/NCSC/documents/Regulations/SEAD-6-continuous%20evaluation-U.pdf": {
+      "inferred_filename": "SEAD-6-continuous evaluation-U.pdf",
+      "sha256": null,
+      "etag": "\"167e8b0d3665ec0c3d834734ffa3913e:1768315377.632888\"",
+      "last_modified": "Tue, 13 Jan 2026 14:42:57 GMT",
+      "content_length": "3042334"
+    },
+    "https://archive.dni.gov/files/NCSC/documents/Regulations/SEAD-7_BI_ReciprocityU.pdf": {
+      "inferred_filename": "SEAD-7_BI_ReciprocityU.pdf",
+      "sha256": null,
+      "etag": "\"9d4ce7313ff0c1da8c2067d4209a103d:1768315378.028268\"",
+      "last_modified": "Tue, 13 Jan 2026 14:42:58 GMT",
+      "content_length": "2917154"
+    },
+    "https://archive.dni.gov/files/NCSC/documents/Regulations/SEAD-8_Temporary_Eligibility_U.pdf": {
+      "inferred_filename": "SEAD-8_Temporary_Eligibility_U.pdf",
+      "sha256": null,
+      "etag": "\"15201c1b4d7364a0f56fcbf904baae9c:1768315378.270164\"",
+      "last_modified": "Tue, 13 Jan 2026 14:42:58 GMT",
+      "content_length": "520541"
+    },
+    "https://archive.dni.gov/files/NCSC/documents/Regulations/06-02-22_ODNI_Document_SEAD-9_22-00284_U_SIGNED-FINAL.pdf": {
+      "inferred_filename": "06-02-22_ODNI_Document_SEAD-9_22-00284_U_SIGNED-FINAL.pdf",
+      "sha256": null,
+      "etag": "\"1245e8628ee16839204db15d44363ba0:1768315372.006636\"",
+      "last_modified": "Tue, 13 Jan 2026 14:42:52 GMT",
+      "content_length": "499453"
+    },
+    "https://archive.dni.gov/files/NCSC/documents/Regulations/12-21-21_Memo_SecEA_Clarifying_Guidance_re_Marijuana_21-01529_U_SIGNED-FINAL.pdf": {
+      "inferred_filename": "12-21-21_Memo_SecEA_Clarifying_Guidance_re_Marijuana_21-01529_U_SIGNED-FINAL.pdf",
+      "sha256": null,
+      "etag": "\"afdc8504a972b067f802f60fb05690b2:1768315372.314785\"",
+      "last_modified": "Tue, 13 Jan 2026 14:42:52 GMT",
+      "content_length": "147613"
+    },
+    "https://archive.dni.gov/files/NCSC/documents/features/NCSC_CI_Strategy-pages-20240730.pdf": {
+      "inferred_filename": "NCSC_CI_Strategy-pages-20240730.pdf",
+      "sha256": null,
+      "etag": "\"d81a54eb2ae781ccec42635b29d453fd:1768315417.173119\"",
+      "last_modified": "Tue, 13 Jan 2026 14:43:37 GMT",
+      "content_length": "10141620"
+    },
+    "https://archive.dni.gov/files/NCSC/documents/products/National_Insider_Threat_Task_Force_Fact_Sheet.pdf": {
+      "inferred_filename": "National_Insider_Threat_Task_Force_Fact_Sheet.pdf",
+      "sha256": null,
+      "etag": "\"00bd89a6e97d97b28d1f8f07cc8c3b5b:1768315446.741779\"",
+      "last_modified": "Tue, 13 Jan 2026 14:44:06 GMT",
+      "content_length": "252895"
+    },
+    "https://archive.dni.gov/files/NCSC/documents/Regulations/2018-2022-NCSC-Strategic-Plan.pdf": {
+      "inferred_filename": "2018-2022-NCSC-Strategic-Plan.pdf",
+      "sha256": null,
+      "etag": "\"a08f2c229dde4bbcef0a78dff4c41e4c:1768315372.529271\"",
+      "last_modified": "Tue, 13 Jan 2026 14:42:52 GMT",
+      "content_length": "12580256"
+    }
+  },
   "document_urls": [
     "https://archive.dni.gov/files/NCSC/documents/Regulations/06-02-22_ODNI_Document_SEAD-9_22-00284_U_SIGNED-FINAL.pdf",
     "https://archive.dni.gov/files/NCSC/documents/Regulations/07-30-24_NCSC_SecEA_Policy_System_Memo_SSD.pdf",
@@ -19,12 +120,14 @@
   ],
   "pages": [
     {
-      "url": "https://www.dni.gov/index.php/ncsc-how-we-work/ncsc-security-executive-agent/ncsc-policy",
+      "url": "https://archive.dni.gov/index.php/ncsc-how-we-work/ncsc-security-executive-agent/ncsc-policy",
       "content_type": "text/html",
-      "etag": "\"346e7fe16834aeab594729f2f9b0bad7:1785176925.033191\"",
-      "last_modified": "Mon, 27 Jul 2026 18:28:45 GMT",
+      "etag": "\"1de2b115873a56ae2daeae66e0d0c2f0:1795445100.825449\"",
+      "last_modified": "Mon, 23 Nov 2026 14:45:00 GMT",
+      "content_length": "",
       "final_url": "https://archive.dni.gov/index.php/ncsc-how-we-work/ncsc-security-executive-agent/ncsc-policy",
-      "sha256": "36c478e85a5a335b2fe981e139d8f02c455ff7a9a79efd4bd718b6da7075d3b1"
+      "redirect_chain": [],
+      "sha256": "9a276bcef78728022615279612e00b904818e3882462bc06d87a8071d28ead66"
     }
   ]
 }

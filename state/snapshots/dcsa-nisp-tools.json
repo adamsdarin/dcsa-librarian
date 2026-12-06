@@ -1,0 +1,649 @@
+{
+  "schema_version": 2,
+  "source_id": "dcsa-nisp-tools",
+  "scanned_at": "2026-11-30T21:14:41Z",
+  "documents": {
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Contractor%20Request%20Template%20FINAL%20Version%201January2026.pdf": {
+      "inferred_filename": "Contractor Request Template FINAL Version 1January2026.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 30 Dec 2025 18:01:52 GMT",
+      "content_length": "90662"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/FSO%20Workflow%20Job%20Aid%20FINAL%20Version%201January2026.pdf": {
+      "inferred_filename": "FSO Workflow Job Aid FINAL Version 1January2026.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 30 Dec 2025 18:06:03 GMT",
+      "content_length": "567839"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/DCSA%20Implementation%20Roadmap%20FINAL%20Version%201January2026.pdf": {
+      "inferred_filename": "DCSA Implementation Roadmap FINAL Version 1January2026.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 30 Dec 2025 18:02:02 GMT",
+      "content_length": "126337"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/about/err/DCSA%20Strategic%20Execution%20Plan.pdf": {
+      "inferred_filename": "DCSA Strategic Execution Plan.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/260130%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "260130 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 30 Jan 2026 21:07:52 GMT",
+      "content_length": "516182"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/260227%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "260227 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 27 Feb 2026 13:38:29 GMT",
+      "content_length": "584808"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/260331%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "260331 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 31 Mar 2026 13:11:16 GMT",
+      "content_length": "778398"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/260430%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "260430 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 30 Apr 2026 17:57:29 GMT",
+      "content_length": "4425328"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/260529%20VOI%20Newsletter.2.pdf": {
+      "inferred_filename": "260529 VOI Newsletter.2.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 05 Jun 2026 17:48:21 GMT",
+      "content_length": "631785"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/260630%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "260630 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 01 Jul 2026 11:24:41 GMT",
+      "content_length": "1012768"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/260731%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "260731 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 31 Jul 2026 15:56:08 GMT",
+      "content_length": "845176"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/260831%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "260831 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 31 Aug 2026 19:18:04 GMT",
+      "content_length": "705589"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/260930%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "260930 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 30 Sep 2026 15:14:50 GMT",
+      "content_length": "4847519"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/261030%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "261030 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 30 Oct 2026 15:50:46 GMT",
+      "content_length": "795579"
+    },
+    "https://www.dcsa.mil/Portals/161/Documents/CTP/tools/261130%20VOI%20Newsletter.pdf?ver=gTpPFOvsN9lOioF3madVtA%3d%3d": {
+      "inferred_filename": "261130 VOI Newsletter.pdf",
+      "sha256": "7b1dca3d2aea0df0ac09a0d672527ad1cb816d467562db3ba214bf11c972fd64",
+      "etag": null,
+      "last_modified": "Mon, 30 Nov 2026 19:46:11 GMT",
+      "content_length": "794640"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/250131%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "250131 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 03 Feb 2025 20:29:34 GMT",
+      "content_length": "407613"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/250228%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "250228 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 27 Feb 2025 19:54:45 GMT",
+      "content_length": "492910"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/250331%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "250331 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 31 Mar 2025 18:51:23 GMT",
+      "content_length": "378525"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/250430%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "250430 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 30 Apr 2025 17:35:12 GMT",
+      "content_length": "454554"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/250530%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "250530 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 30 May 2025 14:29:58 GMT",
+      "content_length": "491243"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/250630%20VOI%20Newsletter%202.1.pdf": {
+      "inferred_filename": "250630 VOI Newsletter 2.1.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 27 Jun 2025 19:28:52 GMT",
+      "content_length": "1293640"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/250731%20VOI%20Newsletter%202.0.pdf": {
+      "inferred_filename": "250731 VOI Newsletter 2.0.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 31 Jul 2025 19:57:35 GMT",
+      "content_length": "518620"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/250829%20VOI%20Newsletter%20v2.0.pdf": {
+      "inferred_filename": "250829 VOI Newsletter v2.0.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 29 Aug 2025 13:45:09 GMT",
+      "content_length": "431931"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/250930%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "250930 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 29 Sep 2025 20:08:32 GMT",
+      "content_length": "470586"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/251031%20VOI%20Bulletin.pdf": {
+      "inferred_filename": "251031 VOI Bulletin.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 03 Nov 2025 16:41:19 GMT",
+      "content_length": "258456"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/251128.1%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "251128.1 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 28 Nov 2025 15:27:07 GMT",
+      "content_length": "471715"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/251231%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "251231 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 30 Dec 2025 15:50:07 GMT",
+      "content_length": "603010"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/January%202024%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "January 2024 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 31 Jan 2024 02:39:17 GMT",
+      "content_length": "396094"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/240229%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "240229 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 28 Feb 2024 20:21:58 GMT",
+      "content_length": "357474"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/240329%20VOI%20Newsletter%20v1.3.pdf": {
+      "inferred_filename": "240329 VOI Newsletter v1.3.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 29 Mar 2024 11:46:40 GMT",
+      "content_length": "843588"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/240430.1%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "240430.1 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 30 Apr 2024 15:02:19 GMT",
+      "content_length": "443417"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/240531%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "240531 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 30 May 2024 18:41:45 GMT",
+      "content_length": "514692"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/240628%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "240628 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 27 Jun 2024 20:26:49 GMT",
+      "content_length": "406052"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/240731%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "240731 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 30 Jul 2024 20:37:53 GMT",
+      "content_length": "865765"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/240830%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "240830 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 30 Aug 2024 13:30:50 GMT",
+      "content_length": "512520"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/240930%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "240930 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 30 Sep 2024 14:26:02 GMT",
+      "content_length": "549538"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/241031%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "241031 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 31 Oct 2024 14:59:01 GMT",
+      "content_length": "538157"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/241130%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "241130 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 03 Dec 2024 20:13:33 GMT",
+      "content_length": "763314"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/241231%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "241231 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 31 Dec 2024 15:26:18 GMT",
+      "content_length": "483073"
+    },
+    "https://www.dcsa.mil/Portals/91/Documents/CTP/tools/VOI_January2023.pdf": {
+      "inferred_filename": "VOI_January2023.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 03 Feb 2023 21:42:31 GMT",
+      "content_length": "1739296"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_February2023.pdf": {
+      "inferred_filename": "VOI_February2023.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 28 Apr 2023 11:44:55 GMT",
+      "content_length": "1735461"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_March2023.pdf": {
+      "inferred_filename": "VOI_March2023.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 28 Apr 2023 11:44:55 GMT",
+      "content_length": "1106462"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-Of-Industry_April-2023.pdf": {
+      "inferred_filename": "Voice-Of-Industry_April-2023.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 01 May 2023 21:41:37 GMT",
+      "content_length": "1270673"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-of-Industry_May2023.pdf": {
+      "inferred_filename": "Voice-of-Industry_May2023.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 01 Jun 2023 14:36:32 GMT",
+      "content_length": "1226565"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-of-Industry_June2023.pdf": {
+      "inferred_filename": "Voice-of-Industry_June2023.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 05 Jul 2023 15:51:48 GMT",
+      "content_length": "977347"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-of-Industry_July2023.pdf": {
+      "inferred_filename": "Voice-of-Industry_July2023.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 31 Jul 2023 13:45:25 GMT",
+      "content_length": "343562"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-of-Industry_August2023.pdf": {
+      "inferred_filename": "Voice-of-Industry_August2023.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 07 Sep 2023 16:35:37 GMT",
+      "content_length": "751279"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_Special_Bulletin_11Sept23.pdf": {
+      "inferred_filename": "VOI_Special_Bulletin_11Sept23.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 12 Sep 2023 13:55:22 GMT",
+      "content_length": "1254923"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-of-Industry_27Sept23.pdf": {
+      "inferred_filename": "Voice-of-Industry_27Sept23.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 03 Oct 2023 20:39:13 GMT",
+      "content_length": "661647"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-of-Industry_October2023.pdf": {
+      "inferred_filename": "Voice-of-Industry_October2023.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 31 Oct 2023 19:31:50 GMT",
+      "content_length": "546440"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-of-Industry_November23.pdf": {
+      "inferred_filename": "Voice-of-Industry_November23.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 04 Dec 2023 18:54:19 GMT",
+      "content_length": "413086"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/231229%20VOI%20Newsletter.pdf": {
+      "inferred_filename": "231229 VOI Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 29 Dec 2023 14:29:55 GMT",
+      "content_length": "413145"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-Of-Industry_December2022.pdf": {
+      "inferred_filename": "Voice-Of-Industry_December2022.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:45:13 GMT",
+      "content_length": "1740739"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-of-Industry_November2022.pdf": {
+      "inferred_filename": "Voice-of-Industry_November2022.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:45:13 GMT",
+      "content_length": "1727603"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-of-Industry_October2022.pdf": {
+      "inferred_filename": "Voice-of-Industry_October2022.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:45:13 GMT",
+      "content_length": "1788954"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/220930_VOI_Newsletter.pdf": {
+      "inferred_filename": "220930_VOI_Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:24:16 GMT",
+      "content_length": "1592641"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_August2022.pdf": {
+      "inferred_filename": "VOI_August2022.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:43:42 GMT",
+      "content_length": "5420941"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_July2022.pdf": {
+      "inferred_filename": "VOI_July2022.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:44:39 GMT",
+      "content_length": "1855421"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_June2022.pdf": {
+      "inferred_filename": "VOI_June2022.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:44:39 GMT",
+      "content_length": "1091654"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_May2022.pdf": {
+      "inferred_filename": "VOI_May2022.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:44:56 GMT",
+      "content_length": "1024543"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_April2022.pdf": {
+      "inferred_filename": "VOI_April2022.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:43:24 GMT",
+      "content_length": "1049684"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_March2022.pdf": {
+      "inferred_filename": "VOI_March2022.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:44:55 GMT",
+      "content_length": "1001710"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_February2022.pdf": {
+      "inferred_filename": "VOI_February2022.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:44:18 GMT",
+      "content_length": "1045376"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_January2022.pdf": {
+      "inferred_filename": "VOI_January2022.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:44:17 GMT",
+      "content_length": "1360203"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_December2021.pdf": {
+      "inferred_filename": "VOI_December2021.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:43:55 GMT",
+      "content_length": "1398685"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_November2021.pdf": {
+      "inferred_filename": "VOI_November2021.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:45:53 GMT",
+      "content_length": "1136832"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_October2021.pdf": {
+      "inferred_filename": "VOI_October2021.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:45:12 GMT",
+      "content_length": "982407"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_September2021.pdf": {
+      "inferred_filename": "VOI_September2021.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:45:13 GMT",
+      "content_length": "834740"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_August2021.pdf": {
+      "inferred_filename": "VOI_August2021.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:43:42 GMT",
+      "content_length": "1162105"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_July_2021.pdf": {
+      "inferred_filename": "VOI_July_2021.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:44:39 GMT",
+      "content_length": "1149964"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_June_2021.pdf": {
+      "inferred_filename": "VOI_June_2021.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:44:39 GMT",
+      "content_length": "1347683"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_Newsletter_May2021.pdf": {
+      "inferred_filename": "VOI_Newsletter_May2021.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:46:14 GMT",
+      "content_length": "1230710"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/April_VOI_Newsletter.pdf": {
+      "inferred_filename": "April_VOI_Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:24:24 GMT",
+      "content_length": "1263980"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/March_%20VOI_Newsletter.pdf": {
+      "inferred_filename": "March_ VOI_Newsletter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 04 Aug 2026 14:06:41 GMT",
+      "content_length": "818895"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_February_2021.pdf": {
+      "inferred_filename": "VOI_February_2021.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:43:55 GMT",
+      "content_length": "855347"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_January_2021.pdf": {
+      "inferred_filename": "VOI_January_2021.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:44:17 GMT",
+      "content_length": "775651"
+    }
+  },
+  "document_urls": [
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/220930_VOI_Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/231229%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/240229%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/240329%20VOI%20Newsletter%20v1.3.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/240430.1%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/240531%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/240628%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/240731%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/240830%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/240930%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/241031%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/241130%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/241231%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/250131%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/250228%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/250331%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/250430%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/250530%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/250630%20VOI%20Newsletter%202.1.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/250731%20VOI%20Newsletter%202.0.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/250829%20VOI%20Newsletter%20v2.0.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/250930%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/251031%20VOI%20Bulletin.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/251128.1%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/251231%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/260130%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/260227%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/260331%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/260430%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/260529%20VOI%20Newsletter.2.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/260630%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/260731%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/260831%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/260930%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/261030%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/April_VOI_Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Contractor%20Request%20Template%20FINAL%20Version%201January2026.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/DCSA%20Implementation%20Roadmap%20FINAL%20Version%201January2026.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/FSO%20Workflow%20Job%20Aid%20FINAL%20Version%201January2026.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/January%202024%20VOI%20Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/March_%20VOI_Newsletter.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_April2022.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_August2021.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_August2022.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_December2021.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_February2022.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_February2023.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_February_2021.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_January2022.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_January_2021.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_July2022.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_July_2021.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_June2022.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_June_2021.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_March2022.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_March2023.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_May2022.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_Newsletter_May2021.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_November2021.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_October2021.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_September2021.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/VOI_Special_Bulletin_11Sept23.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-Of-Industry_April-2023.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-Of-Industry_December2022.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-of-Industry_27Sept23.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-of-Industry_August2023.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-of-Industry_July2023.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-of-Industry_June2023.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-of-Industry_May2023.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-of-Industry_November2022.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-of-Industry_November23.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-of-Industry_October2022.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Voice-of-Industry_October2023.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/about/err/DCSA%20Strategic%20Execution%20Plan.pdf",
+    "https://www.dcsa.mil/Portals/161/Documents/CTP/tools/261130%20VOI%20Newsletter.pdf?ver=gTpPFOvsN9lOioF3madVtA%3d%3d",
+    "https://www.dcsa.mil/Portals/91/Documents/CTP/tools/VOI_January2023.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/NISP-Tools-Resources/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/NISP-Tools-Resources/",
+      "redirect_chain": [],
+      "sha256": "ab8e4a23267e616ec0fc22f7129b7390d72bc639e3a0fe8c36792ade9507a175"
+    },
+    {
+      "url": "https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/NISP-Tools-Resources/NISP-Resources/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/NISP-Tools-Resources/NISP-Resources/",
+      "redirect_chain": [],
+      "sha256": "55b663ce25653573390af8b9ba2350ed4c664592dbd0ed0317658bc8efc60359"
+    },
+    {
+      "url": "https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/NISP-Tools-Resources/Voice-of-Industry-VOI-Newsletters/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/NISP-Tools-Resources/Voice-of-Industry-VOI-Newsletters/",
+      "redirect_chain": [],
+      "sha256": "66741a7448d0440cdc8921abbc59fd81c35d420f3ed5eff4687f2fd777cd7ea8"
+    }
+  ]
+}

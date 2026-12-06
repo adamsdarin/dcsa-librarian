@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "note": "The rubric a reviewer reads a quarantined report, memo or notice against before any Archivist intake (fsotools-website docs/policy-watch/REQUIREMENTS.md R6-R11; procedure in fsotools-website agents/policy-watch.md). It applies to sources marked \"triage\": true and to Federal Register results whose listing_row has \"triage\": true. The first pass, by title and summary, is each source's scope in source_registry.json and has already run when a document reaches quarantine. Added 2026-11-18.",
+  "keep": [
+    "A GAO or Inspector General report that examines DCSA, the National Industrial Security Program, or the personnel security clearance or vetting process: its timeliness, backlog, reciprocity, quality or systems (NBIS, DISS, eApp).",
+    "A report that examines continuous vetting or continuous evaluation, insider threat programs, or contractor handling of classified information or controlled unclassified information.",
+    "An OPM memo or rule that sets or changes suitability, fitness, credentialing (HSPD-12, PIV) or personnel vetting policy, or the forms and questionnaires it uses.",
+    "A Federal Register rule, proposed rule or notice that changes, proposes to change or collects comment on industrial security, personnel security or vetting requirements, forms (SF-86, the Personnel Vetting Questionnaire) or DCSA's systems of records."
+  ],
+  "discard": [
+    "It names DCSA, clearances or vetting only in passing, as one item in a list, or in boilerplate.",
+    "It is about another subject that shares a word: explosive range clearance, customs clearance, nuclear licensing, procurement lists, federal HR matters with no vetting content.",
+    "It is a duplicate of a document already kept (the same report as highlights, a reissued copy with identical text)."
+  ],
+  "hold": [
+    "The rubric does not settle it: list it in the owner's run report and leave it in quarantine. A held document is never kept or discarded without the owner."
+  ],
+  "record": {
+    "discard": "python custodian.py exclude --url <official URL> --reason \"<one line a later reader can check>\" --decided-by \"policy watch agent\" --title \"<title>\" --source <source id> --quarantined <the quarantined file>",
+    "keep": "Hand the quarantine package to the Archivist's intake plan for its kind; nothing is kept by writing into the library directly.",
+    "authority": "GAO and Inspector General reports are oversight: they recommend, never require. OPM memos bind federal agencies, not contractors. Neither is ever cited as a contractor obligation."
+  }
+}
