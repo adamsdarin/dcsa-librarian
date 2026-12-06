@@ -252,7 +252,8 @@ def form_key(number: str | None) -> str:
     match = _FORM.match(text)
     if not match:
         return text.upper()
-    return f"{match[1].upper()} {match[2]}{re.sub(r'\s+', '', match[3]).upper()}"
+    suffix = re.sub(r"\s+", "", match[3]).upper()
+    return f"{match[1].upper()} {match[2]}{suffix}"
 
 
 def edition_date(value: str) -> str | None:
