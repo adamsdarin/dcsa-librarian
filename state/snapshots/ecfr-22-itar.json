@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "ecfr-22-itar",
-  "scanned_at": "2026-12-02T18:24:18Z",
+  "scanned_at": "2026-12-04T11:06:15Z",
   "documents": {
     "https://www.ecfr.gov/current/title-22/part-120": {
       "inferred_filename": "part-120",
@@ -19,7 +19,7 @@
       "last_modified": null,
       "content_length": null,
       "listing_key": "22 CFR 121",
-      "listing_fingerprint": "b0733a48960116bdef93d554418f6c07"
+      "listing_fingerprint": "32264ac9c4d33b7e64ba0f9a14e47083"
     },
     "https://www.ecfr.gov/current/title-22/part-122": {
       "inferred_filename": "part-122",
@@ -132,10 +132,10 @@
       "content_type": "application/json",
       "etag": "",
       "last_modified": "",
-      "content_length": "16511",
+      "content_length": "16757",
       "final_url": "https://www.ecfr.gov/api/versioner/v1/versions/title-22.json?part=121",
       "redirect_chain": [],
-      "sha256": "8004dafe246eaa7450567c4eee48a1549a155ad1c4e4d8416ddfb789b574b622"
+      "sha256": "4bde7f0e2acf61fd030772b5d24af25513f0c70ba07d00aa04e004fff0259375"
     },
     {
       "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-22.json?part=122",

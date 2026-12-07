@@ -36,6 +36,36 @@ EXIT_FINDINGS = 3
 EXIT_LIBRARY_PROBLEM = 4
 
 
+def source_health(sources: list[dict[str, Any]]) -> tuple[list[str], list[str]]:
+    """Which sources failed the scan, and which were read but not probed by design.
+
+    A source fails when it errored, a probe failed, a document meant to be probed
+    could not be verified, no page was read, or the pages read listed nothing at
+    all. A page that lists documents, every one of them outside the source's
+    scope, was read: it counts as complete. OPM's CHCO Council page usually lists
+    no memo on a watched subject, and counting that as a failure marked the
+    oversight scan incomplete on every run with nothing wrong at OPM (owner,
+    2026-12-07: "fix the errors with the pipeline so it doesn't get stopped
+    again"). A page that stops listing documents altogether still fails, so a
+    broken page is never read as healthy.
+    """
+    # A source the registry opts out of probing ("verify_known": false, or a
+    # detection-only source) leaves its known documents unverified by design: its
+    # listing is still read, so a new or removed document still surfaces, but a
+    # file replaced under the same address does not. That is the registry's
+    # decision, not a failed scan, so it is named in the summary (never read as
+    # "every file unchanged") instead of failing every run. Unverified documents
+    # still fail a source that was meant to be probed.
+    not_probed = [source["source_id"] for source in sources if source.get("status") == "ok"
+                  and source.get("known_documents_verified") is False and source.get("unverified_documents")]
+    errored = [source["source_id"] for source in sources if source.get("status") != "ok"
+               or source.get("verification_errors")
+               or (source.get("unverified_documents") and source["source_id"] not in not_probed)
+               or not source.get("pages_scanned")
+               or not (source.get("documents_seen") or source.get("out_of_scope"))]
+    return errored, not_probed
+
+
 def render_text_summary(summary: dict[str, Any], code: int) -> str:
     """Plain text a person reads directly.
 
@@ -292,19 +322,7 @@ def run_scheduled_job(
     )
 
     findings = _findings(report)
-    # A source the registry opts out of probing ("verify_known": false, or a
-    # detection-only source) leaves its known documents unverified by design: its
-    # listing is still read, so a new or removed document still surfaces, but a
-    # file replaced under the same address does not. That is the registry's
-    # decision, not a failed scan, so it is named in the summary (never read as
-    # "every file unchanged") instead of failing every run. Unverified documents
-    # still fail a source that was meant to be probed.
-    not_probed = [source["source_id"] for source in report["sources"] if source.get("status") == "ok"
-                  and source.get("known_documents_verified") is False and source.get("unverified_documents")]
-    errored = [source["source_id"] for source in report["sources"] if source.get("status") != "ok"
-               or source.get('verification_errors')
-               or (source.get('unverified_documents') and source["source_id"] not in not_probed)
-               or not source.get('pages_scanned') or not source.get('documents_seen')]
+    errored, not_probed = source_health(report["sources"])
     has_findings = any(findings.values())
 
     # Reporting and satisfying are different questions. Every finding is

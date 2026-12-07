@@ -146,3 +146,36 @@ class CrossPageDeduplicationTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class VolatileQueryTests(unittest.TestCase):
+    """odni.gov adds ?tmstv=<number> to every download link and changes it daily.
+
+    Kept in the identity, the same four ODNI documents were flagged as new and
+    downloaded again on most scans in December 2026 (owner, 2026-12-07: fix it).
+    """
+
+    ODNI = "https://www.odni.gov/download/13205/?tmstv=1796564300"
+
+    def test_canonicalize_drops_tmstv(self) -> None:
+        self.assertEqual(canonicalize_url(self.ODNI), "https://www.odni.gov/download/13205/")
+        self.assertEqual(canonicalize_url(self.ODNI), canonicalize_url(self.ODNI.replace("1796564300", "1796227970")))
+
+    def test_canonicalize_keeps_other_query_parameters(self) -> None:
+        dcsa = "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/NSCAP-v2-4.pdf?ver=pdwWM3d9UV317iqbUyjM3Q%3d%3d"
+        self.assertEqual(canonicalize_url(dcsa), dcsa)
+        self.assertEqual(canonicalize_url("https://x.gov/d?id=7&tmstv=1&page=2"), "https://x.gov/d?id=7&page=2")
+
+    def test_an_old_snapshot_key_with_tmstv_matches_the_new_identity(self) -> None:
+        import json
+        import tempfile
+        from pathlib import Path
+
+        from library_custodian.discovery import load_snapshot_documents
+
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "odni-icd-policies.json"
+            path.write_text(json.dumps({"documents": {self.ODNI: {"last_modified": "Thu, 07 May 2026 19:09:47 GMT"}}}), encoding="utf-8")
+            documents = load_snapshot_documents(path)
+        self.assertEqual(list(documents), ["https://www.odni.gov/download/13205/"])
+        self.assertEqual(documents["https://www.odni.gov/download/13205/"]["last_modified"], "Thu, 07 May 2026 19:09:47 GMT")

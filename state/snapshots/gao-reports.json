@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "gao-reports",
-  "scanned_at": "2026-12-02T13:07:54Z",
+  "scanned_at": "2026-12-04T10:05:32Z",
   "documents": {
     "https://www.gao.gov/assets/gao-27-108433.pdf": {
       "inferred_filename": "gao-27-108433.pdf",
@@ -11,51 +11,31 @@
       "content_length": "1342352",
       "listing_key": "/products/gao-27-108433",
       "listing_fingerprint": "71203bab9865064756012df183efe62f"
-    },
-    "https://www.gao.gov/assets/gao-27-109072.pdf": {
-      "inferred_filename": "gao-27-109072.pdf",
-      "sha256": null,
-      "etag": null,
-      "last_modified": "Wed, 18 Nov 2026 12:14:50 GMT",
-      "content_length": "8933989",
-      "listing_key": "/products/gao-27-109072",
-      "listing_fingerprint": "fff6c7eeaadc728271603a83d8d5d777"
     }
   },
   "document_urls": [
-    "https://www.gao.gov/assets/gao-27-108433.pdf",
-    "https://www.gao.gov/assets/gao-27-109072.pdf"
+    "https://www.gao.gov/assets/gao-27-108433.pdf"
   ],
   "pages": [
     {
       "url": "https://www.gao.gov/rss/reports.xml",
       "content_type": "application/rss+xml",
-      "etag": "\"1796214600\"",
-      "last_modified": "Wed, 02 Dec 2026 12:30:00 GMT",
+      "etag": "\"1796339804\"",
+      "last_modified": "Thu, 03 Dec 2026 23:16:44 GMT",
       "content_length": "",
       "final_url": "https://www.gao.gov/rss/reports.xml",
       "redirect_chain": [],
-      "sha256": "afde880bb8cd5ccb5512217f1be8632845133b7f727da335a373b64fbf34f2d2"
+      "sha256": "9389caa170e4f5d710fdd21ec52810974680fcf9f410295a895c3cba21413d66"
     },
     {
       "url": "https://www.gao.gov/products/gao-27-108433",
       "content_type": "text/html",
-      "etag": "\"1796216858-gzip\"",
-      "last_modified": "Wed, 02 Dec 2026 13:07:38 GMT",
+      "etag": "\"1796377969-gzip\"",
+      "last_modified": "Fri, 04 Dec 2026 09:52:49 GMT",
       "content_length": "",
       "final_url": "https://www.gao.gov/products/gao-27-108433",
       "redirect_chain": [],
-      "sha256": "8145aeb8c41456f1a5120bebe391f13a3e93b590f649c500779536cebf1cee9b"
-    },
-    {
-      "url": "https://www.gao.gov/products/gao-27-109072",
-      "content_type": "text/html",
-      "etag": "\"1796216805-gzip\"",
-      "last_modified": "Wed, 02 Dec 2026 13:06:45 GMT",
-      "content_length": "",
-      "final_url": "https://www.gao.gov/products/gao-27-109072",
-      "redirect_chain": [],
-      "sha256": "176184677d9fcd5ece8cebee953cbe03d248e6b3b311afd9a6056d32bca1a33e"
+      "sha256": "4e3500ffab9576b208318354752a9ad37464b4b4103d7a0ab57ffd8dd66b7bcd"
     }
   ]
 }
