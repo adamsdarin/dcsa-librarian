@@ -1,14 +1,238 @@
 {
   "schema_version": 2,
   "source_id": "dcsa-niss-isls",
-  "scanned_at": "2026-12-02T18:24:18Z",
+  "scanned_at": "2026-12-04T11:06:15Z",
   "documents": {
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/DCSA_147_June2025_FSO_Guide_to_Complete_Form.pdf": {
+      "inferred_filename": "DCSA_147_June2025_FSO_Guide_to_Complete_Form.pdf",
+      "sha256": "2089660b8b4eb7dbf53d16eeee8bf4f67d5bc3e802cb1db183191ac75cf5178f",
+      "etag": null,
+      "last_modified": "Wed, 02 Jul 2025 18:44:43 GMT",
+      "content_length": "1930964"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Guidance%20for%20DISS%20Management%20Final%2020250127.pdf": {
+      "inferred_filename": "Guidance for DISS Management Final 20250127.pdf",
+      "sha256": "f53c05dd2436dfe8f8eaada303a3193942bbe3ff9e61c0bbc02b323539408d16",
+      "etag": null,
+      "last_modified": "Thu, 27 Feb 2025 15:32:44 GMT",
+      "content_length": "325722"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Conditional%20Eligibility%20Determinations%20Industry%20Fact%20Sheet%20Final.pdf": {
+      "inferred_filename": "Conditional Eligibility Determinations Industry Fact Sheet Final.pdf",
+      "sha256": "1133e9e57e2d2619cc399dd263f44ab5590b263578e95119191b2f85449d8202",
+      "etag": null,
+      "last_modified": "Tue, 30 Jan 2024 18:43:53 GMT",
+      "content_length": "474359"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Insider%20Threat%20Training%20for%20Cleared%20Industry%20Slick%20Sheet%20May2025.pdf": {
+      "inferred_filename": "Insider Threat Training for Cleared Industry Slick Sheet May2025.pdf",
+      "sha256": "880967f0f9ed9b7cc72a078c88eb198ab3fd7373176a202f5767a7c1ff092165",
+      "etag": null,
+      "last_modified": "Wed, 28 May 2025 15:32:48 GMT",
+      "content_length": "738395"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Insider%20Threat%20Training%20Information%20Paper%20May2025.pdf": {
+      "inferred_filename": "Insider Threat Training Information Paper May2025.pdf",
+      "sha256": "66057115007e5e9515ff28994ac9e3eb9c280b9e1a1235465628b9ab71c9a0e8",
+      "etag": null,
+      "last_modified": "Wed, 28 May 2025 15:32:48 GMT",
+      "content_length": "358397"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/NATO%20Briefing%20Job%20Aid%20Final%20v1.0%20(September%202025).pdf": {
+      "inferred_filename": "NATO Briefing Job Aid Final v1.0 (September 2025).pdf",
+      "sha256": "ef83d3b53416ac7d1e8fdf7b10d0caedd58e858debbb69defab86d79915b7d46",
+      "etag": null,
+      "last_modified": "Tue, 25 Nov 2025 14:43:04 GMT",
+      "content_length": "552220"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Contractor%20Request%20Template%20FINAL%20Version%201January2026.pdf": {
+      "inferred_filename": "Contractor Request Template FINAL Version 1January2026.pdf",
+      "sha256": "46145705e65f71d4fe177da8db207b3f7ddbaee88e32c56a7e77c414214fa85a",
+      "etag": null,
+      "last_modified": "Tue, 30 Dec 2025 18:01:52 GMT",
+      "content_length": "90662"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/FSO%20Workflow%20Job%20Aid%20FINAL%20Version%201January2026.pdf": {
+      "inferred_filename": "FSO Workflow Job Aid FINAL Version 1January2026.pdf",
+      "sha256": "6b537cd41726003452c300301eb360ce0c6e9b63f4d63d861d715538286d4b16",
+      "etag": null,
+      "last_modified": "Tue, 30 Dec 2025 18:06:03 GMT",
+      "content_length": "567839"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/DCSA%20Implementation%20Roadmap%20FINAL%20Version%201January2026.pdf": {
+      "inferred_filename": "DCSA Implementation Roadmap FINAL Version 1January2026.pdf",
+      "sha256": "d6d1d3ffc68054eb340ee5d4f5de298f434f9413ff79196d9be1af59d37ee4b3",
+      "etag": null,
+      "last_modified": "Tue, 30 Dec 2025 18:02:02 GMT",
+      "content_length": "126337"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Self-Inspection_Handbook_NISP.pdf": {
+      "inferred_filename": "Self-Inspection_Handbook_NISP.pdf",
+      "sha256": "60feadbf110a095b0d00d2da5dfa665ff6ad505ba51202f73fbcb8ea06d54f71",
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:43:08 GMT",
+      "content_length": "8654961"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Self_Inspection_Handbook_NISP_print.pdf": {
+      "inferred_filename": "Self_Inspection_Handbook_NISP_print.pdf",
+      "sha256": "4947c56aa321dbe054efaba917c8eac501aeb4437610dae0c3c31da6d81f9f5c",
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:43:08 GMT",
+      "content_length": "9328978"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/SMO%20Slick%20Sheet%20Final%20v%202.0%20(November%202025).pdf": {
+      "inferred_filename": "SMO Slick Sheet Final v 2.0 (November 2025).pdf",
+      "sha256": "4e3e20c3a61fddcc1fd156026466e4f1a8faff8b6c89312ee173bffbfcd0edf8",
+      "etag": null,
+      "last_modified": "Tue, 25 Nov 2025 14:43:18 GMT",
+      "content_length": "883950"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/SF328-18b.pdf": {
+      "inferred_filename": "SF328-18b.pdf",
+      "sha256": "9bdd0f90038221493fdc4c19cba848a9bc66e632ad423716260b6277a34259ab",
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:43:05 GMT",
+      "content_length": "36884"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Common_Security_Services_Agreement.pdf": {
+      "inferred_filename": "Common_Security_Services_Agreement.pdf",
+      "sha256": "6d6d5eb90db53c07eb044b01fd13cbdabfb3f54e6ad60e1e26228cd49520aefb",
+      "etag": null,
+      "last_modified": "Tue, 02 May 2023 18:21:35 GMT",
+      "content_length": "28533"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/DCSA%20Form%20147%20with%20Comment%20Capability.pdf": {
+      "inferred_filename": "DCSA Form 147 with Comment Capability.pdf",
+      "sha256": "15066f1fd661c505e0d84c9b0e1f2937b0ff2095f81dc465468766be113319ab",
+      "etag": null,
+      "last_modified": "Fri, 21 Nov 2025 14:36:43 GMT",
+      "content_length": "761931"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/IS/NCCS/GAM_Appointment_Letter.pdf?ver=pZJLj8kgHp0Fu3N_aPA3rg%3d%3d": {
+      "inferred_filename": "GAM_Appointment_Letter.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 11 May 2023 16:03:43 GMT",
+      "content_length": "115389"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/PROTECTED_DISTRIBUTION_SYSTEM_REQUIREMENTS_July_%202016.pdf?ver=t8Vq0H7xyCEKGkZjxBRp2A%3d%3d": {
+      "inferred_filename": "PROTECTED_DISTRIBUTION_SYSTEM_REQUIREMENTS_July_ 2016.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 11 May 2023 16:08:08 GMT",
+      "content_length": "125060"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/PDS_Installation_Plan_Request.pdf?ver=S5oC77KIT40hoAENlUWu9g%3d%3d": {
+      "inferred_filename": "PDS_Installation_Plan_Request.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 11 May 2023 16:08:12 GMT",
+      "content_length": "240919"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/PROTECTED_DISTRIBUTION_SYSTEM_CHECKLIST-October_12_2016.pdf?ver=CMBxQvr-RvVRFrcGKd0p7A%3d%3d": {
+      "inferred_filename": "PROTECTED_DISTRIBUTION_SYSTEM_CHECKLIST-October_12_2016.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 11 May 2023 16:08:13 GMT",
+      "content_length": "121880"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/Sample_SIPR_DSS_CTO_10-133_POAM.pdf?ver=VIv00EAslRCh99gjuTHRYA%3d%3d": {
+      "inferred_filename": "Sample_SIPR_DSS_CTO_10-133_POAM.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 11 May 2023 16:16:29 GMT",
+      "content_length": "26977"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/NSCAP-v2-4.pdf?ver=pdwWM3d9UV317iqbUyjM3Q%3d%3d": {
+      "inferred_filename": "NSCAP-v2-4.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 11 May 2023 16:17:33 GMT",
+      "content_length": "308835"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/DSS_CTO_10-133_Guidance_Checklist.pdf?ver=uVE9VuYaUbR8ndEPgg7v1w%3d%3d": {
+      "inferred_filename": "DSS_CTO_10-133_Guidance_Checklist.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 11 May 2023 16:17:01 GMT",
+      "content_length": "104289"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/CNSSI_7003_PDS_September_2015.pdf": {
+      "inferred_filename": "CNSSI_7003_PDS_September_2015.pdf",
+      "sha256": "1b5f088ce61a6207e99702660ad847f4917e2423be76857640a85654f61d44f9",
+      "etag": null,
+      "last_modified": "Thu, 11 May 2023 16:25:09 GMT",
+      "content_length": "420518"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/JSIG_2016April11_Final_(53Rev4).pdf": {
+      "inferred_filename": "JSIG_2016April11_Final_(53Rev4).pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 11 May 2023 16:08:07 GMT",
+      "content_length": "4512094"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/USI001504-26%20Signed%20Request%20Letter%20Sep%2029%202026.pdf": {
+      "inferred_filename": "USI001504-26 Signed Request Letter Sep 29 2026.pdf",
+      "sha256": "ff4d7c9c7b8529ea88f553c7d4b482b717cf1455eeae133ad38366aea8516123",
+      "etag": null,
+      "last_modified": "Wed, 21 Oct 2026 12:39:49 GMT",
+      "content_length": "443851"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/How_to_Manage_a_Contamination_091103.pdf?ver=raXTQpir0MnhwO2L2JutHw%3d%3d": {
+      "inferred_filename": "How_to_Manage_a_Contamination_091103.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 11 May 2023 16:30:16 GMT",
+      "content_length": "361839"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/security_seals.pdf?ver=i6Y3KL68i-2YB4zhrjfUcA%3d%3d": {
+      "inferred_filename": "security_seals.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 11 May 2023 16:30:18 GMT",
+      "content_length": "343265"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/Test_Equipment_031303.pdf?ver=sS09nzu5KAgrG0aleGAZhA%3d%3d": {
+      "inferred_filename": "Test_Equipment_031303.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 11 May 2023 16:30:18 GMT",
+      "content_length": "172023"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/security-incident-job-aid%20(1).pdf?ver=PloumXEUfGY1xuVz9UkwWw%3d%3d": {
+      "inferred_filename": "security-incident-job-aid (1).pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 11 May 2023 16:30:29 GMT",
+      "content_length": "2459320"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/ISL%20Insider%20Threat%20Final%202026-01_rev.pdf": {
+      "inferred_filename": "ISL Insider Threat Final 2026-01_rev.pdf",
+      "sha256": "efaab8bc2322ce304376aab74b7cd884f2f7ed5fbe87aba5c7ca639d35bf2d61",
+      "etag": null,
+      "last_modified": "Wed, 05 Aug 2026 12:59:22 GMT",
+      "content_length": "201944"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/ISL_2024_02_eQIP_to_e_APP.pdf": {
+      "inferred_filename": "ISL_2024_02_eQIP_to_e_APP.pdf",
+      "sha256": "81aa5276938e5ca6433a2f371788df430bfd7cec57e944b278b14829c0422ee6",
+      "etag": null,
+      "last_modified": "Fri, 25 Jul 2025 20:22:47 GMT",
+      "content_length": "260655"
+    },
     "https://open.defense.gov/Portals/23/Documents/ISL%202024-01%20Use%20of%20Cloud%20Service%20Offerings%201-25-2024.pdf?ver=K_w2os9ma9TU1IBn1rE-Dg%3d%3d": {
       "inferred_filename": "ISL 2024-01 Use of Cloud Service Offerings 1-25-2024.pdf",
       "sha256": null,
       "etag": null,
       "last_modified": "Wed, 31 Jan 2024 20:29:27 GMT",
       "content_length": "924136"
+    },
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/ISL2021-02_SEAD-3_052024_v2.pdf": {
+      "inferred_filename": "ISL2021-02_SEAD-3_052024_v2.pdf",
+      "sha256": "407bfdec686b90932c34a1729d022ebf4e9145cc43060ed24135836a2b3993ce",
+      "etag": null,
+      "last_modified": "Wed, 10 Dec 2025 14:28:30 GMT",
+      "content_length": "712299"
     },
     "https://www.dcsa.mil/Portals/128/Documents/about/err/DCSA%20Strategic%20Execution%20Plan.pdf": {
       "inferred_filename": "DCSA Strategic Execution Plan.pdf",
@@ -20,6 +244,38 @@
   },
   "document_urls": [
     "https://open.defense.gov/Portals/23/Documents/ISL%202024-01%20Use%20of%20Cloud%20Service%20Offerings%201-25-2024.pdf?ver=K_w2os9ma9TU1IBn1rE-Dg%3d%3d",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/CNSSI_7003_PDS_September_2015.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/DSS_CTO_10-133_Guidance_Checklist.pdf?ver=uVE9VuYaUbR8ndEPgg7v1w%3d%3d",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/How_to_Manage_a_Contamination_091103.pdf?ver=raXTQpir0MnhwO2L2JutHw%3d%3d",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/JSIG_2016April11_Final_(53Rev4).pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/NSCAP-v2-4.pdf?ver=pdwWM3d9UV317iqbUyjM3Q%3d%3d",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/PDS_Installation_Plan_Request.pdf?ver=S5oC77KIT40hoAENlUWu9g%3d%3d",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/PROTECTED_DISTRIBUTION_SYSTEM_CHECKLIST-October_12_2016.pdf?ver=CMBxQvr-RvVRFrcGKd0p7A%3d%3d",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/PROTECTED_DISTRIBUTION_SYSTEM_REQUIREMENTS_July_%202016.pdf?ver=t8Vq0H7xyCEKGkZjxBRp2A%3d%3d",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/Sample_SIPR_DSS_CTO_10-133_POAM.pdf?ver=VIv00EAslRCh99gjuTHRYA%3d%3d",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/Test_Equipment_031303.pdf?ver=sS09nzu5KAgrG0aleGAZhA%3d%3d",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/USI001504-26%20Signed%20Request%20Letter%20Sep%2029%202026.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/security-incident-job-aid%20(1).pdf?ver=PloumXEUfGY1xuVz9UkwWw%3d%3d",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/security_seals.pdf?ver=i6Y3KL68i-2YB4zhrjfUcA%3d%3d",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Common_Security_Services_Agreement.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Conditional%20Eligibility%20Determinations%20Industry%20Fact%20Sheet%20Final.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Contractor%20Request%20Template%20FINAL%20Version%201January2026.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/DCSA%20Form%20147%20with%20Comment%20Capability.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/DCSA%20Implementation%20Roadmap%20FINAL%20Version%201January2026.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/DCSA_147_June2025_FSO_Guide_to_Complete_Form.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/FSO%20Workflow%20Job%20Aid%20FINAL%20Version%201January2026.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Guidance%20for%20DISS%20Management%20Final%2020250127.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/ISL%20Insider%20Threat%20Final%202026-01_rev.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/ISL2021-02_SEAD-3_052024_v2.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/ISL_2024_02_eQIP_to_e_APP.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Insider%20Threat%20Training%20Information%20Paper%20May2025.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Insider%20Threat%20Training%20for%20Cleared%20Industry%20Slick%20Sheet%20May2025.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/NATO%20Briefing%20Job%20Aid%20Final%20v1.0%20(September%202025).pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/SF328-18b.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/SMO%20Slick%20Sheet%20Final%20v%202.0%20(November%202025).pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Self-Inspection_Handbook_NISP.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Self_Inspection_Handbook_NISP_print.pdf",
+    "https://www.dcsa.mil/Portals/128/Documents/IS/NCCS/GAM_Appointment_Letter.pdf?ver=pZJLj8kgHp0Fu3N_aPA3rg%3d%3d",
     "https://www.dcsa.mil/Portals/128/Documents/about/err/DCSA%20Strategic%20Execution%20Plan.pdf"
   ],
   "pages": [
@@ -31,7 +287,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/NISP-Tools-Resources/NISP-Resources/",
       "redirect_chain": [],
-      "sha256": "5b895f962e8fa64403fa964d9fd87b3218aae7e1e8bdd49bd0d6eaa420ee0862"
+      "sha256": "d3b5585e1fb31a6204cadd4ba0c03cce4f5c09883be2f4bb8f9f1c0776da78d3"
     }
   ]
 }

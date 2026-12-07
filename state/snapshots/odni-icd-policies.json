@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "odni-icd-policies",
-  "scanned_at": "2026-12-02T15:19:10Z",
+  "scanned_at": "2026-12-04T10:15:33Z",
   "documents": {
     "https://archive.dni.gov/files/documents/ICD/ICD_126-Implementation-Procedures-for-SIGINT-Redress-Mechanism.pdf": {
       "inferred_filename": "ICD_126-Implementation-Procedures-for-SIGINT-Redress-Mechanism.pdf",
@@ -10,28 +10,28 @@
       "last_modified": "Tue, 13 Jan 2026 14:39:54 GMT",
       "content_length": "231131"
     },
-    "https://www.odni.gov/download/13208/?tmstv=1796149521": {
+    "https://www.odni.gov/download/13208/?tmstv=1796306903": {
       "inferred_filename": "13208",
       "sha256": null,
       "etag": "\"1479dd-6513f07357f80\"",
       "last_modified": "Thu, 07 May 2026 19:10:06 GMT",
       "content_length": "1341917"
     },
-    "https://www.odni.gov/download/13202/?tmstv=1796149521": {
+    "https://www.odni.gov/download/13202/?tmstv=1796306903": {
       "inferred_filename": "13202",
       "sha256": null,
       "etag": "\"1a9a8b-6513f08853100\"",
       "last_modified": "Thu, 07 May 2026 19:10:28 GMT",
       "content_length": "1743499"
     },
-    "https://www.odni.gov/download/13205/?tmstv=1796149521": {
+    "https://www.odni.gov/download/13205/?tmstv=1796306903": {
       "inferred_filename": "13205",
       "sha256": null,
       "etag": "\"2467fd-6513f061394c0\"",
       "last_modified": "Thu, 07 May 2026 19:09:47 GMT",
       "content_length": "2385917"
     },
-    "https://www.odni.gov/download/14340/?tmstv=1796149521": {
+    "https://www.odni.gov/download/14340/?tmstv=1796306903": {
       "inferred_filename": "14340",
       "sha256": null,
       "etag": "\"508ea-65dcb566d1e80\"",
@@ -41,10 +41,10 @@
   },
   "document_urls": [
     "https://archive.dni.gov/files/documents/ICD/ICD_126-Implementation-Procedures-for-SIGINT-Redress-Mechanism.pdf",
-    "https://www.odni.gov/download/13202/?tmstv=1796149521",
-    "https://www.odni.gov/download/13205/?tmstv=1796149521",
-    "https://www.odni.gov/download/13208/?tmstv=1796149521",
-    "https://www.odni.gov/download/14340/?tmstv=1796149521"
+    "https://www.odni.gov/download/13202/?tmstv=1796306903",
+    "https://www.odni.gov/download/13205/?tmstv=1796306903",
+    "https://www.odni.gov/download/13208/?tmstv=1796306903",
+    "https://www.odni.gov/download/14340/?tmstv=1796306903"
   ],
   "pages": [
     {
@@ -55,7 +55,7 @@
       "content_length": "",
       "final_url": "https://www.odni.gov/accountability/",
       "redirect_chain": [],
-      "sha256": "404c71988a199a2e79bc4886c9d39ea909d59a8712e848766ca5d6515a1b162b"
+      "sha256": "256120389b1527c878eedb51147486e0c3a72e1e63f7afe550d48dee7be825c5"
     }
   ]
 }

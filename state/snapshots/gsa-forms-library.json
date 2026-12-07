@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "gsa-forms-library",
-  "scanned_at": "2026-12-02T15:13:28Z",
+  "scanned_at": "2026-12-04T10:49:04Z",
   "documents": {
     "https://www.gsa.gov/system/files/2024-06/SF312-23.pdf": {
       "inferred_filename": "SF312-23.pdf",
@@ -70,72 +70,72 @@
     {
       "url": "https://www.gsa.gov/forms-library",
       "content_type": "text/html",
-      "etag": "\"1796224324\"",
-      "last_modified": "Wed, 02 Dec 2026 15:12:04 GMT",
-      "content_length": "1070851",
+      "etag": "\"1796379359\"",
+      "last_modified": "Fri, 04 Dec 2026 10:15:59 GMT",
+      "content_length": "1070679",
       "final_url": "https://www.gsa.gov/forms-library",
       "redirect_chain": [],
-      "sha256": "002471848de8cef0ba81aaf7a16649b85907359bc9449ad96be47ebfb02d08da"
+      "sha256": "b285ab16fb9cffbd4dcb2852ef3b5b7929b42ccc1b0e0ddcb46c0eabe477391e"
     },
     {
       "url": "https://www.gsa.gov/reference/forms/classified-information-nondisclosure-agreement-1",
       "content_type": "text/html",
-      "etag": "\"1796222339\"",
-      "last_modified": "Wed, 02 Dec 2026 14:38:59 GMT",
-      "content_length": "165153",
+      "etag": "\"1796380712\"",
+      "last_modified": "Fri, 04 Dec 2026 10:38:32 GMT",
+      "content_length": "164981",
       "final_url": "https://www.gsa.gov/reference/forms/classified-information-nondisclosure-agreement-1",
       "redirect_chain": [],
-      "sha256": "bca726ae89c1bd83887380a82905ee6021344e61ba07f5f902ab00893689e7d3"
+      "sha256": "8bd967201773799365c54b46416a766399192b82155cb1cd3a415e93c9faf1e2"
     },
     {
       "url": "https://www.gsa.gov/reference/forms/certificate-pertaining-to-foreign-interests",
       "content_type": "text/html",
-      "etag": "\"1796222341\"",
-      "last_modified": "Wed, 02 Dec 2026 14:39:01 GMT",
-      "content_length": "167269",
+      "etag": "\"1796380122\"",
+      "last_modified": "Fri, 04 Dec 2026 10:28:42 GMT",
+      "content_length": "167097",
       "final_url": "https://www.gsa.gov/reference/forms/certificate-pertaining-to-foreign-interests",
       "redirect_chain": [],
-      "sha256": "ec298a478465fb185c4edbca48c85eed020aaf72891952590a195c6077c1c257"
+      "sha256": "e99db5c1399029a0423ad70ac08c1562fc9ae609e8d4b7bf2bdacbcb37b05b51"
     },
     {
       "url": "https://www.gsa.gov/reference/forms/security-container-information",
       "content_type": "text/html",
-      "etag": "\"1796222344\"",
-      "last_modified": "Wed, 02 Dec 2026 14:39:04 GMT",
-      "content_length": "166414",
+      "etag": "\"1796381401\"",
+      "last_modified": "Fri, 04 Dec 2026 10:50:01 GMT",
+      "content_length": "166242",
       "final_url": "https://www.gsa.gov/reference/forms/security-container-information",
       "redirect_chain": [],
-      "sha256": "867db37cb633a96f8ee55bc171e43d8ab235d23fe17b114ce8e4de29986c4786"
+      "sha256": "850bb0fde9363628d7c120d40bd32b41e008e29e0cf372802af5c3e4871e27a0"
     },
     {
       "url": "https://www.gsa.gov/reference/forms/activity-security-checklist",
       "content_type": "text/html",
-      "etag": "\"1796222299\"",
-      "last_modified": "Wed, 02 Dec 2026 14:38:19 GMT",
-      "content_length": "165055",
+      "etag": "\"1796379416\"",
+      "last_modified": "Fri, 04 Dec 2026 10:16:56 GMT",
+      "content_length": "164883",
       "final_url": "https://www.gsa.gov/reference/forms/activity-security-checklist",
       "redirect_chain": [],
-      "sha256": "71859960da82da202c7a9df3d074dc5f2c9c0dbdffcb17ddcc913caa0b37771c"
+      "sha256": "dce1b1ad41e468179183d5359c5753e2348be3942c62d3a5f248e9167b647750"
     },
     {
       "url": "https://www.gsa.gov/reference/forms/security-container-check-sheet",
       "content_type": "text/html",
-      "etag": "\"1796222348\"",
-      "last_modified": "Wed, 02 Dec 2026 14:39:08 GMT",
-      "content_length": "165026",
+      "etag": "\"1796381404\"",
+      "last_modified": "Fri, 04 Dec 2026 10:50:04 GMT",
+      "content_length": "164854",
       "final_url": "https://www.gsa.gov/reference/forms/security-container-check-sheet",
       "redirect_chain": [],
-      "sha256": "b6b603f5e09df5e88e123b47364dc92d5e0a4226941a6a474297a4369e8d581c"
+      "sha256": "0e8345855ee7c2b62a7958dc076d8f34177660f77f0d23008e5d07fcc3343c03"
     },
     {
       "url": "https://www.gsa.gov/reference/forms/financial-disclosure-report",
       "content_type": "text/html",
-      "etag": "\"1796222350\"",
-      "last_modified": "Wed, 02 Dec 2026 14:39:10 GMT",
-      "content_length": "164988",
+      "etag": "\"1796381406\"",
+      "last_modified": "Fri, 04 Dec 2026 10:50:06 GMT",
+      "content_length": "164816",
       "final_url": "https://www.gsa.gov/reference/forms/financial-disclosure-report",
       "redirect_chain": [],
-      "sha256": "834286098a94bf8680d9a014902d25152a77aeea2c5d53d4d9609857bef40abd"
+      "sha256": "96b1c0bfd2d361b56a5f5184836716cb2a97006631f12963ffd79e4b16aa0c8b"
     }
   ]
 }

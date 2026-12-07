@@ -14,6 +14,7 @@ from library_custodian.runner import (
     EXIT_SOURCE_ERROR,
     render_text_summary,
     run_scheduled_job,
+    source_health,
 )
 from library_custodian.schedule import (
     Job,
@@ -434,6 +435,31 @@ class ScheduledRunTests(unittest.TestCase):
 
             self.assertEqual(code, EXIT_NO_FINDINGS)
             self.assertEqual(summary["sources_errored"], [])
+
+
+class SourceHealthTests(unittest.TestCase):
+    """Which sources fail a scan (owner, 2026-12-07: fix the errors that stop the pipeline)."""
+
+    def _source(self, **fields) -> dict:
+        return {"source_id": "opm-chcoc-memos", "status": "ok", "pages_scanned": 1, "documents_seen": 0,
+                "out_of_scope": 0, "unverified_documents": [], "verification_errors": [], **fields}
+
+    def test_a_page_listing_only_out_of_scope_documents_is_complete(self) -> None:
+        # OPM's CHCO Council page, 2026-12-07: ten memos, none on a watched subject
+        errored, _ = source_health([self._source(out_of_scope=10)])
+        self.assertEqual(errored, [])
+
+    def test_a_page_listing_nothing_at_all_still_fails(self) -> None:
+        errored, _ = source_health([self._source()])
+        self.assertEqual(errored, ["opm-chcoc-memos"])
+
+    def test_no_page_read_still_fails(self) -> None:
+        errored, _ = source_health([self._source(pages_scanned=0, out_of_scope=10)])
+        self.assertEqual(errored, ["opm-chcoc-memos"])
+
+    def test_a_probe_error_still_fails(self) -> None:
+        errored, _ = source_health([self._source(documents_seen=3, verification_errors=[{"url": "u", "error": "404"}])])
+        self.assertEqual(errored, ["opm-chcoc-memos"])
 
 
 class DoctorJobTests(unittest.TestCase):
