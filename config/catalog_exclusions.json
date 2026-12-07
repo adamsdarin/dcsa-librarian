@@ -21,6 +21,30 @@
       "decided_at": "2026-12-04",
       "decided_by": "Claude (Policy Watch R39 setup)",
       "source_id": "cdse-job-aids-insider-threat"
+    },
+    {
+      "url": "https://www.dcsa.mil/Portals/128/Documents/pv/GovHRSec/FINs/FY21/FIN_21-02.pdf",
+      "reason": "Expired rate notice: FIN 21-02 gives DCSA billing rates for FY 2022 and 2023, and those fiscal years have ended",
+      "decided_at": "2026-12-07",
+      "decided_by": "owner, in chat 2026-12-07",
+      "title": "FIN 21-02",
+      "source_id": "dcsa-personnel-vetting"
+    },
+    {
+      "url": "https://www.dcsa.mil/Portals/128/Documents/about/err/FIN%2023-03%20-%20FY24%20and%20FY25%20Products%20and%20Services%20Billing%20Rates.pdf",
+      "reason": "Expired rate notice: FIN 23-03 gives DCSA billing rates for FY 2024 and 2025, and those fiscal years have ended",
+      "decided_at": "2026-12-07",
+      "decided_by": "owner, in chat 2026-12-07",
+      "title": "FIN 23-03",
+      "source_id": "dcsa-personnel-vetting"
+    },
+    {
+      "url": "https://www.dcsa.mil/Portals/128/Documents/about/err/FIN_24-01_FY25_and_FY26_Billing_Rates.pdf",
+      "reason": "Expired rate notice: FIN 24-01 gives DCSA billing rates for FY 2025 and 2026, and those fiscal years have ended",
+      "decided_at": "2026-12-07",
+      "decided_by": "owner, in chat 2026-12-07",
+      "title": "FIN 24-01",
+      "source_id": "dcsa-personnel-vetting"
     }
   ]
 }
