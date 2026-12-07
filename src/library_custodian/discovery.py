@@ -253,13 +253,17 @@ def load_snapshot_documents(snapshot_path: Path) -> dict[str, dict[str, Any]] | 
         data = json.loads(snapshot_path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
         return None
+    # Keys go through canonicalize_url again, so a snapshot written before a
+    # canonicalization rule changed (VOLATILE_QUERY_PARAMS) still matches the
+    # documents a new scan reports, instead of reading as one removal and one
+    # new document each.
     documents = data.get("documents")
     if isinstance(documents, dict):
-        return {url: record for url, record in documents.items() if isinstance(record, dict)}
+        return {canonicalize_url(url): record for url, record in documents.items() if isinstance(record, dict)}
     urls = data.get("document_urls")
     if isinstance(urls, list):
         # schema 1 snapshots recorded URLs only: a URL baseline with no fingerprints
-        return {url: {} for url in urls if isinstance(url, str)}
+        return {canonicalize_url(url): {} for url in urls if isinstance(url, str)}
     return None
 
 
@@ -287,6 +291,19 @@ def utc_now() -> str:
 # stay "%20" and not become "%2520".
 URL_SAFE = "/%:@&=+$,;~-._!*'()"
 
+# Query parameters that only defeat a cache and never name a different document.
+# odni.gov adds ?tmstv=<number> to every /download/<id>/ link and changes the
+# number several times a day; kept in the identity, it re-flagged and
+# re-downloaded the same four ODNI documents on most scans (owner, 2026-12-07:
+# "fix the errors with the pipeline so it doesn't get stopped again"). The file is
+# the same with or without it (ICD 712 checked byte for byte, 2026-12-07).
+VOLATILE_QUERY_PARAMS = frozenset({"tmstv"})
+
+
+def _without_volatile_params(query: str) -> str:
+    return "&".join(part for part in query.split("&")
+                    if part and part.split("=", 1)[0].casefold() not in VOLATILE_QUERY_PARAMS)
+
 
 def canonicalize_url(url: str) -> str:
     parts = urllib.parse.urlsplit(url)
@@ -301,7 +318,7 @@ def canonicalize_url(url: str) -> str:
     # Encoding here also collapses the encoded and unencoded spellings of one
     # document into a single identity.
     path = urllib.parse.quote(path, safe=URL_SAFE)
-    query = urllib.parse.quote(parts.query, safe=URL_SAFE + "?")
+    query = urllib.parse.quote(_without_volatile_params(parts.query), safe=URL_SAFE + "?")
     return urllib.parse.urlunsplit((scheme, hostname + port, path, query, ""))
 
 
