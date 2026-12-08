@@ -1,9 +1,13 @@
 from __future__ import annotations
 
+import json
 import re
+import tempfile
 import unittest
+from pathlib import Path
+from unittest import mock
 
-from library_custodian.discovery import canonicalize_url, domain_allowed, extract_links, infer_filename, is_document_link
+from library_custodian.discovery import canonicalize_url, discover, domain_allowed, extract_links, infer_filename, is_document_link
 
 
 class DiscoveryTests(unittest.TestCase):
@@ -179,3 +183,69 @@ class VolatileQueryTests(unittest.TestCase):
             documents = load_snapshot_documents(path)
         self.assertEqual(list(documents), ["https://www.odni.gov/download/13205/"])
         self.assertEqual(documents["https://www.odni.gov/download/13205/"]["last_modified"], "Thu, 07 May 2026 19:09:47 GMT")
+
+
+class ListedAddressTests(unittest.TestCase):
+    """odni.gov answers a header check without tmstv with a web page and no file details.
+
+    Seen on 2026-12-08, after the number was dropped from every address: the four
+    ODNI files could not be checked for replacement in place. The number stays out
+    of a document's identity and in the address requested (owner, 2026-12-08).
+    """
+
+    PAGE = "https://www.odni.gov/policy/"
+    IDENTITY = "https://www.odni.gov/download/13205/"
+
+    class OdniFetcher:
+        number = "1"
+        requested: list[str] = []
+
+        def __init__(self, **_kwargs: object) -> None:
+            pass
+
+        def get(self, url: str, accept: str | None = None) -> tuple[bytes, dict[str, str]]:
+            type(self).requested.append(url)
+            if url == ListedAddressTests.PAGE:
+                body = f'<a href="/download/13205/?tmstv={self.number}">ICD 712</a>'
+                return body.encode(), {"content_type": "text/html", "final_url": url, "etag": "", "last_modified": "", "content_length": ""}
+            return b"%PDF-1.7", self.head(url)
+
+        def head(self, url: str) -> dict[str, str]:
+            type(self).requested.append(url)
+            listed = url.endswith(f"?tmstv={self.number}")
+            return {"content_type": "application/pdf" if listed else "text/html", "etag": "v1" if listed else "",
+                    "last_modified": "", "content_length": "", "final_url": ListedAddressTests.IDENTITY}
+
+    def _scan(self, root: Path, number: str, **kwargs: object) -> dict:
+        self.OdniFetcher.number = number
+        self.OdniFetcher.requested = []
+        registry = root / "registry.json"
+        registry.write_text(json.dumps({"sources": [{
+            "id": "odni", "url": self.PAGE, "allowed_domains": ["odni.gov"],
+            "document_path_patterns": ["/download/"]}]}), encoding="utf-8")
+        with mock.patch("library_custodian.discovery.Fetcher", self.OdniFetcher):
+            return discover(None, registry, root / "state", root / "quarantine", **kwargs)
+
+    def test_a_known_file_is_checked_at_the_listed_address(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            self._scan(root, "1")
+            report = self._scan(root, "2")
+            snapshot = json.loads((root / "state" / "snapshots" / "odni.json").read_text(encoding="utf-8"))
+        self.assertIn(f"{self.IDENTITY}?tmstv=2", self.OdniFetcher.requested)
+        self.assertNotIn(self.IDENTITY, self.OdniFetcher.requested)
+        self.assertEqual(report["sources"][0]["unverified_documents"], [])
+        self.assertEqual(report["sources"][0]["new_urls_since_previous_scan"], [])
+        self.assertEqual(list(snapshot["documents"]), [self.IDENTITY])
+        self.assertEqual(snapshot["documents"][self.IDENTITY]["etag"], "v1")
+        self.assertEqual(report["sources"][0]["changed_since_previous_scan"], [])
+
+    def test_a_download_uses_the_listed_address_and_records_the_identity(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            report = self._scan(Path(temp), "3", download=True)
+            [package] = Path(temp, "quarantine").rglob("*.intake.json")
+            intake = json.loads(package.read_text(encoding="utf-8"))
+        self.assertIn(f"{self.IDENTITY}?tmstv=3", self.OdniFetcher.requested)
+        self.assertNotIn(self.IDENTITY, self.OdniFetcher.requested)
+        self.assertEqual(intake["requested_source_uri"], self.IDENTITY)
+        self.assertEqual(report["sources"][0]["verification_errors"], [])

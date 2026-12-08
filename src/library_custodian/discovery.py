@@ -296,7 +296,10 @@ URL_SAFE = "/%:@&=+$,;~-._!*'()"
 # number several times a day; kept in the identity, it re-flagged and
 # re-downloaded the same four ODNI documents on most scans (owner, 2026-12-07:
 # "fix the errors with the pipeline so it doesn't get stopped again"). The file is
-# the same with or without it (ICD 712 checked byte for byte, 2026-12-07).
+# the same with or without it (ICD 712 checked byte for byte, 2026-12-07). A
+# header check is not the same: without the number odni.gov answers a HEAD with a
+# web page and no file details, so a listing's links are still requested as listed
+# (extract_links "request_url"; owner, 2026-12-08).
 VOLATILE_QUERY_PARAMS = frozenset({"tmstv"})
 
 
@@ -305,7 +308,9 @@ def _without_volatile_params(query: str) -> str:
                     if part and part.split("=", 1)[0].casefold() not in VOLATILE_QUERY_PARAMS)
 
 
-def canonicalize_url(url: str) -> str:
+def canonicalize_url(url: str, keep_volatile: bool = False) -> str:
+    """One spelling per document. ``keep_volatile`` leaves VOLATILE_QUERY_PARAMS in,
+    for the address to request rather than the document's identity."""
     parts = urllib.parse.urlsplit(url)
     scheme = parts.scheme.casefold()
     hostname = (parts.hostname or "").casefold()
@@ -318,7 +323,8 @@ def canonicalize_url(url: str) -> str:
     # Encoding here also collapses the encoded and unencoded spellings of one
     # document into a single identity.
     path = urllib.parse.quote(path, safe=URL_SAFE)
-    query = urllib.parse.quote(_without_volatile_params(parts.query), safe=URL_SAFE + "?")
+    query = parts.query if keep_volatile else _without_volatile_params(parts.query)
+    query = urllib.parse.quote(query, safe=URL_SAFE + "?")
     return urllib.parse.urlunsplit((scheme, hostname + port, path, query, ""))
 
 
@@ -373,11 +379,16 @@ def extract_links(html: str, base_url: str) -> list[dict[str, str]]:
     results: list[dict[str, str]] = []
     seen: set[str] = set()
     for item in parser.links:
-        absolute = canonicalize_url(urllib.parse.urljoin(base_url, item["href"]))
+        joined = urllib.parse.urljoin(base_url, item["href"])
+        absolute = canonicalize_url(joined)
         if absolute in seen:
             continue
         seen.add(absolute)
-        results.append({"url": absolute, "text": item["text"]})
+        link = {"url": absolute, "text": item["text"]}
+        listed = canonicalize_url(joined, keep_volatile=True)
+        if listed != absolute:
+            link["request_url"] = listed
+        results.append(link)
     return results
 
 
@@ -939,6 +950,8 @@ def discover(
             intake_packages: list[str] = []
             for link in documents:
                 filename = infer_filename(link["url"], link["text"])
+                # what is asked for; item.url stays the document's identity
+                request_url = link.get("request_url") or link["url"]
                 exclusion = exclusions.get(link["url"])
                 if exclusion is not None:
                     status = "excluded_from_scope"
@@ -984,7 +997,7 @@ def discover(
                     # Known by name only: the library holds these bytes with no URL on
                     # record. Fetch once and keep the URL only on an exact byte match.
                     try:
-                        data, metadata = fetcher.get(item.url)
+                        data, metadata = fetcher.get(request_url)
                     except Exception as exc:
                         verification_errors.append({"url": item.url, "error": f"{type(exc).__name__}: {exc}"})
                     else:
@@ -1002,7 +1015,7 @@ def discover(
                     # a 404 here once stopped the scan before it reached the VOI list
                     # (2026-11-15). The failure is reported and the scan goes on.
                     try:
-                        data, metadata = fetcher.get(item.url)
+                        data, metadata = fetcher.get(request_url)
                     except Exception as exc:
                         verification_errors.append({"url": item.url, "error": f"{type(exc).__name__}: {exc}"})
                     else:
@@ -1026,7 +1039,7 @@ def discover(
                     # A document already in the manifest can still be revised in
                     # place. Probe its headers so a same-URL revision is visible.
                     try:
-                        headers = fetcher.head(item.url)
+                        headers = fetcher.head(request_url)
                     except Exception as exc:
                         verification_errors.append({"url": item.url, "error": f"{type(exc).__name__}: {exc}"})
                     else:
@@ -1060,7 +1073,7 @@ def discover(
                     data = None
                     if download and source_acquire and status != "detect_only" and not item.downloaded_path:
                         try:
-                            data, metadata = fetcher.get(item.url)
+                            data, metadata = fetcher.get(request_url)
                         except Exception as exc:
                             verification_errors.append({"url": item.url, "error": f"{type(exc).__name__}: {exc}"})
                     if data is not None:
