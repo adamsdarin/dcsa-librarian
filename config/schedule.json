@@ -85,6 +85,7 @@
       "days_of_month": "*",
       "sources": [
         "dcsa-niss-isls",
+        "dcsa-nisp-resources",
         "dcsa-ncso",
         "dcsa-personnel-vetting",
         "ecfr-amendments",
