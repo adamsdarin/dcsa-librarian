@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "discards": [
+    {
+      "file": "20261203T123349Z/odni-icd-policies/ICD-124.pdf",
+      "source_url": "https://www.odni.gov/download/13208/?tmstv=1796227970",
+      "source_sha256": "b18865ad896b2440118bcef4f036e892e3111b173f7bbe14b94561d36d6d8739",
+      "reason": "Owner, 2026-12-13: 'Remove the duplicates' (decision odni-held-duplicates). One of three identical sets of the four ODNI baseline files that odni.gov's changing tmstv link number caused to be downloaded again; not back-filled, the documents stay watched.",
+      "decided_by": "owner",
+      "decided_at": "2026-12-13",
+      "source_id": "odni-icd-policies"
+    },
+    {
+      "file": "20261203T123349Z/odni-icd-policies/ICD-711.pdf",
+      "source_url": "https://www.odni.gov/download/13202/?tmstv=1796227970",
+      "source_sha256": "cf386e097dc324c4bc28bfefb047e876e796f694473016240e37ba9f15fe473c",
+      "reason": "Owner, 2026-12-13: 'Remove the duplicates' (decision odni-held-duplicates). One of three identical sets of the four ODNI baseline files that odni.gov's changing tmstv link number caused to be downloaded again; not back-filled, the documents stay watched.",
+      "decided_by": "owner",
+      "decided_at": "2026-12-13",
+      "source_id": "odni-icd-policies"
+    },
+    {
+      "file": "20261203T123349Z/odni-icd-policies/ICD-712.pdf",
+      "source_url": "https://www.odni.gov/download/13205/?tmstv=1796227970",
+      "source_sha256": "f8b058685bbd75452929fac23ca22ca699a61d03f53e8dc892688e215999bd2e",
+      "reason": "Owner, 2026-12-13: 'Remove the duplicates' (decision odni-held-duplicates). One of three identical sets of the four ODNI baseline files that odni.gov's changing tmstv link number caused to be downloaded again; not back-filled, the documents stay watched.",
+      "decided_by": "owner",
+      "decided_at": "2026-12-13",
+      "source_id": "odni-icd-policies"
+    },
+    {
+      "file": "20261203T123349Z/odni-icd-policies/NEPA-Procedures-final-signed.pdf",
+      "source_url": "https://www.odni.gov/download/14340/?tmstv=1796227970",
+      "source_sha256": "5d22d83da4f2517ad8e7161d1df85f7afd421338316615e9d0e7ff6d6bea02e2",
+      "reason": "Owner, 2026-12-13: 'Remove the duplicates' (decision odni-held-duplicates). One of three identical sets of the four ODNI baseline files that odni.gov's changing tmstv link number caused to be downloaded again; not back-filled, the documents stay watched.",
+      "decided_by": "owner",
+      "decided_at": "2026-12-13",
+      "source_id": "odni-icd-policies"
+    },
+    {
+      "file": "20261203T155635Z/odni-icd-policies/ICD-124.pdf",
+      "source_url": "https://www.odni.gov/download/13208/?tmstv=1796306903",
+      "source_sha256": "b18865ad896b2440118bcef4f036e892e3111b173f7bbe14b94561d36d6d8739",
+      "reason": "Owner, 2026-12-13: 'Remove the duplicates' (decision odni-held-duplicates). One of three identical sets of the four ODNI baseline files that odni.gov's changing tmstv link number caused to be downloaded again; not back-filled, the documents stay watched.",
+      "decided_by": "owner",
+      "decided_at": "2026-12-13",
+      "source_id": "odni-icd-policies"
+    },
+    {
+      "file": "20261203T155635Z/odni-icd-policies/ICD-711.pdf",
+      "source_url": "https://www.odni.gov/download/13202/?tmstv=1796306903",
+      "source_sha256": "cf386e097dc324c4bc28bfefb047e876e796f694473016240e37ba9f15fe473c",
+      "reason": "Owner, 2026-12-13: 'Remove the duplicates' (decision odni-held-duplicates). One of three identical sets of the four ODNI baseline files that odni.gov's changing tmstv link number caused to be downloaded again; not back-filled, the documents stay watched.",
+      "decided_by": "owner",
+      "decided_at": "2026-12-13",
+      "source_id": "odni-icd-policies"
+    },
+    {
+      "file": "20261203T155635Z/odni-icd-policies/ICD-712.pdf",
+      "source_url": "https://www.odni.gov/download/13205/?tmstv=1796306903",
+      "source_sha256": "f8b058685bbd75452929fac23ca22ca699a61d03f53e8dc892688e215999bd2e",
+      "reason": "Owner, 2026-12-13: 'Remove the duplicates' (decision odni-held-duplicates). One of three identical sets of the four ODNI baseline files that odni.gov's changing tmstv link number caused to be downloaded again; not back-filled, the documents stay watched.",
+      "decided_by": "owner",
+      "decided_at": "2026-12-13",
+      "source_id": "odni-icd-policies"
+    },
+    {
+      "file": "20261203T155635Z/odni-icd-policies/NEPA-Procedures-final-signed.pdf",
+      "source_url": "https://www.odni.gov/download/14340/?tmstv=1796306903",
+      "source_sha256": "5d22d83da4f2517ad8e7161d1df85f7afd421338316615e9d0e7ff6d6bea02e2",
+      "reason": "Owner, 2026-12-13: 'Remove the duplicates' (decision odni-held-duplicates). One of three identical sets of the four ODNI baseline files that odni.gov's changing tmstv link number caused to be downloaded again; not back-filled, the documents stay watched.",
+      "decided_by": "owner",
+      "decided_at": "2026-12-13",
+      "source_id": "odni-icd-policies"
+    },
+    {
+      "file": "20261207T103022Z/odni-icd-policies/ICD-124.pdf",
+      "source_url": "https://www.odni.gov/download/13208/?tmstv=1796564300",
+      "source_sha256": "b18865ad896b2440118bcef4f036e892e3111b173f7bbe14b94561d36d6d8739",
+      "reason": "Owner, 2026-12-13: 'Remove the duplicates' (decision odni-held-duplicates). One of three identical sets of the four ODNI baseline files that odni.gov's changing tmstv link number caused to be downloaded again; not back-filled, the documents stay watched.",
+      "decided_by": "owner",
+      "decided_at": "2026-12-13",
+      "source_id": "odni-icd-policies"
+    },
+    {
+      "file": "20261207T103022Z/odni-icd-policies/ICD-711.pdf",
+      "source_url": "https://www.odni.gov/download/13202/?tmstv=1796564300",
+      "source_sha256": "cf386e097dc324c4bc28bfefb047e876e796f694473016240e37ba9f15fe473c",
+      "reason": "Owner, 2026-12-13: 'Remove the duplicates' (decision odni-held-duplicates). One of three identical sets of the four ODNI baseline files that odni.gov's changing tmstv link number caused to be downloaded again; not back-filled, the documents stay watched.",
+      "decided_by": "owner",
+      "decided_at": "2026-12-13",
+      "source_id": "odni-icd-policies"
+    },
+    {
+      "file": "20261207T103022Z/odni-icd-policies/ICD-712.pdf",
+      "source_url": "https://www.odni.gov/download/13205/?tmstv=1796564300",
+      "source_sha256": "f8b058685bbd75452929fac23ca22ca699a61d03f53e8dc892688e215999bd2e",
+      "reason": "Owner, 2026-12-13: 'Remove the duplicates' (decision odni-held-duplicates). One of three identical sets of the four ODNI baseline files that odni.gov's changing tmstv link number caused to be downloaded again; not back-filled, the documents stay watched.",
+      "decided_by": "owner",
+      "decided_at": "2026-12-13",
+      "source_id": "odni-icd-policies"
+    },
+    {
+      "file": "20261207T103022Z/odni-icd-policies/NEPA-Procedures-final-signed.pdf",
+      "source_url": "https://www.odni.gov/download/14340/?tmstv=1796564300",
+      "source_sha256": "5d22d83da4f2517ad8e7161d1df85f7afd421338316615e9d0e7ff6d6bea02e2",
+      "reason": "Owner, 2026-12-13: 'Remove the duplicates' (decision odni-held-duplicates). One of three identical sets of the four ODNI baseline files that odni.gov's changing tmstv link number caused to be downloaded again; not back-filled, the documents stay watched.",
+      "decided_by": "owner",
+      "decided_at": "2026-12-13",
+      "source_id": "odni-icd-policies"
+    }
+  ]
+}
