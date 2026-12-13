@@ -78,6 +78,32 @@ refused; five refusals in a row stop the run. `--cdp-url http://127.0.0.1:9222`
 attaches to a Chrome you started with `--remote-debugging-port=9222` if a launched
 one is challenged.
 
+## Quarantine keeps a download only until the library holds it
+
+Quarantine is where a download waits for the Archivist's gated release, not a second
+store. `quarantine-prune` removes a download once the published library holds exactly
+its bytes, and keeps its `.intake.json` (the source record) with a `<file>.released.json`
+marker beside it that names the library record. A download goes only when:
+
+- its bytes hash to its package's `source_sha256`;
+- a record in the library's `documents.jsonl` has that `source_sha256`, and its human
+  file exists with the same size;
+- for `doha-acquire`, the library's `DOHA_CURRENT_PATHS.jsonl` holds its case key, so the
+  Archivist's `doha-intake-plan` counts it as held without reading the file;
+- it and its package are older than `--grace-days` (default 7, the window in which Policy
+  Watch finishes an interrupted run).
+
+Everything else stays, however old, because an unreleased download is work waiting for
+review. A downloading `scheduled-scan` prunes first and reports it as `quarantine_prune`;
+a scan without `--download` changes nothing. A resumed `doha-acquire` run does not fetch
+again a decision with a released marker for its bytes. The library is only read, and a
+read-only file with another link is never made writable.
+
+```powershell
+python custodian.py quarantine-prune --library "<library>"                     # dry run
+python custodian.py quarantine-prune --library "<library>" --apply --output plan.json
+```
+
 ## Related projects
 
 - **DCSA Archivist** (`adamsdarin/dcsa-archivist`) — reviews this project's intake packages, organizes, enriches and indexes the library, and stages approval-gated releases.

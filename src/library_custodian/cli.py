@@ -10,6 +10,7 @@ from zoneinfo import ZoneInfoNotFoundError
 
 from .audit import audit_library
 from .discovery import capture_listing, discover, import_browser_capture, preflight, render_preflight_text
+from .quarantine_retention import DEFAULT_GRACE_DAYS
 from .runner import run_scheduled_job
 from .schedule import RUNNERS, load_schedule, render
 
@@ -110,6 +111,14 @@ def build_parser() -> argparse.ArgumentParser:
     exclude.add_argument("--quarantined", type=Path, help="The quarantined copy to remove; its .intake.json must name the same URL")
     exclude.add_argument("--exclusions", type=Path, default=PROJECT_ROOT / "config" / "catalog_exclusions.json")
     exclude.add_argument("--quarantine-dir", type=Path, default=PROJECT_ROOT / "quarantine")
+
+    prune = commands.add_parser("quarantine-prune", help="Remove quarantined downloads the published library already holds byte for byte; a dry run unless --apply")
+    prune.add_argument("--library", type=Path, required=True)
+    prune.add_argument("--quarantine-dir", type=Path, default=PROJECT_ROOT / "quarantine")
+    prune.add_argument("--apply", action="store_true", help="Remove them; without this nothing changes")
+    prune.add_argument("--grace-days", type=float, default=DEFAULT_GRACE_DAYS,
+                       help=f"Keep anything written in the last N days (default {DEFAULT_GRACE_DAYS:g})")
+    prune.add_argument("--output", type=Path, help="Also write the full plan, every file listed, to this JSON file")
 
     doha = commands.add_parser("doha-provenance", help="Record official DOHA source URLs for library decisions from captured listing pages, and list listed decisions the library lacks")
     doha.add_argument("--library", type=Path, required=True)
@@ -238,6 +247,18 @@ def _run(argv: list[str] | None = None) -> int:
         )
         print(json.dumps(report, indent=2))
         return 0
+    if args.command == "quarantine-prune":
+        from .quarantine_retention import prune, summary
+        try:
+            found = prune(args.quarantine_dir.resolve(), args.library.resolve(), apply_changes=args.apply,
+                          grace_days=args.grace_days)
+        except ValueError as exc:
+            print(f"quarantine-prune refused, nothing changed: {exc}", file=sys.stderr)
+            return 2
+        if args.output:
+            args.output.write_text(json.dumps(found, indent=2) + "\n", encoding="utf-8")
+        print(json.dumps({**summary(found), "would_remove": found["totals"]}, indent=2))
+        return 2 if found.get("result", {}).get("left") else 0
     if args.command == "exclude":
         from .exclusions import record_exclusion
         try:
