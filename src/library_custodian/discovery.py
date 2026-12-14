@@ -952,6 +952,8 @@ def discover(
                 filename = infer_filename(link["url"], link["text"])
                 # what is asked for; item.url stays the document's identity
                 request_url = link.get("request_url") or link["url"]
+                # the file's bytes and headers, when a header check had to download it
+                probed: tuple[bytes, dict[str, str]] | None = None
                 exclusion = exclusions.get(link["url"])
                 if exclusion is not None:
                     status = "excluded_from_scope"
@@ -1043,6 +1045,25 @@ def discover(
                     except Exception as exc:
                         verification_errors.append({"url": item.url, "error": f"{type(exc).__name__}: {exc}"})
                     else:
+                        if not any(headers.get(field) for field in ("etag", "last_modified", "content_length")):
+                            # The header check came back with no file details: odni.gov
+                            # answers a HEAD on /download/<id>/ with a web page. Download
+                            # the file and compare its bytes instead, so the document is
+                            # checked rather than left unverified on every scan (owner,
+                            # 2026-12-13). Nothing is written to quarantine here.
+                            try:
+                                probe_data, headers = fetcher.get(request_url)
+                            except Exception as exc:
+                                verification_errors.append({"url": item.url, "error": f"{type(exc).__name__}: {exc}"})
+                                headers = {}
+                            else:
+                                if (headers.get("content_type") or "").startswith("text/html"):
+                                    # a web page again, not the file: its bytes prove
+                                    # nothing about the document, so it stays unverified
+                                    headers = {}
+                                else:
+                                    probed = (probe_data, headers)
+                                    item.sha256, item.bytes = hashlib.sha256(probe_data).hexdigest(), len(probe_data)
                         item.etag = headers.get("etag") or None
                         item.last_modified = headers.get("last_modified") or None
                         item.content_length = headers.get("content_length") or None
@@ -1071,7 +1092,10 @@ def discover(
                     changed.append({"url": item.url, "inferred_filename": filename, "status": status, "changed_fields": differing,
                                     **({"listing_key": item.listing_key} if item.listing_key else {})})
                     data = None
-                    if download and source_acquire and status != "detect_only" and not item.downloaded_path:
+                    if download and source_acquire and status != "detect_only" and not item.downloaded_path and probed is not None:
+                        # already downloaded for the comparison above
+                        data, metadata = probed
+                    elif download and source_acquire and status != "detect_only" and not item.downloaded_path:
                         try:
                             data, metadata = fetcher.get(request_url)
                         except Exception as exc:

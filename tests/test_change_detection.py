@@ -218,3 +218,89 @@ class ImmutableSourceTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HeaderCheckWithoutDetailsTests(unittest.TestCase):
+    """odni.gov answers a HEAD on /download/<id>/ with a web page and no file details.
+
+    The document is then downloaded and compared by its bytes (owner, 2026-12-13),
+    so it is checked on every scan instead of being reported unverified.
+    """
+
+    class PageOnHeadFetcher(StubFetcher):
+        body = b"%PDF first edition"
+        document_type = "application/pdf"
+
+        def __init__(self, **_kwargs: object) -> None:
+            super().__init__()
+            self.document_gets = 0
+
+        def get(self, url: str) -> tuple[bytes, dict[str, str]]:
+            if url == DOC_URL:
+                self.document_gets += 1
+                cls = type(self)
+                return cls.body, {"content_type": cls.document_type, "etag": "", "last_modified": "",
+                                  "content_length": str(len(cls.body)), "final_url": url}
+            return super().get(url)
+
+        def head(self, url: str) -> dict[str, str]:
+            self.head_calls.append(url)
+            return {"content_type": "text/html", "etag": "", "last_modified": "", "content_length": "", "final_url": url}
+
+    def _scan(self, root: Path, **kwargs: object) -> dict:
+        return discover(root / "library", root / "registry.json", root / "state", root / "quarantine", **kwargs)
+
+    def test_the_file_is_downloaded_and_an_unchanged_one_is_verified(self) -> None:
+        fetcher = self.PageOnHeadFetcher
+        fetcher.body, fetcher.document_type = b"%PDF first edition", "application/pdf"
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            build_library(root)
+            with mock.patch("library_custodian.discovery.Fetcher", fetcher):
+                self._scan(root)
+                second = self._scan(root)
+            source = second["sources"][0]
+            self.assertEqual(source["unverified_documents"], [])
+            self.assertEqual(source["verification_errors"], [])
+            self.assertEqual(source["changed_since_previous_scan"], [])
+            self.assertEqual(second["counts"]["unverified"], 0)
+            snapshot = json.loads((root / "state" / "snapshots" / "dcsa-test.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(snapshot["documents"][DOC_URL]["sha256"]), 64)
+            # a comparison only: nothing is kept
+            self.assertFalse(any((root / "quarantine").rglob("*.pdf")))
+
+    def test_a_replaced_file_is_changed_and_quarantined_from_the_same_download(self) -> None:
+        fetcher = self.PageOnHeadFetcher
+        fetcher.body, fetcher.document_type = b"%PDF first edition", "application/pdf"
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            build_library(root)
+            created: list[StubFetcher] = []
+
+            def make(**kwargs: object) -> StubFetcher:
+                created.append(fetcher(**kwargs))
+                return created[-1]
+
+            with mock.patch("library_custodian.discovery.Fetcher", make):
+                self._scan(root)
+                fetcher.body = b"%PDF second edition, longer"
+                second = self._scan(root, download=True)
+            source = second["sources"][0]
+            self.assertEqual([entry["url"] for entry in source["changed_since_previous_scan"]], [DOC_URL])
+            self.assertIn("sha256", source["changed_since_previous_scan"][0]["changed_fields"])
+            self.assertEqual(len(source["intake_packages"]), 1)
+            held = [path for path in (root / "quarantine").rglob("*") if path.is_file() and not path.name.endswith(".json")]
+            self.assertEqual([path.read_bytes() for path in held], [b"%PDF second edition, longer"])
+            self.assertEqual(created[-1].document_gets, 1)
+
+    def test_a_web_page_in_place_of_the_file_stays_unverified(self) -> None:
+        fetcher = self.PageOnHeadFetcher
+        fetcher.body, fetcher.document_type = b"<html>try again</html>", "text/html"
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            build_library(root)
+            with mock.patch("library_custodian.discovery.Fetcher", fetcher):
+                self._scan(root)
+                second = self._scan(root)
+            self.assertEqual(second["sources"][0]["unverified_documents"], [DOC_URL])
+            self.assertEqual(second["sources"][0]["changed_since_previous_scan"], [])

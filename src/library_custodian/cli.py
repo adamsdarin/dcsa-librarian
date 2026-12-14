@@ -120,6 +120,13 @@ def build_parser() -> argparse.ArgumentParser:
                        help=f"Keep anything written in the last N days (default {DEFAULT_GRACE_DAYS:g})")
     prune.add_argument("--output", type=Path, help="Also write the full plan, every file listed, to this JSON file")
 
+    discard = commands.add_parser("quarantine-discard", help="Remove a quarantined download and record why, without excluding its document: it stays watched")
+    discard.add_argument("--quarantined", type=Path, required=True, help="The quarantined copy to remove; its .intake.json must be beside it")
+    discard.add_argument("--reason", required=True, help="Why it is removed, in words a later reader can check")
+    discard.add_argument("--decided-by", required=True, help="Who decided: the agent or person")
+    discard.add_argument("--record", type=Path, default=PROJECT_ROOT / "config" / "quarantine_discards.json")
+    discard.add_argument("--quarantine-dir", type=Path, default=PROJECT_ROOT / "quarantine")
+
     doha = commands.add_parser("doha-provenance", help="Record official DOHA source URLs for library decisions from captured listing pages, and list listed decisions the library lacks")
     doha.add_argument("--library", type=Path, required=True)
     doha.add_argument("--capture", type=Path, action="append", required=True, help="Listing capture file; repeatable")
@@ -267,6 +274,16 @@ def _run(argv: list[str] | None = None) -> int:
                                       quarantine_dir=args.quarantine_dir.resolve())
         except ValueError as exc:
             print(f"exclude refused, nothing changed: {exc}", file=sys.stderr)
+            return 2
+        print(json.dumps(result, indent=2))
+        return 0
+    if args.command == "quarantine-discard":
+        from .quarantine_discard import discard_quarantined
+        try:
+            result = discard_quarantined(args.quarantine_dir.resolve(), args.quarantined, args.reason, args.decided_by,
+                                         args.record.resolve())
+        except ValueError as exc:
+            print(f"quarantine-discard refused, nothing changed: {exc}", file=sys.stderr)
             return 2
         print(json.dumps(result, indent=2))
         return 0
