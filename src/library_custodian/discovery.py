@@ -954,7 +954,10 @@ def discover(
                 request_url = link.get("request_url") or link["url"]
                 # the file's bytes and headers, when a header check had to download it
                 probed: tuple[bytes, dict[str, str]] | None = None
+                fetch_failed = False
                 exclusion = exclusions.get(link["url"])
+                # first seen on a watch_from_baseline source since its first scan
+                appeared = False
                 if exclusion is not None:
                     status = "excluded_from_scope"
                 elif not source_acquire or link.get("acquire") is False:
@@ -1020,6 +1023,7 @@ def discover(
                         data, metadata = fetcher.get(request_url)
                     except Exception as exc:
                         verification_errors.append({"url": item.url, "error": f"{type(exc).__name__}: {exc}"})
+                        fetch_failed = True
                     else:
                         source_folder = quarantine_run / source_id
                         source_folder.mkdir(parents=True, exist_ok=True)
@@ -1124,7 +1128,11 @@ def discover(
                     last = previous_documents.get(item.url) or (previous_by_key.get(item.listing_key) if item.listing_key else None)
                     if last:
                         record.update({field: last.get(field) for field in FINGERPRINT_FIELDS[:4]})
-                current_documents[item.url] = record
+                # A new file that could not be fetched is left out of the snapshot:
+                # recorded, the next scan would count it as listed before the
+                # watch began and never try it again.
+                if not (appeared and fetch_failed):
+                    current_documents[item.url] = record
                 items.append(item)
                 source_items.append(item)
             baseline_established = previous_documents is not None

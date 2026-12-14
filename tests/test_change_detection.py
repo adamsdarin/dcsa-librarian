@@ -212,6 +212,48 @@ class FailedDownloadOfChangedFileTests(unittest.TestCase):
             self.assertEqual(len(source["intake_packages"]), 1)
 
 
+class FailedDownloadOfNewFileTests(unittest.TestCase):
+    """On a watch_from_baseline source, a new file whose download fails must be tried again."""
+
+    NEW_URL = "https://www.dcsa.mil/docs/new.pdf"
+
+    class FlakyFetcher(StubFetcher):
+        page = PAGE_HTML
+        failing = False
+
+        def get(self, url: str) -> tuple[bytes, dict[str, str]]:
+            if url == PAGE_URL:
+                return type(self).page, super().get(url)[1]
+            if type(self).failing:
+                raise TimeoutError("timed out")
+            return b"%PDF new", {"content_type": "application/pdf", "final_url": url, "etag": "n1",
+                                 "last_modified": "", "content_length": ""}
+
+    def test_the_next_scan_still_counts_it_as_new_and_downloads_it(self) -> None:
+        fetcher = self.FlakyFetcher
+        fetcher.page, fetcher.failing = PAGE_HTML, False
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            library, registry = build_library(root)
+            data = json.loads(registry.read_text(encoding="utf-8"))
+            data["sources"][0]["watch_from_baseline"] = True
+            registry.write_text(json.dumps(data), encoding="utf-8")
+            state, quarantine = root / "state", root / "quarantine"
+
+            with mock.patch("library_custodian.discovery.Fetcher", fetcher):
+                discover(library, registry, state, quarantine, download=True)
+                fetcher.page = PAGE_HTML.replace(b"</body>", b'<a href="/docs/new.pdf">New guide</a></body>')
+                fetcher.failing = True
+                failed = discover(library, registry, state, quarantine, download=True)
+                fetcher.failing = False
+                retried = discover(library, registry, state, quarantine, download=True)
+
+            self.assertEqual([error["url"] for error in failed["sources"][0]["verification_errors"]], [self.NEW_URL])
+            source = retried["sources"][0]
+            self.assertEqual(source["candidates_for_review"], [self.NEW_URL])
+            self.assertEqual(len(source["intake_packages"]), 1)
+
+
 class ImmutableSourceTests(unittest.TestCase):
     """A source whose records never change should never be probed for changes."""
 
