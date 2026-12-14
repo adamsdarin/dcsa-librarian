@@ -1,0 +1,177 @@
+{
+  "schema_version": 2,
+  "source_id": "dodcio-cmmc",
+  "scanned_at": "2026-12-14T08:51:21Z",
+  "documents": {
+    "https://dowcio.war.gov/Portals/0/Documents/CMMC/FAQsv6.pdf": {
+      "inferred_filename": "FAQsv6.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 13 Jul 2026 16:43:53 GMT",
+      "content_length": "446494"
+    },
+    "https://dodcio.defense.gov/Portals/0/Documents/Library/CMMC-ReformMemo.pdf": {
+      "inferred_filename": "CMMC-ReformMemo.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 13 Jul 2026 19:53:27 GMT",
+      "content_length": "443630"
+    },
+    "https://dodcio.defense.gov/Portals/0/Documents/Library/ImplementingSuspensionCMMC-PhaseII.pdf": {
+      "inferred_filename": "ImplementingSuspensionCMMC-PhaseII.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 13 Jul 2026 19:53:27 GMT",
+      "content_length": "753846"
+    },
+    "https://dodcio.defense.gov/Portals/0/Documents/CMMC/FAQsv6.pdf": {
+      "inferred_filename": "FAQsv6.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 13 Jul 2026 16:43:53 GMT",
+      "content_length": "446494"
+    },
+    "https://dodcio.defense.gov/Portals/0/Documents/CMMC/CMMC-101-Nov2025.pdf": {
+      "inferred_filename": "CMMC-101-Nov2025.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 10 Nov 2025 13:45:57 GMT",
+      "content_length": "1232420"
+    },
+    "https://dodcio.defense.gov/Portals/0/Documents/CMMC/ModelOverviewv2.pdf": {
+      "inferred_filename": "ModelOverviewv2.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 25 Oct 2024 16:24:32 GMT",
+      "content_length": "977491"
+    },
+    "https://dodcio.defense.gov/Portals/0/Documents/CMMC/ScopingGuideL1v2.pdf": {
+      "inferred_filename": "ScopingGuideL1v2.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 25 Oct 2024 16:24:31 GMT",
+      "content_length": "589054"
+    },
+    "https://dodcio.defense.gov/Portals/0/Documents/CMMC/AssessmentGuideL1v2.pdf": {
+      "inferred_filename": "AssessmentGuideL1v2.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 25 Oct 2024 16:24:32 GMT",
+      "content_length": "819911"
+    },
+    "https://dodcio.defense.gov/Portals/0/Documents/CMMC/ScopingGuideL2v2.pdf": {
+      "inferred_filename": "ScopingGuideL2v2.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 25 Oct 2024 16:24:32 GMT",
+      "content_length": "699925"
+    },
+    "https://dodcio.defense.gov/Portals/0/Documents/CMMC/AssessmentGuideL2v2.pdf": {
+      "inferred_filename": "AssessmentGuideL2v2.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 25 Oct 2024 16:24:58 GMT",
+      "content_length": "2272014"
+    },
+    "https://dodcio.defense.gov/Portals/0/Documents/CMMC/CMMC-AlignmentNIST-Standards.pdf": {
+      "inferred_filename": "CMMC-AlignmentNIST-Standards.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 03 Mar 2025 20:36:53 GMT",
+      "content_length": "428787"
+    },
+    "https://dodcio.defense.gov/Portals/0/Documents/CMMC/CMMC-SPRS.pdf": {
+      "inferred_filename": "CMMC-SPRS.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 21 Mar 2025 17:58:05 GMT",
+      "content_length": "4020383"
+    }
+  },
+  "document_urls": [
+    "https://dodcio.defense.gov/Portals/0/Documents/CMMC/AssessmentGuideL1v2.pdf",
+    "https://dodcio.defense.gov/Portals/0/Documents/CMMC/AssessmentGuideL2v2.pdf",
+    "https://dodcio.defense.gov/Portals/0/Documents/CMMC/CMMC-101-Nov2025.pdf",
+    "https://dodcio.defense.gov/Portals/0/Documents/CMMC/CMMC-AlignmentNIST-Standards.pdf",
+    "https://dodcio.defense.gov/Portals/0/Documents/CMMC/CMMC-SPRS.pdf",
+    "https://dodcio.defense.gov/Portals/0/Documents/CMMC/FAQsv6.pdf",
+    "https://dodcio.defense.gov/Portals/0/Documents/CMMC/ModelOverviewv2.pdf",
+    "https://dodcio.defense.gov/Portals/0/Documents/CMMC/ScopingGuideL1v2.pdf",
+    "https://dodcio.defense.gov/Portals/0/Documents/CMMC/ScopingGuideL2v2.pdf",
+    "https://dodcio.defense.gov/Portals/0/Documents/Library/CMMC-ReformMemo.pdf",
+    "https://dodcio.defense.gov/Portals/0/Documents/Library/ImplementingSuspensionCMMC-PhaseII.pdf",
+    "https://dowcio.war.gov/Portals/0/Documents/CMMC/FAQsv6.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://dodcio.defense.gov/CMMC/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "41155",
+      "final_url": "https://dodcio.defense.gov/CMMC/",
+      "redirect_chain": [],
+      "sha256": "6ecd805efed1cc00963d6c1d0bca3583ac36bd5aea19af872d632c57ff4a3e14"
+    },
+    {
+      "url": "https://dodcio.defense.gov/CMMC/About/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "46070",
+      "final_url": "https://dodcio.defense.gov/CMMC/About/",
+      "redirect_chain": [],
+      "sha256": "a0af3c5932355e899596fe3c541a95a29926f8ec9269ed56faaf4dc8fee0e185"
+    },
+    {
+      "url": "https://dodcio.defense.gov/CMMC/Resources-Documentation/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "42499",
+      "final_url": "https://dodcio.defense.gov/CMMC/Resources-Documentation/",
+      "redirect_chain": [],
+      "sha256": "be93516ede2d8538e1fbafeb4828c999fec7d8c30cbf714bf1640409fb7a642c"
+    },
+    {
+      "url": "https://dodcio.defense.gov/CMMC/Contact/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "40951",
+      "final_url": "https://dodcio.defense.gov/CMMC/Contact/",
+      "redirect_chain": [],
+      "sha256": "d58a6a4a062e9f19e43d95e7fc977864db670ff08ac04c693ceac4a506d7fc23"
+    },
+    {
+      "url": "https://dodcio.defense.gov/cmmc/About/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "46070",
+      "final_url": "https://dodcio.defense.gov/cmmc/About/",
+      "redirect_chain": [],
+      "sha256": "a0af3c5932355e899596fe3c541a95a29926f8ec9269ed56faaf4dc8fee0e185"
+    },
+    {
+      "url": "https://dodcio.defense.gov/cmmc/Resources-Documentation/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "42499",
+      "final_url": "https://dodcio.defense.gov/cmmc/Resources-Documentation/",
+      "redirect_chain": [],
+      "sha256": "be93516ede2d8538e1fbafeb4828c999fec7d8c30cbf714bf1640409fb7a642c"
+    },
+    {
+      "url": "https://dodcio.defense.gov/cmmc/Contact/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "40226",
+      "final_url": "https://dodcio.defense.gov/cmmc/Contact/",
+      "redirect_chain": [],
+      "sha256": "86e04b3e39e71d0b86e9d433167115a46bc1d9c9524e0108d2350b0230b513ab"
+    }
+  ]
+}
