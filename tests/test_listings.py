@@ -566,6 +566,14 @@ class RegistryAndScheduleTests(unittest.TestCase):
         owners = {"DD 254", "DD 441", "DD 441-1", "DD 2345", "DD 2501", "SF 312", "SF 328", "SF 700", "SF 701", "SF 702", "SF 714", "SF 86"}
         self.assertLessEqual(owners, watched)
 
+    def test_the_cdse_insider_threat_job_aids_are_pdfs_only(self) -> None:
+        registry = json.loads((PROJECT / "config" / "source_registry.json").read_text(encoding="utf-8-sig"))
+        source = next(s for s in registry["sources"] if s["id"] == "cdse-job-aids-insider-threat")
+        scope = resolve_scopes(source, registry)["scope"]
+        base = "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/"
+        self.assertIsNone(scope_decision(scope, "A job aid", url=base + "Job_Aid.PDF"))
+        self.assertEqual(scope_decision(scope, "Command brief", url=base + "command-brief.pptx"), "excluded_extension")
+
     def test_the_registry_is_consistent(self) -> None:
         registry = json.loads((PROJECT / "config" / "source_registry.json").read_text(encoding="utf-8-sig"))
         ids = [source["id"] for source in registry["sources"]]
