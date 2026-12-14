@@ -510,6 +510,44 @@ class DoctorJobTests(unittest.TestCase):
             self.assertIn("not a clean bill of health", text)
 
 
+class QuarantinePruneBeforeScanTests(unittest.TestCase):
+    """A downloading run clears what the library already holds before it adds its own."""
+
+    REPORT = {"run_id": "r1", "manifest_checked": True, "counts": {},
+              "sources": [{"source_id": "dcsa-test", "status": "ok", "pages_scanned": 1, "documents_seen": 1}]}
+
+    def _run(self, root: Path, download: bool, library: Path | None):
+        schedule = root / "schedule.json"
+        schedule.write_text(json.dumps({"timezone": "America/New_York", "utc_offset_hours": -5, "jobs": [
+            {"id": "watch", "description": "", "local_times": ["09:00"], "days_of_month": "1-31",
+             "sources": ["dcsa-test"], "once_per_period": "month", "expect": None}]}), encoding="utf-8")
+        registry = root / "registry.json"
+        registry.write_text("{}", encoding="utf-8")
+        with mock.patch("library_custodian.runner.discover", return_value=self.REPORT), \
+                mock.patch("library_custodian.runner.quarantine_retention.before_scan",
+                           return_value={"removed_files": 3}) as prune:
+            summary, _ = run_scheduled_job(job_id="watch", schedule_path=schedule, library_root=library,
+                                           registry_path=registry, state_dir=root / "state",
+                                           quarantine_dir=root / "quarantine", download=download,
+                                           skip_if_satisfied=False)
+        return summary, prune
+
+    def test_a_downloading_run_prunes_first_and_reports_it(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            summary, prune = self._run(root, True, root / "library")
+            prune.assert_called_once_with(root / "quarantine", root / "library")
+            self.assertEqual(summary["quarantine_prune"], {"removed_files": 3})
+
+    def test_a_read_only_scan_or_one_without_the_library_prunes_nothing(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            for download, library in ((False, root / "library"), (True, None)):
+                summary, prune = self._run(root, download, library)
+                prune.assert_not_called()
+                self.assertNotIn("quarantine_prune", summary)
+
+
 class MissingTimeZoneDataTests(unittest.TestCase):
     def test_missing_tzdata_is_named_instead_of_a_traceback(self) -> None:
         import contextlib
