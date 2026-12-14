@@ -914,8 +914,13 @@
       "max_depth": 0,
       "max_pages": 1,
       "watch_from_baseline": true,
+      "scope": {
+        "extensions": [
+          ".pdf"
+        ]
+      },
       "authority_hint": "cdse_training_aid_not_policy",
-      "note": "CDSE (part of DCSA) insider threat job aids (54 on 2026-12-04). Training aids, not policy: a job aid restates requirements, it never sets one. The listing shows no dates and the files carry no version token, so a job aid replaced under the same address is caught only by the Last-Modified check. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
+      "note": "CDSE (part of DCSA) insider threat job aids (54 on 2026-12-04). Training aids, not policy: a job aid restates requirements, it never sets one. The listing shows no dates and the files carry no version token, so a job aid replaced under the same address is caught only by the Last-Modified check. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04. PDFs only, which is what the Archivist takes in; the one PowerPoint on the page (the DoD command brief) is not watched (owner, 2026-12-14)."
     },
     {
       "id": "cdse-job-aids-cybersecurity",
