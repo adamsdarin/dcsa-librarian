@@ -11,6 +11,7 @@ You are operating the independent DCSA Librarian intake framework, not the DCSA 
 - Fail closed on broken entry points, missing representations, duplicate identifiers, hash mismatches, invalid indexes, or unapproved release state.
 - Official FSO-related documents may belong in the library. FSO bot prompts, code, generated guidance, and workflows do not.
 - Web discovery must stay within the configured official-source registry, respect robots rules, and create candidates rather than direct publications.
+- Quarantine holds a download only until the published library holds the same bytes (the owner's "store documents in the moment", 2026-12-07, applied to quarantine 2026-12-12). `quarantine-prune`, run first by every downloading `scheduled-scan`, removes such a download after the grace period and keeps its `.intake.json` with a `.released.json` marker; anything the library does not hold stays, however old. See README, "Quarantine keeps a download only until the library holds it".
 
 
 <!-- HANDOFF-PROTOCOL:BEGIN -->

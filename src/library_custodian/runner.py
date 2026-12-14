@@ -16,6 +16,7 @@ import json
 import os
 import tempfile
 
+from . import quarantine_retention
 from .audit import audit_library
 from .discovery import discover
 from .schedule import (
@@ -306,6 +307,11 @@ def run_scheduled_job(
     if job.action == "doctor":
         return _run_doctor(job, key, moment, library_root, state_dir)
 
+    # Quarantine holds a download only until the library holds the same bytes. A run
+    # that downloads clears what earlier releases took in before it adds its own;
+    # a read-only scan changes nothing. A failed prune is reported, never fatal.
+    pruned = quarantine_retention.before_scan(quarantine_dir, library_root) if download and library_root else None
+
     report = discover(
         library_root=library_root,
         registry_path=registry_path,
@@ -361,6 +367,8 @@ def run_scheduled_job(
         # not scanned directly; reached through browser-import (never counted as ok)
         "browser_only_sources": report.get("browser_only_sources", []),
     }
+    if pruned is not None:
+        summary["quarantine_prune"] = pruned
     if zone_note:
         summary["time_zone_note"] = zone_note
     code = EXIT_SOURCE_ERROR if errored else (EXIT_FINDINGS if has_findings else EXIT_NO_FINDINGS)

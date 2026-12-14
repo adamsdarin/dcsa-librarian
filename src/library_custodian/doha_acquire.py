@@ -32,6 +32,7 @@ from typing import Any, Callable, Iterable, Protocol
 
 from .discovery import WebItem, canonicalize_url, utc_now, write_intake_package
 from .doha_provenance import GROUPS, _allowed_pages, _page_source, case_year
+from .quarantine_retention import released
 
 GROUP_FOLDERS = {"ISCR Hearing Decisions": "iscr-hearing-decisions",
                  "DOHA Appeal Board Decisions": "doha-appeal-board-decisions"}
@@ -108,9 +109,14 @@ def settled(row: dict[str, Any], done: dict[str, dict[str, Any]]) -> bool:
         source = Path(record["path"])
         package = source.with_name(source.name + ".intake.json")
         try:
-            return source.is_file() and bool(json.loads(package.read_text(encoding="utf-8")).get("source_sha256"))
+            declared = json.loads(package.read_text(encoding="utf-8")).get("source_sha256")
         except (OSError, ValueError, AttributeError):
             return False
+        if not declared:
+            return False
+        # A download the library now holds left quarantine with a released marker
+        # (quarantine_retention); fetching it again would only make a second copy.
+        return source.is_file() or released(source, declared)
     if record.get("status") != "non_pdf_document":
         return True
     return record.get("url") == canonicalize_url(choose_url(row)[0])

@@ -14,6 +14,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from library_custodian.doha_acquire import Response, acquire, load_not_held, parse_robots, plan  # noqa: E402
+from library_custodian.quarantine_retention import MARKER_SUFFIX  # noqa: E402
 
 DOHA = "https://doha.ogc.osd.mil/Industrial-Security-Program/Industrial-Security-Clearance-Decisions"
 HEARINGS, APPEALS = f"{DOHA}/ISCR-Hearing-Decisions/", f"{DOHA}/DOHA-Appeal-Board/"
@@ -239,6 +240,23 @@ class DohaAcquireTests(unittest.TestCase):
         again = FakeBrowser()
         self.run_acquire(rows, again)
         self.assertEqual(again.requested, [])
+
+    def test_a_decision_pruned_from_quarantine_once_the_library_held_it_is_not_fetched_again(self) -> None:
+        rows = [row("24-00003.h1", f"{HEARINGS}2025-ISCR-Hearing-Decisions/FileId/3/", "2025 ISCR Hearing Decisions")]
+        self.run_acquire(rows, FakeBrowser())
+        source = self.run_dir / "iscr-hearing-decisions" / "24-00003.h1.pdf"
+        source.unlink()  # what quarantine-prune does once the published library holds these bytes
+        marker = source.with_name(source.name + MARKER_SUFFIX)
+        marker.write_text(json.dumps({"source_sha256": hashlib.sha256(PDF).hexdigest()}), encoding="utf-8")
+        browser = FakeBrowser()
+        report = self.run_acquire(rows, browser)
+        self.assertEqual(browser.requested, [])
+        self.assertEqual(report["counts"]["already_acquired"], 1)
+        # A marker for other bytes is no proof: the missing file is fetched again.
+        marker.write_text(json.dumps({"source_sha256": "0" * 64}), encoding="utf-8")
+        again = FakeBrowser()
+        self.run_acquire(rows, again)
+        self.assertEqual(len(again.requested), 1)
 
 
 if __name__ == "__main__":
