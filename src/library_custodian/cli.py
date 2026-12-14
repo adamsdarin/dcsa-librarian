@@ -127,6 +127,12 @@ def build_parser() -> argparse.ArgumentParser:
     discard.add_argument("--record", type=Path, default=PROJECT_ROOT / "config" / "quarantine_discards.json")
     discard.add_argument("--quarantine-dir", type=Path, default=PROJECT_ROOT / "quarantine")
 
+    compare = commands.add_parser("quarantine-compare", help="Compare a quarantined download with a document the library holds; writes nothing")
+    compare.add_argument("--quarantined", type=Path, required=True, help="The quarantined copy")
+    compare.add_argument("--library", type=Path, required=True)
+    compare.add_argument("--document-id", required=True, help="The library document it may be a copy of")
+    compare.add_argument("--pdftotext", help="Path to pdftotext if it is not on PATH")
+
     doha = commands.add_parser("doha-provenance", help="Record official DOHA source URLs for library decisions from captured listing pages, and list listed decisions the library lacks")
     doha.add_argument("--library", type=Path, required=True)
     doha.add_argument("--capture", type=Path, action="append", required=True, help="Listing capture file; repeatable")
@@ -287,6 +293,15 @@ def _run(argv: list[str] | None = None) -> int:
             return 2
         print(json.dumps(result, indent=2))
         return 0
+    if args.command == "quarantine-compare":
+        from .quarantine_compare import compare_with_held, pdftotext
+        try:
+            result = compare_with_held(args.quarantined, args.library, args.document_id, pdftotext(args.pdftotext))
+        except ValueError as exc:
+            print(f"quarantine-compare could not compare: {exc}", file=sys.stderr)
+            return 2
+        print(json.dumps(result, indent=2, ensure_ascii=False))
+        return 0 if result["verdict"] in {"same_bytes", "same_text"} else 3
     if args.command == "doha-acquire":
         from .discovery import make_run_dir
         from .doha_acquire import BrowserTransport, acquire, load_not_held, parse_robots
