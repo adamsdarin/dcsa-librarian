@@ -1100,6 +1100,10 @@ def discover(
                             data, metadata = fetcher.get(request_url)
                         except Exception as exc:
                             verification_errors.append({"url": item.url, "error": f"{type(exc).__name__}: {exc}"})
+                            # The changed file was not obtained. Keep the previous
+                            # details in the snapshot, or the next scan calls it
+                            # unchanged and it is never quarantined.
+                            record.update({field: previous.get(field) for field in FINGERPRINT_FIELDS if field in record})
                     if data is not None:
                         source_folder = quarantine_run / source_id
                         source_folder.mkdir(parents=True, exist_ok=True)
