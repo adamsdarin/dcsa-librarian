@@ -108,6 +108,168 @@
       "decided_by": "owner",
       "decided_at": "2026-12-13",
       "source_id": "odni-icd-policies"
+    },
+    {
+      "file": "20261204T110615Z/dcsa-niss-isls/ISL_Insider_Threat_Final_2026-01_rev.pdf",
+      "source_url": "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/ISL%20Insider%20Threat%20Final%202026-01_rev.pdf",
+      "source_sha256": "efaab8bc2322ce304376aab74b7cd884f2f7ed5fbe87aba5c7ca639d35bf2d61",
+      "reason": "Owner, 2026-12-13 (decision isl-2026-01-revised-copy): 'it's the same just a different link'. quarantine-compare against dcsa-isl_current-2026-01-insider-threat: the letter's wording is unchanged; only the publication-clearance stamp, the hyperlink disclaimer and one repaired link differ. Not a revision; not taken in.",
+      "decided_by": "owner",
+      "decided_at": "2026-12-13",
+      "source_id": "dcsa-niss-isls"
+    },
+    {
+      "file": "20261204T110615Z/dcsa-niss-isls/Self_Inspection_Handbook_NISP_print.pdf",
+      "source_url": "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Self_Inspection_Handbook_NISP_print.pdf",
+      "source_sha256": "4947c56aa321dbe054efaba917c8eac501aeb4437610dae0c3c31da6d81f9f5c",
+      "reason": "The print edition of the Self-Inspection Handbook, v7 (Feb 2022): the same version as the handbook the library holds (dcsa-job_aids-aid-self-inspection-handbook, byte-identical to DCSA's online edition), in a second format. A 2022 document, not new guidance; not taken in.",
+      "decided_by": "Claude, on the owner's 'use your best judgement' of 2026-12-13 (decision nisp-resources-non-isl)",
+      "decided_at": "2026-12-13",
+      "source_id": "dcsa-niss-isls"
+    },
+    {
+      "file": "20261204T110615Z/dcsa-niss-isls/CNSSI_7003_PDS_September_2015.pdf",
+      "source_url": "https://www.dcsa.mil/Portals/128/Documents/CTP/NAO/CNSSI_7003_PDS_September_2015.pdf",
+      "source_sha256": "1b5f088ce61a6207e99702660ad847f4917e2423be76857640a85654f61d44f9",
+      "reason": "Byte-identical to a file the library already holds (checked by SHA-256 against the library's human files on 2026-12-13); DCSA relinked it on NISP Resources after its 2026-11-30 redesign. A surplus copy, not new.",
+      "decided_by": "Claude, on the owner's 'use your best judgement' of 2026-12-13 (decision nisp-resources-non-isl)",
+      "decided_at": "2026-12-13",
+      "source_id": "dcsa-niss-isls"
+    },
+    {
+      "file": "20261204T110615Z/dcsa-niss-isls/Common_Security_Services_Agreement.pdf",
+      "source_url": "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Common_Security_Services_Agreement.pdf",
+      "source_sha256": "6d6d5eb90db53c07eb044b01fd13cbdabfb3f54e6ad60e1e26228cd49520aefb",
+      "reason": "Byte-identical to a file the library already holds (checked by SHA-256 against the library's human files on 2026-12-13); DCSA relinked it on NISP Resources after its 2026-11-30 redesign. A surplus copy, not new.",
+      "decided_by": "Claude, on the owner's 'use your best judgement' of 2026-12-13 (decision nisp-resources-non-isl)",
+      "decided_at": "2026-12-13",
+      "source_id": "dcsa-niss-isls"
+    },
+    {
+      "file": "20261204T110615Z/dcsa-niss-isls/Conditional_Eligibility_Determinations_Industry_Fact_Sheet_Final.pdf",
+      "source_url": "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Conditional%20Eligibility%20Determinations%20Industry%20Fact%20Sheet%20Final.pdf",
+      "source_sha256": "1133e9e57e2d2619cc399dd263f44ab5590b263578e95119191b2f85449d8202",
+      "reason": "Byte-identical to a file the library already holds (checked by SHA-256 against the library's human files on 2026-12-13); DCSA relinked it on NISP Resources after its 2026-11-30 redesign. A surplus copy, not new.",
+      "decided_by": "Claude, on the owner's 'use your best judgement' of 2026-12-13 (decision nisp-resources-non-isl)",
+      "decided_at": "2026-12-13",
+      "source_id": "dcsa-niss-isls"
+    },
+    {
+      "file": "20261204T110615Z/dcsa-niss-isls/Contractor_Request_Template_FINAL_Version_1January2026.pdf",
+      "source_url": "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Contractor%20Request%20Template%20FINAL%20Version%201January2026.pdf",
+      "source_sha256": "46145705e65f71d4fe177da8db207b3f7ddbaee88e32c56a7e77c414214fa85a",
+      "reason": "Byte-identical to a file the library already holds (checked by SHA-256 against the library's human files on 2026-12-13); DCSA relinked it on NISP Resources after its 2026-11-30 redesign. A surplus copy, not new.",
+      "decided_by": "Claude, on the owner's 'use your best judgement' of 2026-12-13 (decision nisp-resources-non-isl)",
+      "decided_at": "2026-12-13",
+      "source_id": "dcsa-niss-isls"
+    },
+    {
+      "file": "20261204T110615Z/dcsa-niss-isls/DCSA_147_June2025_FSO_Guide_to_Complete_Form.pdf",
+      "source_url": "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/DCSA_147_June2025_FSO_Guide_to_Complete_Form.pdf",
+      "source_sha256": "2089660b8b4eb7dbf53d16eeee8bf4f67d5bc3e802cb1db183191ac75cf5178f",
+      "reason": "Byte-identical to a file the library already holds (checked by SHA-256 against the library's human files on 2026-12-13); DCSA relinked it on NISP Resources after its 2026-11-30 redesign. A surplus copy, not new.",
+      "decided_by": "Claude, on the owner's 'use your best judgement' of 2026-12-13 (decision nisp-resources-non-isl)",
+      "decided_at": "2026-12-13",
+      "source_id": "dcsa-niss-isls"
+    },
+    {
+      "file": "20261204T110615Z/dcsa-niss-isls/DCSA_Form_147_with_Comment_Capability.pdf",
+      "source_url": "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/DCSA%20Form%20147%20with%20Comment%20Capability.pdf",
+      "source_sha256": "15066f1fd661c505e0d84c9b0e1f2937b0ff2095f81dc465468766be113319ab",
+      "reason": "Byte-identical to a file the library already holds (checked by SHA-256 against the library's human files on 2026-12-13); DCSA relinked it on NISP Resources after its 2026-11-30 redesign. A surplus copy, not new.",
+      "decided_by": "Claude, on the owner's 'use your best judgement' of 2026-12-13 (decision nisp-resources-non-isl)",
+      "decided_at": "2026-12-13",
+      "source_id": "dcsa-niss-isls"
+    },
+    {
+      "file": "20261204T110615Z/dcsa-niss-isls/DCSA_Implementation_Roadmap_FINAL_Version_1January2026.pdf",
+      "source_url": "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/DCSA%20Implementation%20Roadmap%20FINAL%20Version%201January2026.pdf",
+      "source_sha256": "d6d1d3ffc68054eb340ee5d4f5de298f434f9413ff79196d9be1af59d37ee4b3",
+      "reason": "Byte-identical to a file the library already holds (checked by SHA-256 against the library's human files on 2026-12-13); DCSA relinked it on NISP Resources after its 2026-11-30 redesign. A surplus copy, not new.",
+      "decided_by": "Claude, on the owner's 'use your best judgement' of 2026-12-13 (decision nisp-resources-non-isl)",
+      "decided_at": "2026-12-13",
+      "source_id": "dcsa-niss-isls"
+    },
+    {
+      "file": "20261204T110615Z/dcsa-niss-isls/FSO_Workflow_Job_Aid_FINAL_Version_1January2026.pdf",
+      "source_url": "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/FSO%20Workflow%20Job%20Aid%20FINAL%20Version%201January2026.pdf",
+      "source_sha256": "6b537cd41726003452c300301eb360ce0c6e9b63f4d63d861d715538286d4b16",
+      "reason": "Byte-identical to a file the library already holds (checked by SHA-256 against the library's human files on 2026-12-13); DCSA relinked it on NISP Resources after its 2026-11-30 redesign. A surplus copy, not new.",
+      "decided_by": "Claude, on the owner's 'use your best judgement' of 2026-12-13 (decision nisp-resources-non-isl)",
+      "decided_at": "2026-12-13",
+      "source_id": "dcsa-niss-isls"
+    },
+    {
+      "file": "20261204T110615Z/dcsa-niss-isls/Guidance_for_DISS_Management_Final_20250127.pdf",
+      "source_url": "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Guidance%20for%20DISS%20Management%20Final%2020250127.pdf",
+      "source_sha256": "f53c05dd2436dfe8f8eaada303a3193942bbe3ff9e61c0bbc02b323539408d16",
+      "reason": "Byte-identical to a file the library already holds (checked by SHA-256 against the library's human files on 2026-12-13); DCSA relinked it on NISP Resources after its 2026-11-30 redesign. A surplus copy, not new.",
+      "decided_by": "Claude, on the owner's 'use your best judgement' of 2026-12-13 (decision nisp-resources-non-isl)",
+      "decided_at": "2026-12-13",
+      "source_id": "dcsa-niss-isls"
+    },
+    {
+      "file": "20261204T110615Z/dcsa-niss-isls/ISL2021-02_SEAD-3_052024_v2.pdf",
+      "source_url": "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/ISL2021-02_SEAD-3_052024_v2.pdf",
+      "source_sha256": "407bfdec686b90932c34a1729d022ebf4e9145cc43060ed24135836a2b3993ce",
+      "reason": "Byte-identical to a file the library already holds (checked by SHA-256 against the library's human files on 2026-12-13); DCSA relinked it on NISP Resources after its 2026-11-30 redesign. A surplus copy, not new.",
+      "decided_by": "Claude, on the owner's 'use your best judgement' of 2026-12-13 (decision nisp-resources-non-isl)",
+      "decided_at": "2026-12-13",
+      "source_id": "dcsa-niss-isls"
+    },
+    {
+      "file": "20261204T110615Z/dcsa-niss-isls/ISL_2024_02_eQIP_to_e_APP.pdf",
+      "source_url": "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/ISL_2024_02_eQIP_to_e_APP.pdf",
+      "source_sha256": "81aa5276938e5ca6433a2f371788df430bfd7cec57e944b278b14829c0422ee6",
+      "reason": "Byte-identical to a file the library already holds (checked by SHA-256 against the library's human files on 2026-12-13); DCSA relinked it on NISP Resources after its 2026-11-30 redesign. A surplus copy, not new.",
+      "decided_by": "Claude, on the owner's 'use your best judgement' of 2026-12-13 (decision nisp-resources-non-isl)",
+      "decided_at": "2026-12-13",
+      "source_id": "dcsa-niss-isls"
+    },
+    {
+      "file": "20261204T110615Z/dcsa-niss-isls/Insider_Threat_Training_Information_Paper_May2025.pdf",
+      "source_url": "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Insider%20Threat%20Training%20Information%20Paper%20May2025.pdf",
+      "source_sha256": "66057115007e5e9515ff28994ac9e3eb9c280b9e1a1235465628b9ab71c9a0e8",
+      "reason": "Byte-identical to a file the library already holds (checked by SHA-256 against the library's human files on 2026-12-13); DCSA relinked it on NISP Resources after its 2026-11-30 redesign. A surplus copy, not new.",
+      "decided_by": "Claude, on the owner's 'use your best judgement' of 2026-12-13 (decision nisp-resources-non-isl)",
+      "decided_at": "2026-12-13",
+      "source_id": "dcsa-niss-isls"
+    },
+    {
+      "file": "20261204T110615Z/dcsa-niss-isls/Insider_Threat_Training_for_Cleared_Industry_Slick_Sheet_May2025.pdf",
+      "source_url": "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Insider%20Threat%20Training%20for%20Cleared%20Industry%20Slick%20Sheet%20May2025.pdf",
+      "source_sha256": "880967f0f9ed9b7cc72a078c88eb198ab3fd7373176a202f5767a7c1ff092165",
+      "reason": "Byte-identical to a file the library already holds (checked by SHA-256 against the library's human files on 2026-12-13); DCSA relinked it on NISP Resources after its 2026-11-30 redesign. A surplus copy, not new.",
+      "decided_by": "Claude, on the owner's 'use your best judgement' of 2026-12-13 (decision nisp-resources-non-isl)",
+      "decided_at": "2026-12-13",
+      "source_id": "dcsa-niss-isls"
+    },
+    {
+      "file": "20261204T110615Z/dcsa-niss-isls/NATO_Briefing_Job_Aid_Final_v1.0_September_2025_.pdf",
+      "source_url": "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/NATO%20Briefing%20Job%20Aid%20Final%20v1.0%20(September%202025).pdf",
+      "source_sha256": "ef83d3b53416ac7d1e8fdf7b10d0caedd58e858debbb69defab86d79915b7d46",
+      "reason": "Byte-identical to a file the library already holds (checked by SHA-256 against the library's human files on 2026-12-13); DCSA relinked it on NISP Resources after its 2026-11-30 redesign. A surplus copy, not new.",
+      "decided_by": "Claude, on the owner's 'use your best judgement' of 2026-12-13 (decision nisp-resources-non-isl)",
+      "decided_at": "2026-12-13",
+      "source_id": "dcsa-niss-isls"
+    },
+    {
+      "file": "20261204T110615Z/dcsa-niss-isls/SMO_Slick_Sheet_Final_v_2.0_November_2025_.pdf",
+      "source_url": "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/SMO%20Slick%20Sheet%20Final%20v%202.0%20(November%202025).pdf",
+      "source_sha256": "4e3e20c3a61fddcc1fd156026466e4f1a8faff8b6c89312ee173bffbfcd0edf8",
+      "reason": "Byte-identical to a file the library already holds (checked by SHA-256 against the library's human files on 2026-12-13); DCSA relinked it on NISP Resources after its 2026-11-30 redesign. A surplus copy, not new.",
+      "decided_by": "Claude, on the owner's 'use your best judgement' of 2026-12-13 (decision nisp-resources-non-isl)",
+      "decided_at": "2026-12-13",
+      "source_id": "dcsa-niss-isls"
+    },
+    {
+      "file": "20261204T110615Z/dcsa-niss-isls/Self-Inspection_Handbook_NISP.pdf",
+      "source_url": "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/Self-Inspection_Handbook_NISP.pdf",
+      "source_sha256": "60feadbf110a095b0d00d2da5dfa665ff6ad505ba51202f73fbcb8ea06d54f71",
+      "reason": "Byte-identical to a file the library already holds (checked by SHA-256 against the library's human files on 2026-12-13); DCSA relinked it on NISP Resources after its 2026-11-30 redesign. A surplus copy, not new.",
+      "decided_by": "Claude, on the owner's 'use your best judgement' of 2026-12-13 (decision nisp-resources-non-isl)",
+      "decided_at": "2026-12-13",
+      "source_id": "dcsa-niss-isls"
     }
   ]
 }
