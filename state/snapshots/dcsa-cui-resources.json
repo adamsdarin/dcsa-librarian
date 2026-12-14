@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dcsa-cui-resources",
-  "scanned_at": "2026-12-04T20:03:49Z",
+  "scanned_at": "2026-12-14T11:08:23Z",
   "documents": {
     "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Contractual%20Considerations%20for%20Industry%20Version%201.pdf": {
       "inferred_filename": "DCSA CUI Contractual Considerations for Industry Version 1.pdf",
@@ -110,7 +110,7 @@
     },
     "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/SF901-18a%20CUI%20Cover%20Sheet.pdf": {
       "inferred_filename": "SF901-18a CUI Cover Sheet.pdf",
-      "sha256": null,
+      "sha256": "26f2edc6526602fb7d8a2549cc3bf195d4a922e8614918fc20aebaf90ee394e1",
       "etag": null,
       "last_modified": "Mon, 06 Nov 2023 18:11:09 GMT",
       "content_length": "590675"
@@ -143,7 +143,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Industrial-Security/Controlled-Unclassified-Information-CUI/Controlled-Unclassified-Information-CUI-Resources/",
       "redirect_chain": [],
-      "sha256": "89e3f2cf1a55a861cc53ee82aecd226296b43ea3cd21a90c8fbf8ae53d80ce30"
+      "sha256": "17e3ada341bf139f35231fb3bf7bedeab9940617ce881c73eaa9e562162dad16"
     }
   ]
 }

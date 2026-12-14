@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dodcui-whats-new",
-  "scanned_at": "2026-12-04T20:09:49Z",
+  "scanned_at": "2026-12-14T09:28:51Z",
   "documents": {
     "https://www.dodcui.mil/Portals/109/Documents/Desktop%20Aid%20Docs/CUI%20Identification%20Marking%20and%20Dissemination.pdf?ver=gkrz45hbpfg-qmsjcQ-tKw%3d%3d": {
       "inferred_filename": "CUI Identification Marking and Dissemination.pdf",
@@ -54,7 +54,7 @@
     },
     "https://www.dodcui.mil/Portals/109/Documents/CUI%20Registry/CUI%20Registry%20Change%20Form.pdf?ver=VDZdSrYE8DFFWQBQRvuWuw%3d%3d": {
       "inferred_filename": "CUI Registry Change Form.pdf",
-      "sha256": null,
+      "sha256": "326ea48151f8a7b44e1d2fd912f201e532c14aabd3d74fade897ca79052ef786",
       "etag": null,
       "last_modified": "Thu, 06 Apr 2023 13:48:43 GMT",
       "content_length": "148423"
@@ -103,7 +103,7 @@
       "content_length": "",
       "final_url": "https://www.dodcui.mil/Whats-New/",
       "redirect_chain": [],
-      "sha256": "d91c2f91758254185fe581942dba4ba6389deda83719d6efff7d39e07a8bb847"
+      "sha256": "4edd6e5cd4daa3faeb08ac7fa20fb353b04df7df8fc40fb1332a236f6dd63888"
     }
   ]
 }

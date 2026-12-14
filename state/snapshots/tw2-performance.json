@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "tw2-performance",
-  "scanned_at": "2026-12-04T10:37:59Z",
+  "scanned_at": "2026-12-14T10:35:18Z",
   "documents": {
     "https://assets.performance.gov/files/PV_Basics_Fact_Sheet.pdf": {
       "inferred_filename": "PV_Basics_Fact_Sheet.pdf",
@@ -66,12 +66,12 @@
     {
       "url": "https://www.performance.gov/trusted-workforce/",
       "content_type": "text/html",
-      "etag": "W/\"2523ace922325a73037b60522963a3a8\"",
-      "last_modified": "Mon, 31 Aug 2026 19:32:02 GMT",
+      "etag": "W/\"7b0635f497f6d7e29ec39fa05162f265\"",
+      "last_modified": "Wed, 09 Dec 2026 14:18:46 GMT",
       "content_length": "",
       "final_url": "https://www.performance.gov/trusted-workforce/",
       "redirect_chain": [],
-      "sha256": "701efeb7484bb19757c321b17a55022e3a5fe43632ac15739ac0e69dd257e1cd"
+      "sha256": "65ac763ab6b23245bc1eeab3776db03425dc8cd3cb4e8dc87abb128bc0dfc026"
     }
   ]
 }

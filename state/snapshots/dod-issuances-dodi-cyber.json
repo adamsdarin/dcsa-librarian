@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dod-issuances-dodi-cyber",
-  "scanned_at": "2026-12-04T20:03:49Z",
+  "scanned_at": "2026-12-14T10:00:46Z",
   "documents": {
     "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/500090p.PDF?ver=MIG3uLnzXl31QcvXJTZ5uA%3d%3d": {
       "inferred_filename": "500090p.PDF",
@@ -55,7 +55,7 @@
       "content_length": "",
       "final_url": "https://www.esd.whs.mil/Directives/issuances/dodi/",
       "redirect_chain": [],
-      "sha256": "6e53eb05d98c8c26e32062580d0c913fabf1af2eb5701005244bf26c1fdd1410"
+      "sha256": "cca8112a5ceac3cdf891d9ac0aab77ec5a01789f16a51f572641dde0b8c98ac4"
     }
   ]
 }

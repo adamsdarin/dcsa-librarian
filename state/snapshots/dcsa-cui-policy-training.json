@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dcsa-cui-policy-training",
-  "scanned_at": "2026-12-04T20:03:49Z",
+  "scanned_at": "2026-12-14T11:08:23Z",
   "documents": {
     "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Training%20Template%20Version%203.pdf": {
       "inferred_filename": "DCSA CUI Training Template Version 3.pdf",
@@ -23,7 +23,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Industrial-Security/Controlled-Unclassified-Information-CUI/Controlled-Unclassified-Information-CUI-Policy-and-Training/",
       "redirect_chain": [],
-      "sha256": "98350f9333799b1c78a939fd815ca06fe70c29f9038bd3c043e98c6b31f86bc6"
+      "sha256": "f29d17463cbd24ad8132437be77165744b344810351f516a1d952ad4444683ac"
     }
   ]
 }

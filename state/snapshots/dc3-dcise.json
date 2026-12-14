@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dc3-dcise",
-  "scanned_at": "2026-12-04T20:09:49Z",
+  "scanned_at": "2026-12-11T22:35:22Z",
   "documents": {
     "https://www.dc3.mil/Portals/100/Documents/DC3/Missions/DCISE/Cyber%20Resilience%20Analysis%20(CRA)/Cyber%20Resilience%20Analysis%20Question%20Set%20and%20Guidance%20v3.61-DC3-Apr2024-2-1.pdf?ver=GiCLb9_i_x5c6l6I6iuiKg%3d%3d": {
       "inferred_filename": "Cyber Resilience Analysis Question Set and Guidance v3.61-DC3-Apr2024-2-1.pdf",
@@ -55,7 +55,7 @@
       "content_length": "",
       "final_url": "https://www.dc3.mil/Missions/DIB-Cybersecurity/DIB-Cybersecurity-DCISE/",
       "redirect_chain": [],
-      "sha256": "e6353b7ec1c72ea800d49e892ba944e65f47f5123778715cd46ff86d3b8e1448"
+      "sha256": "8439a0309025a0ff10edd005ebb20ffbd5528aada53201c0ff74228bb1d6903e"
     }
   ]
 }

@@ -1,30 +1,30 @@
 {
   "schema_version": 2,
   "source_id": "odni-ncsc-resources",
-  "scanned_at": "2026-12-04T10:15:33Z",
+  "scanned_at": "2026-12-14T10:18:23Z",
   "documents": {
-    "https://www.odni.gov/download/6611/?tmstv=1766176080": {
+    "https://www.odni.gov/download/6611/": {
       "inferred_filename": "6611",
       "sha256": null,
       "etag": null,
       "last_modified": null,
       "content_length": null
     },
-    "https://www.odni.gov/download/6614/?tmstv=1766176108": {
+    "https://www.odni.gov/download/6614/": {
       "inferred_filename": "6614",
       "sha256": null,
       "etag": null,
       "last_modified": null,
       "content_length": null
     },
-    "https://www.odni.gov/download/6620/?tmstv=1766176161": {
+    "https://www.odni.gov/download/6620/": {
       "inferred_filename": "6620",
       "sha256": null,
       "etag": null,
       "last_modified": null,
       "content_length": null
     },
-    "https://www.odni.gov/download/6623/?tmstv=1766176184": {
+    "https://www.odni.gov/download/6623/": {
       "inferred_filename": "6623",
       "sha256": null,
       "etag": null,
@@ -33,10 +33,10 @@
     }
   },
   "document_urls": [
-    "https://www.odni.gov/download/6611/?tmstv=1766176080",
-    "https://www.odni.gov/download/6614/?tmstv=1766176108",
-    "https://www.odni.gov/download/6620/?tmstv=1766176161",
-    "https://www.odni.gov/download/6623/?tmstv=1766176184"
+    "https://www.odni.gov/download/6611/",
+    "https://www.odni.gov/download/6614/",
+    "https://www.odni.gov/download/6620/",
+    "https://www.odni.gov/download/6623/"
   ],
   "pages": [
     {
@@ -47,7 +47,7 @@
       "content_length": "",
       "final_url": "https://www.odni.gov/about/mission-centers-directorates/ncsc/resources/",
       "redirect_chain": [],
-      "sha256": "3b8324323c7ddb068cf57e6f8b7786bcf11bdf95825c42f946ccda0364a2496c"
+      "sha256": "7f79aec49b771366927fe769791a711b99443207bf60fdfda55ea5edb934602c"
     }
   ]
 }

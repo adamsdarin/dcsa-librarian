@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "federal-register-api",
-  "scanned_at": "2026-12-04T11:06:15Z",
+  "scanned_at": "2026-12-14T11:08:23Z",
   "documents": {
     "https://www.govinfo.gov/content/pkg/FR-2023-12-13/pdf/2023-27171.pdf": {
       "inferred_filename": "2023-27171.pdf",
@@ -412,7 +412,7 @@
       "inferred_filename": "2026-23044.pdf",
       "sha256": null,
       "etag": null,
-      "last_modified": "Wed, 11 Nov 2026 08:36:15 GMT",
+      "last_modified": "Wed, 11 Nov 2026 08:36:06 GMT",
       "content_length": "196409",
       "listing_key": "FR 2026-23044",
       "listing_fingerprint": "38cec58f557795d93ca50aa1dc066b4c"

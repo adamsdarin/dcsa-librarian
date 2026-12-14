@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "cdse-job-aids-industrial",
-  "scanned_at": "2026-12-04T20:09:49Z",
+  "scanned_at": "2026-12-14T09:28:51Z",
   "documents": {
     "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/security-incident-job-aid.pdf": {
       "inferred_filename": "security-incident-job-aid.pdf",
@@ -100,10 +100,10 @@
       "content_type": "text/html",
       "etag": "",
       "last_modified": "",
-      "content_length": "46259",
+      "content_length": "46243",
       "final_url": "https://www.cdse.edu/Training/Job-Aids/Industrial-Security-Job-Aids/",
       "redirect_chain": [],
-      "sha256": "b5d445c0d87fd3797752f4449cf3de73f17b7b35db9d22a2b6bfe7ac9b6be69a"
+      "sha256": "8317563dba86efdd944e6001603fb16b825a6687bfe4fe5da4e8ba7d8bed49ea"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "isoo-notices",
-  "scanned_at": "2026-12-04T10:27:53Z",
+  "scanned_at": "2026-12-14T10:29:49Z",
   "documents": {
     "https://www.archives.gov/files/cui/documents/isoo-notice-2027-01-cui-sao-and-pm-change-form-508.pdf": {
       "inferred_filename": "isoo-notice-2027-01-cui-sao-and-pm-change-form-508.pdf",
@@ -482,12 +482,12 @@
     {
       "url": "https://www.archives.gov/isoo/notices",
       "content_type": "text/html",
-      "etag": "W/\"1796313044-0\"",
-      "last_modified": "Thu, 03 Dec 2026 15:50:44 GMT",
+      "etag": "W/\"1797227611-0\"",
+      "last_modified": "Mon, 14 Dec 2026 05:53:31 GMT",
       "content_length": "",
       "final_url": "https://www.archives.gov/isoo/notices",
       "redirect_chain": [],
-      "sha256": "f7482edccb5c7501637422769c6b676536862ca85cdd586f5d9c4ca0556e8ff4"
+      "sha256": "5ebb7f7069f4c8985761f37e04c8bb495eaef66e5534a52a2f2ecd25af1d0fe4"
     }
   ]
 }

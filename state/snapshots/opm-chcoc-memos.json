@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "opm-chcoc-memos",
-  "scanned_at": "2026-12-04T10:05:32Z",
+  "scanned_at": "2026-12-14T10:09:05Z",
   "documents": {},
   "document_urls": [],
   "pages": [
@@ -13,7 +13,7 @@
       "content_length": "",
       "final_url": "https://www.opm.gov/chcoc/latest-memos/",
       "redirect_chain": [],
-      "sha256": "843f6a3a4b6ee8fe477af79631509ce318af424ca1b9765f503546b36f0b0e63"
+      "sha256": "544b787195ab3e82c55441e022062d81024bed8fbfec927453b6ae270b1ae25f"
     }
   ]
 }

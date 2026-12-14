@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "odni-icd-policies",
-  "scanned_at": "2026-12-04T10:15:33Z",
+  "scanned_at": "2026-12-14T10:18:23Z",
   "documents": {
     "https://archive.dni.gov/files/documents/ICD/ICD_126-Implementation-Procedures-for-SIGINT-Redress-Mechanism.pdf": {
       "inferred_filename": "ICD_126-Implementation-Procedures-for-SIGINT-Redress-Mechanism.pdf",
@@ -10,30 +10,30 @@
       "last_modified": "Tue, 13 Jan 2026 14:39:54 GMT",
       "content_length": "231131"
     },
-    "https://www.odni.gov/download/13208/?tmstv=1796306903": {
+    "https://www.odni.gov/download/13208/": {
       "inferred_filename": "13208",
-      "sha256": null,
+      "sha256": "b18865ad896b2440118bcef4f036e892e3111b173f7bbe14b94561d36d6d8739",
       "etag": "\"1479dd-6513f07357f80\"",
       "last_modified": "Thu, 07 May 2026 19:10:06 GMT",
       "content_length": "1341917"
     },
-    "https://www.odni.gov/download/13202/?tmstv=1796306903": {
+    "https://www.odni.gov/download/13202/": {
       "inferred_filename": "13202",
-      "sha256": null,
+      "sha256": "cf386e097dc324c4bc28bfefb047e876e796f694473016240e37ba9f15fe473c",
       "etag": "\"1a9a8b-6513f08853100\"",
       "last_modified": "Thu, 07 May 2026 19:10:28 GMT",
       "content_length": "1743499"
     },
-    "https://www.odni.gov/download/13205/?tmstv=1796306903": {
+    "https://www.odni.gov/download/13205/": {
       "inferred_filename": "13205",
-      "sha256": null,
+      "sha256": "f8b058685bbd75452929fac23ca22ca699a61d03f53e8dc892688e215999bd2e",
       "etag": "\"2467fd-6513f061394c0\"",
       "last_modified": "Thu, 07 May 2026 19:09:47 GMT",
       "content_length": "2385917"
     },
-    "https://www.odni.gov/download/14340/?tmstv=1796306903": {
+    "https://www.odni.gov/download/14340/": {
       "inferred_filename": "14340",
-      "sha256": null,
+      "sha256": "5d22d83da4f2517ad8e7161d1df85f7afd421338316615e9d0e7ff6d6bea02e2",
       "etag": "\"508ea-65dcb566d1e80\"",
       "last_modified": "Wed, 14 Oct 2026 11:36:10 GMT",
       "content_length": "329962"
@@ -41,10 +41,10 @@
   },
   "document_urls": [
     "https://archive.dni.gov/files/documents/ICD/ICD_126-Implementation-Procedures-for-SIGINT-Redress-Mechanism.pdf",
-    "https://www.odni.gov/download/13202/?tmstv=1796306903",
-    "https://www.odni.gov/download/13205/?tmstv=1796306903",
-    "https://www.odni.gov/download/13208/?tmstv=1796306903",
-    "https://www.odni.gov/download/14340/?tmstv=1796306903"
+    "https://www.odni.gov/download/13202/",
+    "https://www.odni.gov/download/13205/",
+    "https://www.odni.gov/download/13208/",
+    "https://www.odni.gov/download/14340/"
   ],
   "pages": [
     {
@@ -55,7 +55,7 @@
       "content_length": "",
       "final_url": "https://www.odni.gov/accountability/",
       "redirect_chain": [],
-      "sha256": "256120389b1527c878eedb51147486e0c3a72e1e63f7afe550d48dee7be825c5"
+      "sha256": "5fea80d11a0f4f2b61587c794efa22046324f6bedc433fb704bd257af2df5832"
     }
   ]
 }
