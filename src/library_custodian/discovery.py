@@ -1111,6 +1111,15 @@ def discover(
                         item.content_type = metadata.get("content_type") or mimetypes.guess_type(filename)[0]
                         intake_packages.append(write_intake_package(destination, item, metadata, source))
                         record["sha256"] = item.sha256
+                if previous_documents is not None and not any(record.get(field) for field in FINGERPRINT_FIELDS[:4]):
+                    # Nothing about the file was read this run (the check failed or
+                    # was not made). Keep the last details in the snapshot, or the
+                    # next scan has nothing to compare against and a file replaced
+                    # meanwhile is taken as the baseline (owner, 2026-12-14). This
+                    # run still reports the document as unverified.
+                    last = previous_documents.get(item.url) or (previous_by_key.get(item.listing_key) if item.listing_key else None)
+                    if last:
+                        record.update({field: last.get(field) for field in FINGERPRINT_FIELDS[:4]})
                 current_documents[item.url] = record
                 items.append(item)
                 source_items.append(item)

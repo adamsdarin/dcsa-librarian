@@ -293,6 +293,26 @@ class HeaderCheckWithoutDetailsTests(unittest.TestCase):
             self.assertEqual([path.read_bytes() for path in held], [b"%PDF second edition, longer"])
             self.assertEqual(created[-1].document_gets, 1)
 
+    def test_a_failed_check_keeps_the_last_file_details(self) -> None:
+        fetcher = self.PageOnHeadFetcher
+        fetcher.body, fetcher.document_type = b"%PDF first edition", "application/pdf"
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            build_library(root)
+            snapshot_path = root / "state" / "snapshots" / "dcsa-test.json"
+            with mock.patch("library_custodian.discovery.Fetcher", fetcher):
+                self._scan(root)
+                before = json.loads(snapshot_path.read_text(encoding="utf-8"))["documents"][DOC_URL]
+                with mock.patch.object(fetcher, "head", side_effect=TimeoutError("timed out")):
+                    failed = self._scan(root)
+                after = json.loads(snapshot_path.read_text(encoding="utf-8"))["documents"][DOC_URL]
+                fetcher.body = b"%PDF second edition, longer"
+                third = self._scan(root)
+            self.assertEqual(failed["sources"][0]["unverified_documents"], [DOC_URL])
+            self.assertEqual(after, before)
+            self.assertEqual(third["sources"][0]["unverified_documents"], [])
+            self.assertEqual([entry["url"] for entry in third["sources"][0]["changed_since_previous_scan"]], [DOC_URL])
+
     def test_a_web_page_in_place_of_the_file_stays_unverified(self) -> None:
         fetcher = self.PageOnHeadFetcher
         fetcher.body, fetcher.document_type = b"<html>try again</html>", "text/html"
