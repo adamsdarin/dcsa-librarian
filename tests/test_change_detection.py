@@ -175,6 +175,43 @@ class RevisionInPlaceTests(unittest.TestCase):
             self.assertEqual(report["candidates"], [])
 
 
+class FailedDownloadOfChangedFileTests(unittest.TestCase):
+    """A changed file whose download fails must still read as changed next scan."""
+
+    class FlakyFetcher(StubFetcher):
+        failing = False
+
+        def get(self, url: str) -> tuple[bytes, dict[str, str]]:
+            if url != DOC_URL:
+                return super().get(url)
+            if type(self).failing:
+                raise TimeoutError("timed out")
+            return b"%PDF revised", {"content_type": "application/pdf", "final_url": url, "etag": type(self).etag,
+                                     "last_modified": "", "content_length": ""}
+
+    def test_the_next_scan_reports_it_again_and_downloads_it(self) -> None:
+        fetcher = self.FlakyFetcher
+        fetcher.etag, fetcher.failing = "v1", False
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            library, registry = build_library(root)
+            state, quarantine = root / "state", root / "quarantine"
+
+            with mock.patch("library_custodian.discovery.Fetcher", fetcher):
+                discover(library, registry, state, quarantine, download=True)
+                fetcher.etag, fetcher.failing = "v2", True
+                failed = discover(library, registry, state, quarantine, download=True)
+                fetcher.failing = False
+                retried = discover(library, registry, state, quarantine, download=True)
+
+            self.assertEqual([error["url"] for error in failed["sources"][0]["verification_errors"]], [DOC_URL])
+            self.assertEqual(failed["counts"]["changed_since_previous_scan"], 1)
+            source = retried["sources"][0]
+            self.assertEqual([entry["url"] for entry in source["changed_since_previous_scan"]], [DOC_URL])
+            self.assertEqual(source["verification_errors"], [])
+            self.assertEqual(len(source["intake_packages"]), 1)
+
+
 class ImmutableSourceTests(unittest.TestCase):
     """A source whose records never change should never be probed for changes."""
 
