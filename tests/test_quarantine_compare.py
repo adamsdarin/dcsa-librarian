@@ -14,7 +14,7 @@ class QuarantineCompareTests(unittest.TestCase):
     def setUp(self) -> None:
         self._temp = tempfile.TemporaryDirectory()
         self.addCleanup(self._temp.cleanup)
-        root = Path(self._temp.name)
+        root = Path(self._temp.name).resolve()
         self.library = root / "library"
         manifests = self.library / "ROBOT_READABLE_DIRECTORY" / "MANIFESTS"
         manifests.mkdir(parents=True)
