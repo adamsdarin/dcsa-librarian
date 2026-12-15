@@ -524,6 +524,12 @@ def load_unsourced_documents(library_root: Path) -> dict[str, list[dict[str, str
     These cannot be rebuilt from an official source. A scan that meets a
     document of the same name can close that gap, but only by an exact byte
     match against the retained file; a matching name alone proves nothing.
+
+    A record is keyed by its retained file's name and, when the library renamed
+    the file, by its `original_source_path` name too: `load_known_documents`
+    counts both names as known, so a link that matches only the original name
+    must still get the byte check (DCSA's 'sf-328 (Aug 2026).pdf', held as
+    'SF 328 Aug 2026.pdf', was called known unchecked on 2026-12-15).
     """
     entry = json.loads((library_root / "START_HERE_FOR_ROBOTS.json").read_text(encoding="utf-8-sig"))
     unsourced: dict[str, list[dict[str, str]]] = {}
@@ -532,9 +538,37 @@ def load_unsourced_documents(library_root: Path) -> dict[str, list[dict[str, str
             continue
         path = record.get("human_source_path")
         if isinstance(path, str) and path and (library_root / path).is_file():
-            unsourced.setdefault(Path(path).name.casefold(), []).append(
-                {"document_id": str(record["document_id"]), "human_source_path": path})
+            names = {Path(path).name.casefold()}
+            original = record.get("original_source_path")
+            if isinstance(original, str) and original:
+                names.add(Path(original).name.casefold())
+            for name in sorted(names):
+                unsourced.setdefault(name, []).append(
+                    {"document_id": str(record["document_id"]), "human_source_path": path})
     return unsourced
+
+
+def load_verified_provenance(state_dir: Path) -> set[tuple[str, str]]:
+    """(document_id, requested URL) pairs an earlier scan found byte-identical.
+
+    The provenance check downloads the whole file, so it is made once per
+    document and address: after a `verified` row the document is probed by its
+    headers like any other known document, and a later change still shows as a
+    changed fingerprint. A `bytes_differ` row is not skipped; it is re-checked
+    and reported on every scan until it is reviewed.
+    """
+    ledger = state_dir / "provenance" / "provenance.jsonl"
+    verified: set[tuple[str, str]] = set()
+    if not ledger.is_file():
+        return verified
+    for line in ledger.read_text(encoding="utf-8").splitlines():
+        try:
+            row = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        if isinstance(row, dict) and row.get("status") == "verified" and row.get("document_id") and row.get("requested_url"):
+            verified.add((str(row["document_id"]), str(row["requested_url"])))
+    return verified
 
 
 def verify_provenance(library_root: Path, candidates: list[dict[str, str]], item: "WebItem",
@@ -905,6 +939,7 @@ def discover(
     # cannot say whether the corpus already holds what it finds.
     known_filenames, known_urls = load_known_documents(library_root) if library_root is not None else (set(), set())
     unsourced = load_unsourced_documents(library_root) if library_root is not None and download else {}
+    verified_before = load_verified_provenance(state_dir) if unsourced else set()
     provenance: list[dict[str, Any]] = []
     exclusions = load_exclusions(exclusions_path)
     run_dir = make_run_dir(state_dir / "scans", datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"))
@@ -998,9 +1033,12 @@ def discover(
                 if status in {"excluded_from_scope", "detect_only"}:
                     # a recorded decision needs no probing and no download
                     pass
-                elif status == "known" and link["url"] not in known_urls and filename.casefold() in unsourced:
+                elif status == "known" and link["url"] not in known_urls and filename.casefold() in unsourced and not all(
+                    (candidate["document_id"], link["url"]) in verified_before for candidate in unsourced[filename.casefold()]
+                ):
                     # Known by name only: the library holds these bytes with no URL on
-                    # record. Fetch once and keep the URL only on an exact byte match.
+                    # record. Fetch once and keep the URL only on an exact byte match;
+                    # once verified, later scans probe it by its headers below.
                     try:
                         data, metadata = fetcher.get(request_url)
                     except Exception as exc:

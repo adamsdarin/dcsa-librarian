@@ -50,6 +50,57 @@ class ProvenanceTests(unittest.TestCase):
         self.assertEqual(report["counts"]["provenance_verified"], 0)
         self.assertEqual(report["provenance"][0]["status"], "bytes_differ")
 
+    def test_a_renamed_file_is_checked_by_its_original_name(self) -> None:
+        # The library renamed the file on intake and kept the official name only as
+        # original_source_path (as with 'sf-328 (Aug 2026).pdf', held as 'SF 328 Aug
+        # 2026.pdf'): the scan counts the link as known by that name, so it must still
+        # make the byte check rather than call it known unchecked.
+        root = Path(self._dir.name)
+        library, registry, exclusions = fixture(root, with_exclusion=True)
+        human = library / "HUMAN/FCL Orientation Handbook Aug 2026.pdf"
+        human.parent.mkdir(parents=True)
+        human.write_bytes(PDF)
+        record = {"document_id": "fcl-handbook", "human_source_path": "HUMAN/FCL Orientation Handbook Aug 2026.pdf",
+                  "original_source_path": "HUMAN/DCSA FCL_Orientation_Handbook_20260828.pdf"}
+        (library / "documents.jsonl").write_text(json.dumps(record) + "\n", encoding="utf-8")
+        with mock.patch("library_custodian.discovery.Fetcher", StubFetcher):
+            report = discover(library, registry, root / "state", root / "q", download=True, exclusions_path=exclusions)
+        self.assertEqual(report["counts"]["provenance_verified"], 1)
+        row = report["provenance"][0]
+        self.assertEqual((row["document_id"], row["status"], row["requested_url"]), ("fcl-handbook", "verified", HANDBOOK))
+        self.assertEqual(report["counts"]["downloaded_to_quarantine"], 0)
+
+    def rescan(self, root: Path) -> tuple[dict, list[str]]:
+        """Scan again with the same state, noting every document downloaded."""
+        fetched: list[str] = []
+
+        class CountingFetcher(StubFetcher):
+            def get(self, url: str) -> tuple[bytes, dict[str, str]]:
+                if url.endswith(".pdf"):
+                    fetched.append(url)
+                return super().get(url)
+
+        with mock.patch("library_custodian.discovery.Fetcher", CountingFetcher):
+            report = discover(root / "library", root / "registry.json", root / "state", root / "q", download=True,
+                              exclusions_path=root / "exclusions.json")
+        return report, fetched
+
+    def test_a_verified_document_is_not_downloaded_again(self) -> None:
+        # The byte check downloads the whole file; once it matched, the next scan
+        # probes the document by its headers like any other known document.
+        _, root = self.scan(PDF)
+        report, fetched = self.rescan(root)
+        self.assertNotIn(HANDBOOK, fetched)
+        self.assertEqual(report["provenance"], [])
+        ledger = (root / "state/provenance/provenance.jsonl").read_text(encoding="utf-8").splitlines()
+        self.assertEqual(len(ledger), 1)
+
+    def test_different_bytes_are_checked_again_on_every_scan(self) -> None:
+        _, root = self.scan(b"%PDF-1.7 an older printing")
+        report, fetched = self.rescan(root)
+        self.assertIn(HANDBOOK, fetched)
+        self.assertEqual(report["provenance"][0]["status"], "bytes_differ")
+
     def test_without_download_nothing_is_fetched_for_provenance(self) -> None:
         root = Path(self._dir.name)
         library, registry, exclusions = fixture(root, with_exclusion=True)
