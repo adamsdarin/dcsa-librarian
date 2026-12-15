@@ -6,7 +6,13 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from library_custodian.discovery import discover
+from library_custodian.discovery import (
+    ENRICHED_MANIFEST,
+    canonicalize_url,
+    discover,
+    load_known_documents,
+    load_unsourced_documents,
+)
 
 from test_intake import HANDBOOK, PDF, StubFetcher, fixture
 
@@ -18,6 +24,14 @@ def hold_without_url(library: Path, data: bytes) -> None:
     human.write_bytes(data)
     record = {"document_id": "fcl-handbook", "human_source_path": "HUMAN/DCSA FCL_Orientation_Handbook_20260828.pdf"}
     (library / "documents.jsonl").write_text(json.dumps(record) + "\n", encoding="utf-8")
+
+
+def record_in_enriched(library: Path, document_id: str, url: str) -> None:
+    """The Archivist recorded an official URL by decision: in the enriched manifest only."""
+    enriched = library / ENRICHED_MANIFEST
+    enriched.parent.mkdir(parents=True)
+    record = {"document_id": document_id, "source_url": url, "source_url_basis": "reacquired_bytes_identical"}
+    enriched.write_text(json.dumps(record) + "\n", encoding="utf-8")
 
 
 class ProvenanceTests(unittest.TestCase):
@@ -100,6 +114,31 @@ class ProvenanceTests(unittest.TestCase):
         report, fetched = self.rescan(root)
         self.assertIn(HANDBOOK, fetched)
         self.assertEqual(report["provenance"][0]["status"], "bytes_differ")
+
+    def test_a_url_recorded_in_the_enriched_manifest_ends_the_name_check(self) -> None:
+        # SF 901 (2026-12-15): the library holds the DoD CUI Program's copy, and the
+        # Archivist recorded its dodcui.mil address, as it records every reviewed URL,
+        # in the enriched manifest only. DCSA links the plain form under the same file
+        # name; the bytes differ, so until the scan read that address it downloaded
+        # DCSA's file and reported bytes_differ on every run.
+        root = Path(self._dir.name)
+        library, _, _ = fixture(root, with_exclusion=True)
+        hold_without_url(library, b"%PDF-1.7 another agency's copy of the form")
+        record_in_enriched(library, "fcl-handbook", "https://www.dodcui.mil/Portals/109/Documents/FCL_Handbook.pdf")
+        report, fetched = self.rescan(root)
+        self.assertNotIn(HANDBOOK, fetched)
+        self.assertEqual(report["provenance"], [])
+        self.assertEqual(report["counts"]["downloaded_to_quarantine"], 0)
+
+    def test_the_loaders_count_a_url_recorded_in_the_enriched_manifest(self) -> None:
+        root = Path(self._dir.name)
+        library, _, _ = fixture(root, with_exclusion=True)
+        hold_without_url(library, PDF)
+        # no enriched manifest (a portable or test library): unchanged
+        self.assertIn("dcsa fcl_orientation_handbook_20260828.pdf", load_unsourced_documents(library))
+        record_in_enriched(library, "fcl-handbook", HANDBOOK)
+        self.assertEqual(load_unsourced_documents(library), {})
+        self.assertIn(canonicalize_url(HANDBOOK), load_known_documents(library)[1])
 
     def test_without_download_nothing_is_fetched_for_provenance(self) -> None:
         root = Path(self._dir.name)

@@ -498,6 +498,39 @@ class Fetcher:
         return data, metadata
 
 
+URL_FIELDS = ("canonical_source_uri", "canonical_source_url", "source_url", "source_uri")
+# Where the Archivist writes the published records with its reviewed decisions
+# applied (the same relative path it uses). A byte-verified official URL it
+# records by decision is written there only; documents.jsonl keeps each record
+# as it was ingested.
+ENRICHED_MANIFEST = "ROBOT_READABLE_DIRECTORY/MANIFESTS/DOCUMENTS_ENRICHED.jsonl"
+
+
+def record_urls(record: dict[str, Any]) -> list[str]:
+    """The official URLs a manifest record carries."""
+    return [record[field] for field in URL_FIELDS if isinstance(record.get(field), str) and record[field].startswith("http")]
+
+
+def load_recorded_urls(library_root: Path) -> dict[str, list[str]]:
+    """Official URLs recorded in the enriched manifest, by document_id.
+
+    A URL the Archivist recorded there (a reviewed decision, byte-verified)
+    is the document's official source as much as one in documents.jsonl.
+    Without this, the DoD CUI Program's copy of SF 901, whose dodcui.mil
+    address is recorded only there, stayed "unsourced", and every scan
+    compared DCSA's plain SF 901 of the same file name with it (bytes_differ,
+    2026-10-01 to 2026-12-15). A library with no enriched manifest has none.
+    """
+    path = library_root / ENRICHED_MANIFEST
+    recorded: dict[str, list[str]] = {}
+    if path.is_file():
+        for _, record in iter_jsonl(path):
+            urls = record_urls(record)
+            if urls and record.get("document_id"):
+                recorded.setdefault(str(record["document_id"]), []).extend(urls)
+    return recorded
+
+
 def load_known_documents(library_root: Path) -> tuple[set[str], set[str]]:
     entry = json.loads((library_root / "START_HERE_FOR_ROBOTS.json").read_text(encoding="utf-8-sig"))
     manifest = library_root / entry["documents"]
@@ -508,14 +541,10 @@ def load_known_documents(library_root: Path) -> tuple[set[str], set[str]]:
             value = record.get(field)
             if isinstance(value, str) and value:
                 filenames.add(Path(value).name.casefold())
-        for field in ("canonical_source_uri", "canonical_source_url", "source_url", "source_uri"):
-            value = record.get(field)
-            if isinstance(value, str) and value.startswith("http"):
-                urls.add(canonicalize_url(value))
+        urls.update(canonicalize_url(value) for value in record_urls(record))
+    for recorded in load_recorded_urls(library_root).values():
+        urls.update(canonicalize_url(value) for value in recorded)
     return filenames, urls
-
-
-URL_FIELDS = ("canonical_source_uri", "canonical_source_url", "source_url", "source_uri")
 
 
 def load_unsourced_documents(library_root: Path) -> dict[str, list[dict[str, str]]]:
@@ -530,11 +559,15 @@ def load_unsourced_documents(library_root: Path) -> dict[str, list[dict[str, str
     counts both names as known, so a link that matches only the original name
     must still get the byte check (DCSA's 'sf-328 (Aug 2026).pdf', held as
     'SF 328 Aug 2026.pdf', was called known unchecked on 2026-12-15).
+
+    A URL recorded in the enriched manifest (`load_recorded_urls`) counts as
+    one on record: that record is sourced and is not compared by name.
     """
     entry = json.loads((library_root / "START_HERE_FOR_ROBOTS.json").read_text(encoding="utf-8-sig"))
+    recorded = load_recorded_urls(library_root)
     unsourced: dict[str, list[dict[str, str]]] = {}
     for _, record in iter_jsonl(library_root / entry["documents"]):
-        if any(isinstance(record.get(f), str) and record[f].startswith("http") for f in URL_FIELDS):
+        if record_urls(record) or str(record.get("document_id")) in recorded:
             continue
         path = record.get("human_source_path")
         if isinstance(path, str) and path and (library_root / path).is_file():
