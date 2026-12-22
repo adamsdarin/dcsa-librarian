@@ -67,6 +67,14 @@ What is new in the registry, all handled in `src/library_custodian/listings.py` 
   applied to feeds or forms tables); `exclude_scope` names another scope and leaves to it
   every document it covers, so two sources reading one listing (`dod-security` and
   `dod-cyber`) never report the same document twice.
+- **`root_relative_prefixes`.** Path starts that always sit at the site root on that
+  source's pages. Every dcsa.mil listing source names `Portals/`: a link written
+  `Portals/161/...` without its leading slash is read from the root, not appended to the
+  page's address (DCSA's CUI Resources page, 2026-12-22).
+- **Host aliases** (`HOST_ALIASES` in `discovery.py`, not a registry key). A
+  `/download/<id>/` link on `site.cms.dni.gov` is the `www.odni.gov` document of the same
+  id and is requested there; `site.cms.dni.gov` answers `robots.txt` with 403, and the
+  robots rule is not relaxed for it.
 - **`watch_from_baseline`.** The first scan of such a source only records what it lists
   (`listed_before_watch` in the counts). Later scans report and download only what
   appears or changes. `discover --backfill` offers the earlier documents too; a back-fill

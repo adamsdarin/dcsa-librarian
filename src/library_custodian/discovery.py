@@ -303,6 +303,18 @@ URL_SAFE = "/%:@&=+$,;~-._!*'()"
 VOLATILE_QUERY_PARAMS = frozenset({"tmstv"})
 
 
+# A second host that serves the same documents as the one a source is keyed
+# by: host -> (the host the documents are keyed and requested under, the paths
+# this holds for). On 2026-12-22 odni.gov/accountability/ linked its four
+# /download/<id>/ documents on site.cms.dni.gov for a morning and then went
+# back to www.odni.gov. The ids were unchanged, but the scan read four new
+# addresses, and site.cms.dni.gov answers robots.txt with 403, so nothing could
+# be requested there (owner, 2026-12-22: treat them as the same documents).
+# They are requested on www.odni.gov, whose robots.txt can be read; the robots
+# rule itself is unchanged.
+HOST_ALIASES = {"site.cms.dni.gov": ("www.odni.gov", re.compile(r"^/download/\d+/"))}
+
+
 def _without_volatile_params(query: str) -> str:
     return "&".join(part for part in query.split("&")
                     if part and part.split("=", 1)[0].casefold() not in VOLATILE_QUERY_PARAMS)
@@ -323,6 +335,9 @@ def canonicalize_url(url: str, keep_volatile: bool = False) -> str:
     # Encoding here also collapses the encoded and unencoded spellings of one
     # document into a single identity.
     path = urllib.parse.quote(path, safe=URL_SAFE)
+    alias = HOST_ALIASES.get(hostname)
+    if alias and alias[1].match(path):
+        hostname = alias[0]
     query = parts.query if keep_volatile else _without_volatile_params(parts.query)
     query = urllib.parse.quote(query, safe=URL_SAFE + "?")
     return urllib.parse.urlunsplit((scheme, hostname + port, path, query, ""))
@@ -373,13 +388,25 @@ def quarantine_filename(filename: str, metadata: dict[str, Any]) -> str:
     return filename + (".html" if extension in {".htm", ".html"} else extension)
 
 
-def extract_links(html: str, base_url: str) -> list[dict[str, str]]:
+def extract_links(html: str, base_url: str, root_relative_prefixes: list[str] | None = None) -> list[dict[str, str]]:
+    """The links on a page, as absolute addresses.
+
+    ``root_relative_prefixes`` is a source's own list of path starts that always
+    sit at the site root. dcsa.mil keeps every file under /Portals/, and on
+    2026-12-22 its CUI Resources page linked one as "Portals/161/..." without the
+    leading slash, which resolves (in a browser too) to the page's address with
+    the path appended, a 404; the file was at the root (owner, 2026-12-22).
+    """
     parser = LinkParser()
     parser.feed(html)
     results: list[dict[str, str]] = []
     seen: set[str] = set()
+    prefixes = tuple(prefix.casefold() for prefix in root_relative_prefixes or [])
     for item in parser.links:
-        joined = urllib.parse.urljoin(base_url, item["href"])
+        href = item["href"].strip()
+        if prefixes and href.casefold().startswith(prefixes):
+            href = "/" + href
+        joined = urllib.parse.urljoin(base_url, href)
         absolute = canonicalize_url(joined)
         if absolute in seen:
             continue
@@ -917,7 +944,8 @@ def _crawl_links(source: dict[str, Any], fetcher: Fetcher) -> tuple[list[dict[st
         pages.append({"url": page_url, **metadata, "sha256": hashlib.sha256(data).hexdigest()})
         if "html" not in metadata.get("content_type", ""):
             continue
-        links = extract_links(data.decode("utf-8", errors="replace"), metadata.get("final_url") or page_url)
+        links = extract_links(data.decode("utf-8", errors="replace"), metadata.get("final_url") or page_url,
+                              source.get("root_relative_prefixes"))
         for link in links:
             url = link["url"]
             if urllib.parse.urlsplit(url).scheme != "https" or not domain_allowed(url, allowed_domains):
@@ -1359,7 +1387,8 @@ def capture_listing(registry_path: Path, source_id: str, output: Path) -> dict[s
         data, metadata = fetcher.get(url)
         if "html" not in metadata.get("content_type", ""):
             raise ValueError(f"{url} did not answer with a page (content type {metadata.get('content_type')!r})")
-        links = extract_links(data.decode("utf-8", errors="replace"), metadata.get("final_url") or url)
+        links = extract_links(data.decode("utf-8", errors="replace"), metadata.get("final_url") or url,
+                              source.get("root_relative_prefixes"))
         if not links:
             raise ValueError(f"{url} answered with a page that has no links; refusing to record an empty listing")
         pages.append(
