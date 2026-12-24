@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "federal-register-api",
-  "scanned_at": "2026-12-14T11:08:23Z",
+  "scanned_at": "2026-12-24T11:13:48Z",
   "documents": {
     "https://www.govinfo.gov/content/pkg/FR-2023-12-13/pdf/2023-27171.pdf": {
       "inferred_filename": "2023-27171.pdf",
@@ -219,6 +219,15 @@
       "listing_key": "FR 99-24813",
       "listing_fingerprint": "b4117bf009fa72a242988bda4f43af45"
     },
+    "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25557.pdf": {
+      "inferred_filename": "2026-25557.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 17 Dec 2026 18:52:20 GMT",
+      "content_length": "238139",
+      "listing_key": "FR 2026-25557",
+      "listing_fingerprint": "fa8363da3a9fa673d33130a47719ca3d"
+    },
     "https://www.govinfo.gov/content/pkg/FR-2026-10-28/pdf/2026-21938.pdf": {
       "inferred_filename": "2026-21938.pdf",
       "sha256": null,
@@ -398,15 +407,6 @@
       "content_length": "194256",
       "listing_key": "FR 2024-11023",
       "listing_fingerprint": "564d72db36f46261c0ec230bc115c446"
-    },
-    "https://www.govinfo.gov/content/pkg/FR-2024-05-20/pdf/2024-11020.pdf": {
-      "inferred_filename": "2024-11020.pdf",
-      "sha256": null,
-      "etag": null,
-      "last_modified": "Mon, 22 Sep 2025 23:51:19 GMT",
-      "content_length": "175327",
-      "listing_key": "FR 2024-11020",
-      "listing_fingerprint": "05bdebb0968277e4131435872669c997"
     },
     "https://www.govinfo.gov/content/pkg/FR-2026-11-12/pdf/2026-23044.pdf": {
       "inferred_filename": "2026-23044.pdf",
@@ -1008,7 +1008,6 @@
     "https://www.govinfo.gov/content/pkg/FR-2023-08-07/pdf/2023-16806.pdf",
     "https://www.govinfo.gov/content/pkg/FR-2023-12-13/pdf/2023-27171.pdf",
     "https://www.govinfo.gov/content/pkg/FR-2024-02-22/pdf/2024-03586.pdf",
-    "https://www.govinfo.gov/content/pkg/FR-2024-05-20/pdf/2024-11020.pdf",
     "https://www.govinfo.gov/content/pkg/FR-2024-05-20/pdf/2024-11023.pdf",
     "https://www.govinfo.gov/content/pkg/FR-2024-06-28/pdf/2024-14297.pdf",
     "https://www.govinfo.gov/content/pkg/FR-2024-09-11/pdf/2024-20563.pdf",
@@ -1034,7 +1033,8 @@
     "https://www.govinfo.gov/content/pkg/FR-2026-08-24/pdf/2026-17199.pdf",
     "https://www.govinfo.gov/content/pkg/FR-2026-09-02/pdf/2026-17941.pdf",
     "https://www.govinfo.gov/content/pkg/FR-2026-10-28/pdf/2026-21938.pdf",
-    "https://www.govinfo.gov/content/pkg/FR-2026-11-12/pdf/2026-23044.pdf"
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-12/pdf/2026-23044.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25557.pdf"
   ],
   "pages": [
     {
@@ -1082,10 +1082,10 @@
       "content_type": "application/json",
       "etag": "",
       "last_modified": "",
-      "content_length": "102832",
+      "content_length": "103031",
       "final_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22Defense+Counterintelligence+and+Security+Agency%22",
       "redirect_chain": [],
-      "sha256": "c32a00cf4076710af38ce2745a8ce71c27f8df7afd9f452f866c407e612e6627"
+      "sha256": "8cf75c314caa15538dcf9afd40ac405a1bf5b79ca3ed46a1e5bb1e5adc4f052d"
     },
     {
       "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=%22Personnel+Vetting+Questionnaire%22",

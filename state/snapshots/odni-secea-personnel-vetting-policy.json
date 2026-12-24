@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "odni-secea-personnel-vetting-policy",
-  "scanned_at": "2026-12-14T10:18:23Z",
+  "scanned_at": "2026-12-24T10:29:54Z",
   "documents": {
     "https://archive.dni.gov/files/NCSC/documents/Regulations/07-30-24_NCSC_SecEA_Policy_System_Memo_SSD.pdf": {
       "inferred_filename": "07-30-24_NCSC_SecEA_Policy_System_Memo_SSD.pdf",
@@ -127,7 +127,7 @@
       "content_length": "",
       "final_url": "https://archive.dni.gov/index.php/ncsc-how-we-work/ncsc-security-executive-agent/ncsc-policy",
       "redirect_chain": [],
-      "sha256": "1f80ad8c3b89f8ea5478bb45049c10f04530d9eb3954cebe9a6dd9a4e5fbc98d"
+      "sha256": "a414a5a6fd8532b4b0b1836ee25a10b6bbd372d67cd32b208f4775bf8986324b"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dod-issuances-dodi",
-  "scanned_at": "2026-12-14T10:00:46Z",
+  "scanned_at": "2026-12-24T10:09:55Z",
   "documents": {
     "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/330511p.pdf?ver=2020-08-27-144926-700": {
       "inferred_filename": "330511p.pdf",
@@ -575,7 +575,7 @@
       "content_length": "",
       "final_url": "https://www.esd.whs.mil/Directives/issuances/dodi/",
       "redirect_chain": [],
-      "sha256": "3f3ac544d5bf45f27fb2b315039fa752f4d6229908a53ecc0f4ac7274c5c8eb7"
+      "sha256": "e2af40e33feaad8add66bc3e26e562372df096199ce281b2b2e08aa92d319c00"
     }
   ]
 }

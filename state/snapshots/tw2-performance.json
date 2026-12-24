@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "tw2-performance",
-  "scanned_at": "2026-12-14T10:35:18Z",
+  "scanned_at": "2026-12-24T10:52:23Z",
   "documents": {
     "https://assets.performance.gov/files/PV_Basics_Fact_Sheet.pdf": {
       "inferred_filename": "PV_Basics_Fact_Sheet.pdf",
@@ -9,6 +9,20 @@
       "etag": null,
       "last_modified": null,
       "content_length": null
+    },
+    "https://www.performance.gov/assets/files/Personnel_Vetting_QPR_(FY26-Q4).pdf": {
+      "inferred_filename": "Personnel_Vetting_QPR_(FY26-Q4).pdf",
+      "sha256": "1415a4cc6ebf82430bacda07b95dff96eb1e5360a74b5dafa3103120c2e10179",
+      "etag": "\"3f3fa39b2818e90896e76bc391f86bfc\"",
+      "last_modified": "Wed, 23 Dec 2026 19:04:26 GMT",
+      "content_length": "582796"
+    },
+    "https://www.performance.gov/assets/files/QPR_Legacy_Metrics_(FY26-Q4).pdf": {
+      "inferred_filename": "QPR_Legacy_Metrics_(FY26-Q4).pdf",
+      "sha256": "298177315da65a79c1a17b71618bc4c2158814277f8f68615e951008f832329e",
+      "etag": "\"19e75a295f12fbbb887eeb9a60903bde\"",
+      "last_modified": "Wed, 23 Dec 2026 19:04:26 GMT",
+      "content_length": "423400"
     },
     "https://assets.performance.gov/files/Personnel_Vetting_QPR_(FY26-Q3).pdf": {
       "inferred_filename": "Personnel_Vetting_QPR_(FY26-Q3).pdf",
@@ -60,18 +74,20 @@
     "https://assets.performance.gov/files/PV_Basics_Fact_Sheet.pdf",
     "https://assets.performance.gov/files/Personnel_Vetting_QPR_(FY26-Q3).pdf",
     "https://assets.performance.gov/files/QPR_Legacy_Metrics_(FY26-Q2).pdf",
-    "https://assets.performance.gov/files/QPR_Legacy_Metrics_(FY26-Q3).pdf"
+    "https://assets.performance.gov/files/QPR_Legacy_Metrics_(FY26-Q3).pdf",
+    "https://www.performance.gov/assets/files/Personnel_Vetting_QPR_(FY26-Q4).pdf",
+    "https://www.performance.gov/assets/files/QPR_Legacy_Metrics_(FY26-Q4).pdf"
   ],
   "pages": [
     {
       "url": "https://www.performance.gov/trusted-workforce/",
       "content_type": "text/html",
-      "etag": "W/\"7b0635f497f6d7e29ec39fa05162f265\"",
-      "last_modified": "Wed, 09 Dec 2026 14:18:46 GMT",
+      "etag": "W/\"3e85c33bbf762c84bb743ee950046eef\"",
+      "last_modified": "Wed, 23 Dec 2026 19:04:26 GMT",
       "content_length": "",
       "final_url": "https://www.performance.gov/trusted-workforce/",
       "redirect_chain": [],
-      "sha256": "65ac763ab6b23245bc1eeab3776db03425dc8cd3cb4e8dc87abb128bc0dfc026"
+      "sha256": "f24608994f6956f1740f7d44367feca2d71c0c6c4f7143b2258826cbdc133aed"
     }
   ]
 }

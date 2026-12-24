@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
   "source_id": "cdse-job-aids-industrial",
-  "scanned_at": "2026-12-14T09:28:51Z",
+  "scanned_at": "2026-12-24T09:34:50Z",
   "documents": {
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/Industrial-Security-Program-Annual-Planner.pdf": {
+      "inferred_filename": "Industrial-Security-Program-Annual-Planner.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 18 Dec 2026 15:28:10 GMT",
+      "content_length": "888558"
+    },
     "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/security-incident-job-aid.pdf": {
       "inferred_filename": "security-incident-job-aid.pdf",
       "sha256": null,
       "etag": null,
       "last_modified": "Fri, 26 Jun 2026 16:46:44 GMT",
       "content_length": "1715021"
-    },
-    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/Industrial-Security-Program-Annual-Planner.pdf": {
-      "inferred_filename": "Industrial-Security-Program-Annual-Planner.pdf",
-      "sha256": null,
-      "etag": null,
-      "last_modified": "Mon, 05 Jan 2026 15:50:52 GMT",
-      "content_length": "1021259"
     },
     "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/Standard-Practice-Procedures.pdf": {
       "inferred_filename": "Standard-Practice-Procedures.pdf",
@@ -103,7 +103,7 @@
       "content_length": "46243",
       "final_url": "https://www.cdse.edu/Training/Job-Aids/Industrial-Security-Job-Aids/",
       "redirect_chain": [],
-      "sha256": "8317563dba86efdd944e6001603fb16b825a6687bfe4fe5da4e8ba7d8bed49ea"
+      "sha256": "db30a309f4d41de74e1461edd9ef1972cad302ebf7b9e0be42aa5ce7b3140af2"
     }
   ]
 }

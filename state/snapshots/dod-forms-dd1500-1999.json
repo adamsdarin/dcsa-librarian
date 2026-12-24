@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dod-forms-dd1500-1999",
-  "scanned_at": "2026-12-14T10:40:59Z",
+  "scanned_at": "2026-12-24T10:55:55Z",
   "documents": {
     "https://www.esd.whs.mil/Portals/54/Documents/DD/forms/dd/dd1848.pdf": {
       "inferred_filename": "dd1848.pdf",
@@ -25,7 +25,7 @@
       "content_length": "",
       "final_url": "https://www.esd.whs.mil/Directives/forms/dd1500_1999/",
       "redirect_chain": [],
-      "sha256": "0ddae13d27d280fc8d1fb385c0857131bbd84d3cbbc7f49c1b04fa9e1f5a189c"
+      "sha256": "df2c6e869e0f3ea7259b9d12f0953cfdd174a44c096dd94ed07c47cef7b4bfa2"
     },
     {
       "url": "https://www.esd.whs.mil/Directives/forms/dd1500_1999/DD1848/",
@@ -35,7 +35,7 @@
       "content_length": "44004",
       "final_url": "https://www.esd.whs.mil/Directives/forms/dd1500_1999/DD1848/",
       "redirect_chain": [],
-      "sha256": "b5fc21e8370a4714960941fe4b37ab6b17305204d9e8e4496b0c35650deb229b"
+      "sha256": "13ad6fb29537020dbe91cae39164d160f7a517a068bdd9b9c988fe686a856274"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "cdse-job-aids-insider-threat",
-  "scanned_at": "2026-12-14T09:28:51Z",
+  "scanned_at": "2026-12-24T09:34:50Z",
   "documents": {
     "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insiders-digital-footprint.pdf": {
       "inferred_filename": "insiders-digital-footprint.pdf",
@@ -198,13 +198,6 @@
       "etag": null,
       "last_modified": "Wed, 14 Dec 2022 19:24:08 GMT",
       "content_length": "373438"
-    },
-    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/customizable-dod-command-brief-for-insider-threat-awareness.pptx": {
-      "inferred_filename": "customizable-dod-command-brief-for-insider-threat-awareness.pptx",
-      "sha256": null,
-      "etag": null,
-      "last_modified": "Mon, 14 Nov 2022 13:52:49 GMT",
-      "content_length": "5616185"
     },
     "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INT_Employment_JobAid.pdf": {
       "inferred_filename": "INT_Employment_JobAid.pdf",
@@ -414,7 +407,6 @@
     "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/S1-TurningThemAroundNotTurningThemIn-FacilitationGuide.pdf",
     "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/S2-TheCriticalPathway-FacilitationGuide.pdf",
     "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/case-law.pdf",
-    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/customizable-dod-command-brief-for-insider-threat-awareness.pptx",
     "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/foreign-intelligence-entity-targeting-recruitment-methodology.pdf",
     "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-risk-jobaid.pdf",
     "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-threat-implem-guide-critical-man-job-aid.pdf",
@@ -447,7 +439,7 @@
       "content_length": "",
       "final_url": "https://www.cdse.edu/Training/Job-Aids/Insider-Threat-Job-Aids/",
       "redirect_chain": [],
-      "sha256": "7f8502a5f4d9fc4bf537839724adcc867c7c25fce1fbf55734d18913025757f3"
+      "sha256": "5d14516c185c662de4865e888236d1aafee52b4a06ae91a81a6136f1e0d06d52"
     }
   ]
 }

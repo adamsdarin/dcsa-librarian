@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "federal-register-executive-orders",
-  "scanned_at": "2026-12-14T11:08:23Z",
+  "scanned_at": "2026-12-24T11:13:48Z",
   "documents": {
     "https://www.govinfo.gov/content/pkg/FR-2022-10-14/pdf/2022-22531.pdf": {
       "inferred_filename": "2022-22531.pdf",
@@ -374,10 +374,10 @@
     },
     "https://www.govinfo.gov/content/pkg/FR-2010-11-09/pdf/2010-28360.pdf": {
       "inferred_filename": "2010-28360.pdf",
-      "sha256": null,
+      "sha256": "84eafe59e43010d5aba14bd9c1f79ecc4ff817d3a9d8a1e92b34aa0916b2de8a",
       "etag": null,
-      "last_modified": null,
-      "content_length": null,
+      "last_modified": "Tue, 23 Sep 2025 00:48:31 GMT",
+      "content_length": "137663",
       "listing_key": "FR 2010-28360",
       "listing_fingerprint": "dfb0f0d4b56edc2d3b4c2b285c1b3f30"
     },

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dod-issuances-dodd-cyber",
-  "scanned_at": "2026-12-14T10:00:46Z",
+  "scanned_at": "2026-12-24T10:09:55Z",
   "documents": {
     "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/814001p.PDF?ver=si7QmZONMCW2tStUt4ws3Q%3d%3d": {
       "inferred_filename": "814001p.PDF",
@@ -25,7 +25,7 @@
       "content_length": "",
       "final_url": "https://www.esd.whs.mil/Directives/issuances/dodd/",
       "redirect_chain": [],
-      "sha256": "dca81b30178505a6e8d97dec5847b70e83844f05dba45f9799bfede30d922afb"
+      "sha256": "ae241e7de0351ee27be791fc965e89bd23a9ae717aba10f317f3c1ceaabe21db"
     }
   ]
 }

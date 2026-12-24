@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "omb-memoranda",
-  "scanned_at": "2026-12-14T09:28:51Z",
+  "scanned_at": "2026-12-24T09:34:50Z",
   "documents": {
     "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf": {
       "inferred_filename": "M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
@@ -55,7 +55,7 @@
       "content_length": "",
       "final_url": "https://www.whitehouse.gov/omb/information-resources/guidance/memoranda/",
       "redirect_chain": [],
-      "sha256": "59620159d6e08dbc65443f446d76cf667cc9e4077efee30ab973a0315e93e777"
+      "sha256": "e032cd184d71ad2b98e5fddfa330be26c1b17d452357b73c92a4bb4f906427f7"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dpcap-class-deviations",
-  "scanned_at": "2026-12-14T09:28:51Z",
+  "scanned_at": "2026-12-24T09:34:50Z",
   "documents": {
     "https://www.acq.osd.mil/dpap/policy/policyvault/USA001438-26-DPCAP.pdf": {
       "inferred_filename": "USA001438-26-DPCAP.pdf",
@@ -34,12 +34,12 @@
     {
       "url": "https://www.acq.osd.mil/dpap/dars/class_deviations.html",
       "content_type": "text/html",
-      "etag": "\"6b006f35-c3cb\"",
-      "last_modified": "Fri, 20 Nov 2026 16:03:01 GMT",
-      "content_length": "50123",
+      "etag": "\"6b2ac122-c845\"",
+      "last_modified": "Tue, 22 Dec 2026 18:27:46 GMT",
+      "content_length": "51269",
       "final_url": "https://www.acq.osd.mil/dpap/dars/class_deviations.html",
       "redirect_chain": [],
-      "sha256": "08a9a00ad842f459339f624e99068a24ab6a82534a99b03eede96ee904fee597"
+      "sha256": "931714f26f3b8790489c5315fabda113833f3f9f8351db462ea3ae32b776ba81"
     }
   ]
 }

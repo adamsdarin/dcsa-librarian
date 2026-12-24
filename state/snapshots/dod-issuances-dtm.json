@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
   "source_id": "dod-issuances-dtm",
-  "scanned_at": "2026-12-14T10:00:46Z",
+  "scanned_at": "2026-12-24T10:09:55Z",
   "documents": {
-    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dtm/DTM-24-004.PDF?ver=xjHWilUsiMyXVOt7kR3t_g%3d%3d": {
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dtm/DTM-24-004.PDF?ver=zBWwi7ifasH2emVhQHoqeQ%3d%3d": {
       "inferred_filename": "DTM-24-004.PDF",
       "sha256": null,
       "etag": null,
-      "last_modified": "Mon, 04 Aug 2025 16:11:27 GMT",
-      "content_length": "409614",
+      "last_modified": "Wed, 16 Dec 2026 20:47:52 GMT",
+      "content_length": "274106",
       "listing_key": "DTM 24-004",
-      "listing_fingerprint": "a8127e8bcd9e885bf2591d3dd1734e19"
+      "listing_fingerprint": "846bc09355591553be45b38e354bb9a8"
     }
   },
   "document_urls": [
-    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dtm/DTM-24-004.PDF?ver=xjHWilUsiMyXVOt7kR3t_g%3d%3d"
+    "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dtm/DTM-24-004.PDF?ver=zBWwi7ifasH2emVhQHoqeQ%3d%3d"
   ],
   "pages": [
     {
@@ -27,7 +27,7 @@
       "redirect_chain": [
         "https://www.esd.whs.mil/DD/DoD-Issuances/DTM/"
       ],
-      "sha256": "f8bd37154e280c2019cacb60d9506fa89019bc2735b25da442167b977f422c73"
+      "sha256": "22bb551ac6bfb2845c7f25d37d3a6a5d5f1760b8b7b8c83512bb0ed3ec084f02"
     }
   ]
 }

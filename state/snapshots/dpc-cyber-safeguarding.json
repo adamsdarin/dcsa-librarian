@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dpc-cyber-safeguarding",
-  "scanned_at": "2026-12-14T09:28:51Z",
+  "scanned_at": "2026-12-24T09:34:50Z",
   "documents": {
     "https://www.acq.osd.mil/dpap/policy/policyvault/USA000807-22-DPC.pdf": {
       "inferred_filename": "USA000807-22-DPC.pdf",
@@ -114,12 +114,12 @@
     {
       "url": "https://www.acq.osd.mil/asda/dpc/cp/cyber/safeguarding.html",
       "content_type": "text/html",
-      "etag": "\"6ad612fe-a8bf\"",
-      "last_modified": "Mon, 19 Oct 2026 12:54:22 GMT",
-      "content_length": "43199",
+      "etag": "\"6b24251b-a900\"",
+      "last_modified": "Thu, 17 Dec 2026 18:08:27 GMT",
+      "content_length": "43264",
       "final_url": "https://www.acq.osd.mil/asda/dpc/cp/cyber/safeguarding.html",
       "redirect_chain": [],
-      "sha256": "720fedf46baae28bd09009f77aac1716869d01e40fa16e0b544a8e20bd6bfd80"
+      "sha256": "0899c72d36c0d6c2b97385de1e9ddcc775eeaf3132e1a3c2f7f0a6b59815333d"
     }
   ]
 }

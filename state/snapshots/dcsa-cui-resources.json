@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
   "source_id": "dcsa-cui-resources",
-  "scanned_at": "2026-12-14T11:08:23Z",
+  "scanned_at": "2026-12-24T11:13:48Z",
   "documents": {
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Contractual%20Considerations%20for%20Industry%20Version%201.pdf": {
-      "inferred_filename": "DCSA CUI Contractual Considerations for Industry Version 1.pdf",
+    "https://www.dcsa.mil/Portals/161/Documents/CTP/CUI/DCSA_CUI_Contractual_Considerations_for_Industry_Version_1_%2026-12-03.pdf": {
+      "inferred_filename": "DCSA_CUI_Contractual_Considerations_for_Industry_Version_1_ 26-12-03.pdf",
       "sha256": null,
       "etag": null,
-      "last_modified": "Tue, 07 Nov 2023 16:15:25 GMT",
-      "content_length": "194370"
+      "last_modified": "Fri, 18 Dec 2026 15:48:07 GMT",
+      "content_length": "195429"
     },
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20101%20Version%202U.pdf": {
-      "inferred_filename": "DCSA CUI 101 Version 2U.pdf",
+    "https://www.dcsa.mil/Portals/161/Documents/CTP/CUI/DCSA_CUI_101_Version%202_26-12-03.pdf": {
+      "inferred_filename": "DCSA_CUI_101_Version 2_26-12-03.pdf",
       "sha256": null,
       "etag": null,
-      "last_modified": "Mon, 06 Nov 2023 21:46:04 GMT",
-      "content_length": "221498"
+      "last_modified": "Fri, 18 Dec 2026 20:02:12 GMT",
+      "content_length": "225435"
     },
     "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Roadmap%20to%20Compliance%20Version%203U.pdf": {
       "inferred_filename": "DCSA CUI Roadmap to Compliance Version 3U.pdf",
@@ -24,12 +24,12 @@
       "last_modified": "Mon, 06 Nov 2023 21:46:20 GMT",
       "content_length": "1917896"
     },
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DoD%20CUI%20ResourcesU.pdf": {
-      "inferred_filename": "DoD CUI ResourcesU.pdf",
+    "https://www.dcsa.mil/Portals/161/Documents/CTP/CUI/DoD_CUI_ResourcesU_26-12-03.pdf": {
+      "inferred_filename": "DoD_CUI_ResourcesU_26-12-03.pdf",
       "sha256": null,
       "etag": null,
-      "last_modified": "Mon, 06 Nov 2023 21:46:16 GMT",
-      "content_length": "318054"
+      "last_modified": "Fri, 18 Dec 2026 20:08:13 GMT",
+      "content_length": "241102"
     },
     "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Quick%20Start%20Guide%20Version%202U.pdf": {
       "inferred_filename": "DCSA CUI Quick Start Guide Version 2U.pdf",
@@ -38,12 +38,12 @@
       "last_modified": "Mon, 06 Nov 2023 21:46:14 GMT",
       "content_length": "1064882"
     },
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Training%20Template%20Version%203.pdf": {
-      "inferred_filename": "DCSA CUI Training Template Version 3.pdf",
+    "https://www.dcsa.mil/Portals/161/Documents/CTP/CUI/DCSA_CUI%20Training_Template_Version4_26-12-18.pdf": {
+      "inferred_filename": "DCSA_CUI Training_Template_Version4_26-12-18.pdf",
       "sha256": null,
       "etag": null,
-      "last_modified": "Mon, 06 Nov 2023 21:13:48 GMT",
-      "content_length": "3071559"
+      "last_modified": "Fri, 18 Dec 2026 20:14:01 GMT",
+      "content_length": "3297734"
     },
     "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Glossary%20and%20Policy%20Summaries%20Version%202U.pdf": {
       "inferred_filename": "DCSA CUI Glossary and Policy Summaries Version 2U.pdf",
@@ -59,19 +59,12 @@
       "last_modified": "Mon, 06 Nov 2023 21:46:04 GMT",
       "content_length": "570090"
     },
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Destruction%20Guidance%20Version%202U.pdf": {
-      "inferred_filename": "DCSA CUI Destruction Guidance Version 2U.pdf",
+    "https://www.dcsa.mil/Portals/161/Documents/CTP/CUI/DCSA_CUI_Destruction_Guidance_Version_2U_26-12-03.pdf": {
+      "inferred_filename": "DCSA_CUI_Destruction_Guidance_Version_2U_26-12-03.pdf",
       "sha256": null,
       "etag": null,
-      "last_modified": "Mon, 06 Nov 2023 21:46:03 GMT",
-      "content_length": "254414"
-    },
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSATeleworkDosDontsVersion2U.pdf": {
-      "inferred_filename": "DCSATeleworkDosDontsVersion2U.pdf",
-      "sha256": null,
-      "etag": null,
-      "last_modified": "Mon, 06 Nov 2023 21:46:09 GMT",
-      "content_length": "339761"
+      "last_modified": "Fri, 18 Dec 2026 20:22:50 GMT",
+      "content_length": "196909"
     },
     "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Frequently%20Asked%20Questions%20(May%202025).pdf": {
       "inferred_filename": "DCSA CUI Frequently Asked Questions (May 2025).pdf",
@@ -87,52 +80,27 @@
       "last_modified": "Mon, 06 Nov 2023 21:46:18 GMT",
       "content_length": "590675"
     },
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/CUI%20Quarterly%20Newsletter%20-%20March%202026.pdf": {
-      "inferred_filename": "CUI Quarterly Newsletter - March 2026.pdf",
-      "sha256": null,
-      "etag": null,
-      "last_modified": "Thu, 05 Mar 2026 19:49:26 GMT",
-      "content_length": "612109"
-    },
     "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Landscape%20Version%202U.pdf": {
       "inferred_filename": "DCSA CUI Landscape Version 2U.pdf",
       "sha256": null,
       "etag": null,
       "last_modified": "Mon, 06 Nov 2023 21:46:05 GMT",
       "content_length": "987603"
-    },
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Self-Inspection%20Tool%20for%20DoDU.pdf": {
-      "inferred_filename": "DCSA CUI Self-Inspection Tool for DoDU.pdf",
-      "sha256": null,
-      "etag": null,
-      "last_modified": "Mon, 06 Nov 2023 21:46:05 GMT",
-      "content_length": "717591"
-    },
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/SF901-18a%20CUI%20Cover%20Sheet.pdf": {
-      "inferred_filename": "SF901-18a CUI Cover Sheet.pdf",
-      "sha256": "26f2edc6526602fb7d8a2549cc3bf195d4a922e8614918fc20aebaf90ee394e1",
-      "etag": null,
-      "last_modified": "Mon, 06 Nov 2023 18:11:09 GMT",
-      "content_length": "590675"
     }
   },
   "document_urls": [
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/CUI%20Quarterly%20Newsletter%20-%20March%202026.pdf",
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20101%20Version%202U.pdf",
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Contractual%20Considerations%20for%20Industry%20Version%201.pdf",
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Destruction%20Guidance%20Version%202U.pdf",
     "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Frequently%20Asked%20Questions%20(May%202025).pdf",
     "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Glossary%20and%20Policy%20Summaries%20Version%202U.pdf",
     "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Landscape%20Version%202U.pdf",
     "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Quick%20Start%20Guide%20Version%202U.pdf",
     "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Roadmap%20to%20Compliance%20Version%203U.pdf",
     "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Security%20Controls%20Playbook%20Version%202U.xlsx",
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Self-Inspection%20Tool%20for%20DoDU.pdf",
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSA%20CUI%20Training%20Template%20Version%203.pdf",
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DCSATeleworkDosDontsVersion2U.pdf",
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/DoD%20CUI%20ResourcesU.pdf",
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/SF901-18a%20CUI%20Cover%20Sheet.pdf",
-    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/SF901-18a%20CUI%20Cover%20SheetU.pdf"
+    "https://www.dcsa.mil/Portals/128/Documents/CTP/CUI/SF901-18a%20CUI%20Cover%20SheetU.pdf",
+    "https://www.dcsa.mil/Portals/161/Documents/CTP/CUI/DCSA_CUI%20Training_Template_Version4_26-12-18.pdf",
+    "https://www.dcsa.mil/Portals/161/Documents/CTP/CUI/DCSA_CUI_101_Version%202_26-12-03.pdf",
+    "https://www.dcsa.mil/Portals/161/Documents/CTP/CUI/DCSA_CUI_Contractual_Considerations_for_Industry_Version_1_%2026-12-03.pdf",
+    "https://www.dcsa.mil/Portals/161/Documents/CTP/CUI/DCSA_CUI_Destruction_Guidance_Version_2U_26-12-03.pdf",
+    "https://www.dcsa.mil/Portals/161/Documents/CTP/CUI/DoD_CUI_ResourcesU_26-12-03.pdf"
   ],
   "pages": [
     {
@@ -143,7 +111,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Industrial-Security/Controlled-Unclassified-Information-CUI/Controlled-Unclassified-Information-CUI-Resources/",
       "redirect_chain": [],
-      "sha256": "17e3ada341bf139f35231fb3bf7bedeab9940617ce881c73eaa9e562162dad16"
+      "sha256": "2be37546d2b73129022fb475be6254b9c4bc9feb3bc1500f02e34a39e888c4eb"
     }
   ]
 }

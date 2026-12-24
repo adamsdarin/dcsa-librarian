@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
   "source_id": "gao-reports",
-  "scanned_at": "2026-12-14T10:09:05Z",
+  "scanned_at": "2026-12-24T10:19:20Z",
   "documents": {},
   "document_urls": [],
   "pages": [
     {
       "url": "https://www.gao.gov/rss/reports.xml",
       "content_type": "application/rss+xml",
-      "etag": "\"1797069884\"",
-      "last_modified": "Sat, 12 Dec 2026 10:04:44 GMT",
+      "etag": "\"1798056307\"",
+      "last_modified": "Wed, 23 Dec 2026 20:05:07 GMT",
       "content_length": "",
       "final_url": "https://www.gao.gov/rss/reports.xml",
       "redirect_chain": [],
-      "sha256": "4cfb533a4eef314076baf56f4a55b0a75302167acfc3a7b345c60156c4d058f7"
+      "sha256": "39d91c40d82116a83ebceb1e34885ec5f883d90d22b154cb5cdc4dea72d02258"
     }
   ]
 }

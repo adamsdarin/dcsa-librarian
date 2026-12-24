@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "odni-ncsc-resources",
-  "scanned_at": "2026-12-14T10:18:23Z",
+  "scanned_at": "2026-12-24T10:29:54Z",
   "documents": {
     "https://www.odni.gov/download/6611/": {
       "inferred_filename": "6611",
@@ -47,7 +47,7 @@
       "content_length": "",
       "final_url": "https://www.odni.gov/about/mission-centers-directorates/ncsc/resources/",
       "redirect_chain": [],
-      "sha256": "7f79aec49b771366927fe769791a711b99443207bf60fdfda55ea5edb934602c"
+      "sha256": "b62cf6780239e6e39a5e711dd58576e5b6872fb3e1ca535eb5c02ec28c46e205"
     }
   ]
 }

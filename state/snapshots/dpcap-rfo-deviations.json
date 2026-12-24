@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dpcap-rfo-deviations",
-  "scanned_at": "2026-12-14T09:28:51Z",
+  "scanned_at": "2026-12-24T09:34:50Z",
   "documents": {
     "https://www.acq.osd.mil/dpap/dars/classdev/DFARS_RFO/Part-204/2026-O0043_TAB_A_Deviation_Memo_Part_204.pdf": {
       "inferred_filename": "2026-O0043_TAB_A_Deviation_Memo_Part_204.pdf",
@@ -42,12 +42,12 @@
     {
       "url": "https://www.acq.osd.mil/dpap/dars/dfars_far_overhaul_class_deviations.html",
       "content_type": "text/html",
-      "etag": "\"6ada7e43-1969a\"",
-      "last_modified": "Thu, 22 Oct 2026 21:21:07 GMT",
-      "content_length": "104090",
+      "etag": "\"6b2ac122-1969e\"",
+      "last_modified": "Tue, 22 Dec 2026 18:27:46 GMT",
+      "content_length": "104094",
       "final_url": "https://www.acq.osd.mil/dpap/dars/dfars_far_overhaul_class_deviations.html",
       "redirect_chain": [],
-      "sha256": "44ad5219ef2e506c6c2ab661bd758e5c8d9f67459cacea4d1fe119258fd81fca"
+      "sha256": "d4c0e267926bc65f831cc858909192f4e86cf5b4b382e9e5c09aaa132fb0ffd4"
     }
   ]
 }
