@@ -1,0 +1,117 @@
+{
+  "schema_version": 2,
+  "source_id": "cdse-job-aids-industrial-flyers",
+  "scanned_at": "2026-12-24T19:46:53Z",
+  "documents": {
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/classified-visits-and-meetings.pdf": {
+      "inferred_filename": "classified-visits-and-meetings.pdf",
+      "sha256": "6b11c8577b66a7e1cc4147ddbbfed7d90d258cd78aceb5ff440f15d302c86627",
+      "etag": null,
+      "last_modified": "Thu, 19 Dec 2024 18:44:46 GMT",
+      "content_length": "575319"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/counterintelligence.pdf": {
+      "inferred_filename": "counterintelligence.pdf",
+      "sha256": "acd05bcbfaae42f4eefecbe30a75025d6f9f94be1d7a92ea25918e3f9b69f81e",
+      "etag": null,
+      "last_modified": "Thu, 19 Dec 2024 18:44:46 GMT",
+      "content_length": "820748"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/foreign-travel.pdf": {
+      "inferred_filename": "foreign-travel.pdf",
+      "sha256": "d9a325c7aa86c93f5d60cf78200cf911ea750b5ffe5d58f7e15602f7ef6d7789",
+      "etag": null,
+      "last_modified": "Thu, 19 Dec 2024 18:44:46 GMT",
+      "content_length": "514497"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/insider-threat-indicators-and-reporting.pdf": {
+      "inferred_filename": "insider-threat-indicators-and-reporting.pdf",
+      "sha256": "90cfbc6dcbf856850ac50e1963f42c978db4474b9dd3c24def1ce21baca1d1e3",
+      "etag": null,
+      "last_modified": "Thu, 19 Dec 2024 18:44:46 GMT",
+      "content_length": "561994"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/investigation-and-clearance-process.pdf": {
+      "inferred_filename": "investigation-and-clearance-process.pdf",
+      "sha256": "6d93a3d6960964982531d71312d4d97205026b35a3411f6ba21dabf5df50bc86",
+      "etag": null,
+      "last_modified": "Thu, 19 Dec 2024 18:44:45 GMT",
+      "content_length": "491779"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/make-sure-its-secure.pdf": {
+      "inferred_filename": "make-sure-its-secure.pdf",
+      "sha256": "5a5f1e8fa6356a3b98749360c0553ab1ee16da8d6b1f1bdde9310781a8786e0f",
+      "etag": null,
+      "last_modified": "Thu, 19 Dec 2024 18:44:45 GMT",
+      "content_length": "442375"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/opsec.pdf": {
+      "inferred_filename": "opsec.pdf",
+      "sha256": "1cd67112034b96318de781a89ccf3d13b38372671b0a51aa78d68ec850c41ac5",
+      "etag": null,
+      "last_modified": "Thu, 19 Dec 2024 18:44:46 GMT",
+      "content_length": "533660"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/reporting-requirements.pdf": {
+      "inferred_filename": "reporting-requirements.pdf",
+      "sha256": "371eed23dd3fa753c32d4dc1491830e9ebb163b2bdd657efb60556d3afb94f32",
+      "etag": null,
+      "last_modified": "Thu, 19 Dec 2024 18:44:46 GMT",
+      "content_length": "526118"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/safeguarding-classified-material.pdf": {
+      "inferred_filename": "safeguarding-classified-material.pdf",
+      "sha256": "9e7c754ea30f729b226d1bd8dc833ef8435a89703bc1496218981fb25316b2f1",
+      "etag": null,
+      "last_modified": "Thu, 19 Dec 2024 18:44:46 GMT",
+      "content_length": "479765"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/security-awareness.pdf": {
+      "inferred_filename": "security-awareness.pdf",
+      "sha256": "1ddbcee5debe4e7d6712d4873817111c7304ee886247ba7466a5cc399d821f12",
+      "etag": null,
+      "last_modified": "Thu, 19 Dec 2024 18:44:45 GMT",
+      "content_length": "380961"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/security-violations.pdf": {
+      "inferred_filename": "security-violations.pdf",
+      "sha256": "f46bf3c65e25468cca1af0e95c84895f3b0090331498c5236a8a0858803615b3",
+      "etag": null,
+      "last_modified": "Thu, 19 Dec 2024 18:44:45 GMT",
+      "content_length": "865225"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/upcoming-security-review.pdf": {
+      "inferred_filename": "upcoming-security-review.pdf",
+      "sha256": "e39c0eaa5ad36315c54b537b39880648860cecc399819e6ef5cbb4d4550b34d6",
+      "etag": null,
+      "last_modified": "Thu, 19 Dec 2024 18:44:46 GMT",
+      "content_length": "777403"
+    }
+  },
+  "document_urls": [
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/classified-visits-and-meetings.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/counterintelligence.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/foreign-travel.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/insider-threat-indicators-and-reporting.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/investigation-and-clearance-process.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/make-sure-its-secure.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/opsec.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/reporting-requirements.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/safeguarding-classified-material.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/security-awareness.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/security-violations.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/flyers/upcoming-security-review.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.cdse.edu/Training/Job-Aids/Industrial-Security-Job-Aids/Industrial-Security-Flyers/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "42994",
+      "final_url": "https://www.cdse.edu/Training/Job-Aids/Industrial-Security-Job-Aids/Industrial-Security-Flyers/",
+      "redirect_chain": [],
+      "sha256": "a2f35f821d9af7e5b9252402ba25ac2073043f835fd518c579e1a8ac7bb6e826"
+    }
+  ]
+}

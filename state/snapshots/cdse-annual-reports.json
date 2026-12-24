@@ -1,0 +1,139 @@
+{
+  "schema_version": 2,
+  "source_id": "cdse-annual-reports",
+  "scanned_at": "2026-12-24T19:46:53Z",
+  "documents": {
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/2024-year-end-report.pdf": {
+      "inferred_filename": "2024-year-end-report.pdf",
+      "sha256": "c96f01418d0c81ecf86792124c580e269512c5588753d2f1660c44b06c51153f",
+      "etag": null,
+      "last_modified": "Fri, 16 May 2025 15:28:32 GMT",
+      "content_length": "9672392"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/2023-year-end-report.pdf": {
+      "inferred_filename": "2023-year-end-report.pdf",
+      "sha256": "d743e3410a916ed73181df51e1e6c924f6c4efb5d81d3fabde9b5bf2c6019e36",
+      "etag": null,
+      "last_modified": "Fri, 16 May 2025 16:46:23 GMT",
+      "content_length": "12066065"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/2017-year-end-report.pdf?ver=FjFxTi9p-apAFDT4QjwgDg%3d%3d": {
+      "inferred_filename": "2017-year-end-report.pdf",
+      "sha256": "b2268e7bf6b0510a48f05d50c5e49700d623a74556f82fc7fb47f8d3822c4a1f",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 15:30:17 GMT",
+      "content_length": "6669896"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/2013-year-end-report.pdf?ver=8WquqzKPArQ9EmClmJn7ew%3d%3d": {
+      "inferred_filename": "2013-year-end-report.pdf",
+      "sha256": "6fa1a65da240613900802ae529d201bdf31d9fea12ef4ed51fe350351c1820b3",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 15:28:40 GMT",
+      "content_length": "5056121"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/2016-year-end-report.pdf?ver=5mzlDGYE4vvMTdzR7O3j3Q%3d%3d": {
+      "inferred_filename": "2016-year-end-report.pdf",
+      "sha256": "26421cec8c37e18f4f3e6a01224448cc5f234ab9e6e0979ca00b668fca8dd34f",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 15:30:22 GMT",
+      "content_length": "4908635"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/YEAR-2012-digital.pdf?ver=KmbBL-iEmuZXYSWlIrN8Ww%3d%3d": {
+      "inferred_filename": "YEAR-2012-digital.pdf",
+      "sha256": "5b68aa19665ef9a5d58fef2153bdc45dd8806722c35fe22ad94ff6a82a3ae8d6",
+      "etag": null,
+      "last_modified": "Wed, 18 Aug 2021 18:37:38 GMT",
+      "content_length": "4312101"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/2015-year-end-report.pdf?ver=Oa69JN03-HEhXvWy1QE2-A%3d%3d": {
+      "inferred_filename": "2015-year-end-report.pdf",
+      "sha256": "e137d3ae7ba54fe19beaf21deccc7a5e865e4c0a0a131489fbb8ee5f4ab4ad09",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 15:27:01 GMT",
+      "content_length": "2364835"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/2011-year-end-report.pdf?ver=iP7NXG9LTSSRIihKHwtv8A%3d%3d": {
+      "inferred_filename": "2011-year-end-report.pdf",
+      "sha256": "86160f561e68b4ec5a66872de0d3cdb071d1875b7584e6c0112231aacbaf6614",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 15:28:38 GMT",
+      "content_length": "3590834"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/2018-year-end-report.pdf?ver=sNezf0ESx8HuBW5IYCyQHg%3d%3d": {
+      "inferred_filename": "2018-year-end-report.pdf",
+      "sha256": "ae3a161b7403c8191e3a7de2ad87ae45f070f5dfa6706b4f3c710aabf1f74757",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 15:29:24 GMT",
+      "content_length": "3833541"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/2014-year-end-report.pdf?ver=dfovrYo8hN9bpRMQWsWtVQ%3d%3d": {
+      "inferred_filename": "2014-year-end-report.pdf",
+      "sha256": "f8f42239c28148464f488fc51d78c881e8c7e6c57af4e221f4083fa785a37703",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 15:27:25 GMT",
+      "content_length": "7639257"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/YearEndReport-122110.pdf": {
+      "inferred_filename": "YearEndReport-122110.pdf",
+      "sha256": "94a7dd6597a2a3ec87f453162d249ddfebaed057b28be5a538f2dff693653b7e",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 15:30:29 GMT",
+      "content_length": "2481434"
+    }
+  },
+  "document_urls": [
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/2011-year-end-report.pdf?ver=iP7NXG9LTSSRIihKHwtv8A%3d%3d",
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/2013-year-end-report.pdf?ver=8WquqzKPArQ9EmClmJn7ew%3d%3d",
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/2014-year-end-report.pdf?ver=dfovrYo8hN9bpRMQWsWtVQ%3d%3d",
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/2015-year-end-report.pdf?ver=Oa69JN03-HEhXvWy1QE2-A%3d%3d",
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/2016-year-end-report.pdf?ver=5mzlDGYE4vvMTdzR7O3j3Q%3d%3d",
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/2017-year-end-report.pdf?ver=FjFxTi9p-apAFDT4QjwgDg%3d%3d",
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/2018-year-end-report.pdf?ver=sNezf0ESx8HuBW5IYCyQHg%3d%3d",
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/2023-year-end-report.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/2024-year-end-report.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/YEAR-2012-digital.pdf?ver=KmbBL-iEmuZXYSWlIrN8Ww%3d%3d",
+    "https://www.cdse.edu/Portals/124/Documents/publications/yer/YearEndReport-122110.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.cdse.edu/About-CDSE/CDSE-Electronic-Library/Security-Training-Annual-Reports/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "41099",
+      "final_url": "https://www.cdse.edu/About-CDSE/CDSE-Electronic-Library/Security-Training-Annual-Reports/",
+      "redirect_chain": [],
+      "sha256": "dc89196829d2f09305e0b8cef581c4ff241a1da26894580677221e7852fd7985"
+    },
+    {
+      "url": "https://www.cdse.edu/About-CDSE/CDSE-Electronic-Library/Security-Training-Annual-Reports/2024-Annual-Report/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/About-CDSE/CDSE-Electronic-Library/Security-Training-Annual-Reports/2024-Annual-Report/",
+      "redirect_chain": [],
+      "sha256": "762eed2eddfadc628c7161090e3bab40cf69e9593fd85f691ced0cd721afbff3"
+    },
+    {
+      "url": "https://www.cdse.edu/About-CDSE/CDSE-Electronic-Library/Security-Training-Annual-Reports/2023-Annual-Report/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "48971",
+      "final_url": "https://www.cdse.edu/About-CDSE/CDSE-Electronic-Library/Security-Training-Annual-Reports/2023-Annual-Report/",
+      "redirect_chain": [],
+      "sha256": "b860e049ce5309dff568951e6a58dd309239f6c3e27da8c394a6568a8753517f"
+    },
+    {
+      "url": "https://www.cdse.edu/About-CDSE/CDSE-Electronic-Library/Security-Training-Annual-Reports/Archives/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/About-CDSE/CDSE-Electronic-Library/Security-Training-Annual-Reports/Archives/",
+      "redirect_chain": [],
+      "sha256": "ecc3aa014d226b84a256f0f8ca76b2a91370c91e20b2b7a6a59f1014655b5207"
+    }
+  ]
+}

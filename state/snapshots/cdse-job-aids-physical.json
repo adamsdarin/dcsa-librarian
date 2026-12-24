@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "source_id": "cdse-job-aids-physical",
+  "scanned_at": "2026-12-24T19:46:53Z",
+  "documents": {
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/Implementing-Effective-Physical-Security-Countermeasures-Job-Aid.pdf": {
+      "inferred_filename": "Implementing-Effective-Physical-Security-Countermeasures-Job-Aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 28 Feb 2022 16:13:43 GMT",
+      "content_length": "1534865"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/PYJ0186-SID.pdf": {
+      "inferred_filename": "PYJ0186-SID.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 17:54:26 GMT",
+      "content_length": "1052497"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/PYJ0191-AAE.pdf": {
+      "inferred_filename": "PYJ0191-AAE.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:49:35 GMT",
+      "content_length": "703107"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/JobAid-ChangingCombinationX07X09Locks.pdf": {
+      "inferred_filename": "JobAid-ChangingCombinationX07X09Locks.pdf",
+      "sha256": "0cf12257dc43774fff290d981bdd894a988e0c23c91859b9459e62808f3fbf58",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 12:49:47 GMT",
+      "content_length": "206919"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/JobAid-OperatingX07X09Locks.pdf": {
+      "inferred_filename": "JobAid-OperatingX07X09Locks.pdf",
+      "sha256": "e50e979bd36ff0cd0d321a7299cde006fde054511b17f65449ffa1a999d68206",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 12:49:47 GMT",
+      "content_length": "147909"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/ChangingX10-jobaid.pdf": {
+      "inferred_filename": "ChangingX10-jobaid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 17:58:05 GMT",
+      "content_length": "1911533"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/Changing2740B-jobaid.pdf": {
+      "inferred_filename": "Changing2740B-jobaid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 17:57:26 GMT",
+      "content_length": "2194396"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/DialingX10-jobaid.pdf": {
+      "inferred_filename": "DialingX10-jobaid.pdf",
+      "sha256": "4194cce4b98998b7db1ff1542d7388248230cdb3b336e586bcdce381eb38f501",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 17:58:32 GMT",
+      "content_length": "737057"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/DialingSG2740B-jobaid.pdf": {
+      "inferred_filename": "DialingSG2740B-jobaid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 17:58:15 GMT",
+      "content_length": "971448"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/SG2740.pdf": {
+      "inferred_filename": "SG2740.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 18:03:23 GMT",
+      "content_length": "333661"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/X-08_Handout.pdf": {
+      "inferred_filename": "X-08_Handout.pdf",
+      "sha256": "4de3e01f7aa3be92fcb74435badcc957ef56e1f84a9ef0da7d6f0060be940f27",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 18:04:13 GMT",
+      "content_length": "703500"
+    }
+  },
+  "document_urls": [
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/Changing2740B-jobaid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/ChangingX10-jobaid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/DialingSG2740B-jobaid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/DialingX10-jobaid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/Implementing-Effective-Physical-Security-Countermeasures-Job-Aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/JobAid-ChangingCombinationX07X09Locks.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/JobAid-OperatingX07X09Locks.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/PYJ0186-SID.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/PYJ0191-AAE.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/SG2740.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/X-08_Handout.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.cdse.edu/Training/Job-Aids/Physical-Security-Job-Aids/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "44294",
+      "final_url": "https://www.cdse.edu/Training/Job-Aids/Physical-Security-Job-Aids/",
+      "redirect_chain": [],
+      "sha256": "2b0bbd110774e1cb36421fe2999b6f00227388bcff45fb9734d8ab94d41f8e12"
+    }
+  ]
+}

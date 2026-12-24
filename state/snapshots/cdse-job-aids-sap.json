@@ -1,0 +1,93 @@
+{
+  "schema_version": 2,
+  "source_id": "cdse-job-aids-sap",
+  "scanned_at": "2026-12-24T19:46:53Z",
+  "documents": {
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/SAP-Security-Compliance-Inspection-Checklist.pdf": {
+      "inferred_filename": "SAP-Security-Compliance-Inspection-Checklist.pdf",
+      "sha256": "09fa06187f7586d3cd886b935b6df768d064b906ae5ab7818d0445595027cd86",
+      "etag": null,
+      "last_modified": "Thu, 17 Sep 2026 10:51:16 GMT",
+      "content_length": "251165"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/SAJ0247__CDSE_SAP_Prohibited_Items.pdf": {
+      "inferred_filename": "SAJ0247__CDSE_SAP_Prohibited_Items.pdf",
+      "sha256": "7253f6237658e516e4f758ff84fc592aaa145b009724e0fe06bb79e4ef0f67a6",
+      "etag": null,
+      "last_modified": "Thu, 14 Nov 2024 14:14:38 GMT",
+      "content_length": "399941"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/TSCO_trifold.pdf": {
+      "inferred_filename": "TSCO_trifold.pdf",
+      "sha256": "005e8f20955bd8f55b0eb0990e2b0abc7884fa74a55fc3eae7429a6a94a70d2e",
+      "etag": null,
+      "last_modified": "Mon, 28 Mar 2022 18:24:16 GMT",
+      "content_length": "224347"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/SAP_Briefings.pdf": {
+      "inferred_filename": "SAP_Briefings.pdf",
+      "sha256": "5fe5fefde5c5e60b8e9bf9e9d096ec68951b2c834623c6d4bdb7ce17532d7340",
+      "etag": null,
+      "last_modified": "Mon, 28 Mar 2022 18:24:18 GMT",
+      "content_length": "366981"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/sapnp-quick-ref-aid.pdf": {
+      "inferred_filename": "sapnp-quick-ref-aid.pdf",
+      "sha256": "c97bb694b783097542e468edac0f120593e8a783297d9a59c9e7057591093a39",
+      "etag": null,
+      "last_modified": "Mon, 22 Nov 2021 13:50:12 GMT",
+      "content_length": "1174483"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/SAJ0115-jobaid.pdf": {
+      "inferred_filename": "SAJ0115-jobaid.pdf",
+      "sha256": "ea586dd6b2d34772da58722bc1e37d76076ff39ec0204c58a2da039d20de64a3",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 14:44:50 GMT",
+      "content_length": "245639"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/CDSE-Transportation-Plan-JobAid.pdf": {
+      "inferred_filename": "CDSE-Transportation-Plan-JobAid.pdf",
+      "sha256": "30a6caf54d9c67cc792bd16580c0a02484403b9acfc1bb388aad6fe56ee119da",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 18:08:28 GMT",
+      "content_length": "52420"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/sap-security-incidents-trifold.pdf": {
+      "inferred_filename": "sap-security-incidents-trifold.pdf",
+      "sha256": "c0dc774a9fe09480764976aeee2a7de885c105eb053af4e0d1d784dec0ad17a7",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 14:41:47 GMT",
+      "content_length": "2039299"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/CDSE-SAPCAT-JobAid.pdf": {
+      "inferred_filename": "CDSE-SAPCAT-JobAid.pdf",
+      "sha256": "fecdfcd580e23f0030f71a394ae559bdfbc4583762b5ee1581607967a1261800",
+      "etag": null,
+      "last_modified": "Tue, 28 Jan 2025 17:46:32 GMT",
+      "content_length": "393649"
+    }
+  },
+  "document_urls": [
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/CDSE-SAPCAT-JobAid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/CDSE-Transportation-Plan-JobAid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/SAJ0115-jobaid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/SAJ0247__CDSE_SAP_Prohibited_Items.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/SAP-Security-Compliance-Inspection-Checklist.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/SAP_Briefings.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/TSCO_trifold.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/sap-security-incidents-trifold.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/sapnp-quick-ref-aid.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.cdse.edu/Training/Job-Aids/Special-Access-Programs-Job-Aids/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "44894",
+      "final_url": "https://www.cdse.edu/Training/Job-Aids/Special-Access-Programs-Job-Aids/",
+      "redirect_chain": [],
+      "sha256": "50b90e26e8b44f30ad2841f2ffffb63bbbd5fc9f5d5781c852238e144f274edf"
+    }
+  ]
+}

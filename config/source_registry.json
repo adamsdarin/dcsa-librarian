@@ -970,6 +970,155 @@
       "note": "CDSE (part of DCSA) cybersecurity job aids (9 on 2026-12-04). Training aids, not policy: a job aid restates requirements, it never sets one. The listing shows no dates and the files carry no version token, so a job aid replaced under the same address is caught only by the Last-Modified check. Policy Watch (fso-policy-watch docs/REQUIREMENTS.md R39; owner, 2026-12-04: \"add all of them\", the candidates in docs/SOURCE-CANDIDATES.md), added 2026-12-04."
     },
     {
+      "id": "cdse-job-aids-counterintelligence",
+      "enabled": true,
+      "url": "https://www.cdse.edu/Training/Job-Aids/Counterintelligence-Job-Aids/",
+      "allowed_domains": [
+        "cdse.edu"
+      ],
+      "max_depth": 0,
+      "max_pages": 1,
+      "watch_from_baseline": true,
+      "scope": {
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "authority_hint": "cdse_training_aid_not_policy",
+      "note": "CDSE (part of DCSA) counterintelligence job aids. PDFs only, which is what the Archivist takes in. Training aids, not policy: a job aid restates requirements, it never sets one. Owner, in chat 2026-12-18 (\"yes\" to adding the remaining CDSE pages and back-filling them), added 2026-12-24. Read by the monthly full scan only; not in a policy-watch job, which feeds the public Policy watch page."
+    },
+    {
+      "id": "cdse-job-aids-information",
+      "enabled": true,
+      "url": "https://www.cdse.edu/Training/Job-Aids/Information-Security-Job-Aids/",
+      "allowed_domains": [
+        "cdse.edu"
+      ],
+      "max_depth": 0,
+      "max_pages": 1,
+      "watch_from_baseline": true,
+      "scope": {
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "authority_hint": "cdse_training_aid_not_policy",
+      "note": "CDSE (part of DCSA) information security job aids. PDFs only, which is what the Archivist takes in. Training aids, not policy: a job aid restates requirements, it never sets one. Owner, in chat 2026-12-18 (\"yes\" to adding the remaining CDSE pages and back-filling them), added 2026-12-24. Read by the monthly full scan only; not in a policy-watch job, which feeds the public Policy watch page."
+    },
+    {
+      "id": "cdse-job-aids-personnel-vetting",
+      "enabled": true,
+      "url": "https://www.cdse.edu/Training/Job-Aids/Personnel-Vetting-Job-Aids/",
+      "allowed_domains": [
+        "cdse.edu"
+      ],
+      "max_depth": 0,
+      "max_pages": 1,
+      "watch_from_baseline": true,
+      "scope": {
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "authority_hint": "cdse_training_aid_not_policy",
+      "note": "CDSE (part of DCSA) personnel vetting job aids. PDFs only, which is what the Archivist takes in. Training aids, not policy: a job aid restates requirements, it never sets one. Owner, in chat 2026-12-18 (\"yes\" to adding the remaining CDSE pages and back-filling them), added 2026-12-24. Read by the monthly full scan only; not in a policy-watch job, which feeds the public Policy watch page."
+    },
+    {
+      "id": "cdse-job-aids-physical",
+      "enabled": true,
+      "url": "https://www.cdse.edu/Training/Job-Aids/Physical-Security-Job-Aids/",
+      "allowed_domains": [
+        "cdse.edu"
+      ],
+      "max_depth": 0,
+      "max_pages": 1,
+      "watch_from_baseline": true,
+      "scope": {
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "authority_hint": "cdse_training_aid_not_policy",
+      "note": "CDSE (part of DCSA) physical security job aids. PDFs only, which is what the Archivist takes in. Training aids, not policy: a job aid restates requirements, it never sets one. Owner, in chat 2026-12-18 (\"yes\" to adding the remaining CDSE pages and back-filling them), added 2026-12-24. Read by the monthly full scan only; not in a policy-watch job, which feeds the public Policy watch page."
+    },
+    {
+      "id": "cdse-job-aids-sap",
+      "enabled": true,
+      "url": "https://www.cdse.edu/Training/Job-Aids/Special-Access-Programs-Job-Aids/",
+      "allowed_domains": [
+        "cdse.edu"
+      ],
+      "max_depth": 0,
+      "max_pages": 1,
+      "watch_from_baseline": true,
+      "scope": {
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "authority_hint": "cdse_training_aid_not_policy",
+      "note": "CDSE (part of DCSA) special access program job aids. PDFs only, which is what the Archivist takes in. Training aids, not policy: a job aid restates requirements, it never sets one. Owner, in chat 2026-12-18 (\"yes\" to adding the remaining CDSE pages and back-filling them), added 2026-12-24. Read by the monthly full scan only; not in a policy-watch job, which feeds the public Policy watch page."
+    },
+    {
+      "id": "cdse-job-aids-industrial-flyers",
+      "enabled": true,
+      "url": "https://www.cdse.edu/Training/Job-Aids/Industrial-Security-Job-Aids/Industrial-Security-Flyers/",
+      "allowed_domains": [
+        "cdse.edu"
+      ],
+      "max_depth": 0,
+      "max_pages": 1,
+      "watch_from_baseline": true,
+      "scope": {
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "authority_hint": "cdse_training_aid_not_policy",
+      "note": "CDSE (part of DCSA) industrial security flyers, one page below the industrial security job aids. PDFs only, which is what the Archivist takes in. Training aids, not policy: a job aid restates requirements, it never sets one. Owner, in chat 2026-12-18 (\"yes\" to adding the remaining CDSE pages and back-filling them), added 2026-12-24. Read by the monthly full scan only; not in a policy-watch job, which feeds the public Policy watch page."
+    },
+    {
+      "id": "cdse-toolkits",
+      "enabled": true,
+      "url": "https://www.cdse.edu/Training/Toolkits/",
+      "allowed_domains": [
+        "cdse.edu"
+      ],
+      "max_depth": 1,
+      "max_pages": 45,
+      "crawl_path_prefix": "/Training/Toolkits/",
+      "watch_from_baseline": true,
+      "scope": {
+        "extensions": [
+          ".pdf"
+        ],
+        "exclude_paths": [
+          "/Portals/124/Documents/posters/"
+        ]
+      },
+      "authority_hint": "cdse_training_aid_not_policy",
+      "note": "CDSE (part of DCSA) toolkits: the index and the toolkit pages one link below it, CDSE-hosted files only (documents they link on other agencies' sites belong to those agencies' sources). Toolkits repeat job aids the job aid pages list, so one file can be reported by two sources. The posters they link are left out (skills/dcsa-librarian/references/cdse-intake.md, Scope). PDFs only, which is what the Archivist takes in. Training aids, not policy: a job aid restates requirements, it never sets one. Owner, in chat 2026-12-18 (\"yes\" to adding the remaining CDSE pages and back-filling them), added 2026-12-24. Read by the monthly full scan only; not in a policy-watch job, which feeds the public Policy watch page."
+    },
+    {
+      "id": "cdse-annual-reports",
+      "enabled": true,
+      "url": "https://www.cdse.edu/About-CDSE/CDSE-Electronic-Library/Security-Training-Annual-Reports/",
+      "allowed_domains": [
+        "cdse.edu"
+      ],
+      "max_depth": 1,
+      "max_pages": 6,
+      "crawl_path_prefix": "/About-CDSE/CDSE-Electronic-Library/Security-Training-Annual-Reports/",
+      "watch_from_baseline": true,
+      "scope": {
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "authority_hint": "cdse_training_aid_not_policy",
+      "note": "CDSE (part of DCSA) security training annual (year-end) reports and their archive page. PDFs only, which is what the Archivist takes in. Training aids, not policy: a job aid restates requirements, it never sets one. Owner, in chat 2026-12-18 (\"yes\" to adding the remaining CDSE pages and back-filling them), added 2026-12-24. Read by the monthly full scan only; not in a policy-watch job, which feeds the public Policy watch page."
+    },
+    {
       "id": "omb-memoranda",
       "enabled": true,
       "url": "https://www.whitehouse.gov/omb/information-resources/guidance/memoranda/",

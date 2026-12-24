@@ -1,0 +1,1947 @@
+{
+  "schema_version": 2,
+  "source_id": "cdse-toolkits",
+  "scanned_at": "2026-12-24T19:48:43Z",
+  "documents": {
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/SEAD-5.pdf": {
+      "inferred_filename": "SEAD-5.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:42:32 GMT",
+      "content_length": "3164782"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/SEAD-7.pdf": {
+      "inferred_filename": "SEAD-7.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:42:36 GMT",
+      "content_length": "2921218"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/DSDmemo160210.pdf": {
+      "inferred_filename": "DSDmemo160210.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:40:24 GMT",
+      "content_length": "305828"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Customer-Service-Requests-AVS.pdf": {
+      "inferred_filename": "Customer-Service-Requests-AVS.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 01 Apr 2025 11:43:02 GMT",
+      "content_length": "7521787"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/2012-FIS-Crosswalk-Job-Aid.pdf": {
+      "inferred_filename": "2012-FIS-Crosswalk-Job-Aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 03 May 2024 14:49:39 GMT",
+      "content_length": "883424"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/FPV-Investigative-Standards-2022-Crosswalk.pdf": {
+      "inferred_filename": "FPV-Investigative-Standards-2022-Crosswalk.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 27 May 2026 14:26:54 GMT",
+      "content_length": "173320"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/CUI-Quick-Marking-Tips.pdf": {
+      "inferred_filename": "CUI-Quick-Marking-Tips.pdf",
+      "sha256": "a0ad0d16271f74056646cfc5d26cb1bd7a9d92c8ea4f4bc0ce983d0b94aae181",
+      "etag": null,
+      "last_modified": "Tue, 16 Apr 2024 15:51:32 GMT",
+      "content_length": "1108213"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/Reporting-UD-Job-Aid.pdf": {
+      "inferred_filename": "Reporting-UD-Job-Aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 30 Jul 2024 14:36:24 GMT",
+      "content_length": "1041055"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/one-page-ud-desk-reference.pdf": {
+      "inferred_filename": "one-page-ud-desk-reference.pdf",
+      "sha256": "48733175a0e975ace45968c2d11fdfd532f7ef353bcf38a3c70a27d8fe6c6029",
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 11:37:28 GMT",
+      "content_length": "171965"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/glossary/CI-glossary.pdf": {
+      "inferred_filename": "CI-glossary.pdf",
+      "sha256": "02bf5acfa9da4ba8d4a9e6d4603cfd7ad0daf83fd98cbc1b9fae5966683dd6b3",
+      "etag": null,
+      "last_modified": "Wed, 20 Mar 2024 13:55:38 GMT",
+      "content_length": "943473"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/adverse-information-reporting-march-2014.pdf": {
+      "inferred_filename": "adverse-information-reporting-march-2014.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 14:11:56 GMT",
+      "content_length": "551042"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-threat-gao-jun-2015.pdf": {
+      "inferred_filename": "insider-threat-gao-jun-2015.pdf",
+      "sha256": "e0d1c66666a7581148a11ad7c1329ebb1fb6d0078e58cb381c349ad9fddee6f0",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 15:14:09 GMT",
+      "content_length": "1276027"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/cyber-threat-case-examples.pdf": {
+      "inferred_filename": "cyber-threat-case-examples.pdf",
+      "sha256": "640aaa8f8d804bbe4a041dd22ecc4e1025c116fb6324f1b011a9f2af42ff890d",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:09:10 GMT",
+      "content_length": "29304"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/MReTT-Guidelines-for-CCs.pdf": {
+      "inferred_filename": "MReTT-Guidelines-for-CCs.pdf",
+      "sha256": "d33b09feb3b92cac4d3b8ded9f234f1d0d5f5ca111f1b1767cb9615d38cd34d4",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 15:27:39 GMT",
+      "content_length": "286794"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/the-internet.pdf": {
+      "inferred_filename": "the-internet.pdf",
+      "sha256": "60cd3965c6fb6c3c6e0d89d14880eb7a0786342a49bef208fa57b7038adc8279",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:08:41 GMT",
+      "content_length": "34102"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/traveling-and-espionage.pdf": {
+      "inferred_filename": "traveling-and-espionage.pdf",
+      "sha256": "626954d035c0a1ec2b4131f4796cc54a1148be5e2d7e923bbeb547908aef43bc",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:09:25 GMT",
+      "content_length": "32389"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/SAR_Indicators.pdf": {
+      "inferred_filename": "SAR_Indicators.pdf",
+      "sha256": "f155fb6a347eda0c85b7d7e62df8fa8a6cc61f8363d9f52fa2587929e7ee6e43",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 15:51:36 GMT",
+      "content_length": "1034529"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/deliver-uncom-supply-chain-risk-management-job-aid.pdf": {
+      "inferred_filename": "deliver-uncom-supply-chain-risk-management-job-aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 15 Apr 2022 12:12:51 GMT",
+      "content_length": "1654619"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/ICPG-107_1.pdf": {
+      "inferred_filename": "ICPG-107_1.pdf",
+      "sha256": "72b3273c108f619951ee154c4f118e98abbca5a7b0f2dfc702abee7074242a58",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 15:54:52 GMT",
+      "content_length": "675186"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/casestudies/case-study-yuksel.pdf": {
+      "inferred_filename": "case-study-yuksel.pdf",
+      "sha256": "7dc5db857926fa438417fc250853fd9c4b55b8f28acfcb5bd86439417507b4dc",
+      "etag": null,
+      "last_modified": "Thu, 13 Nov 2025 18:19:31 GMT",
+      "content_length": "209348"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/usd_strat_cio_cyber_traditional_FE_security.pdf": {
+      "inferred_filename": "usd_strat_cio_cyber_traditional_FE_security.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 04:09:10 GMT",
+      "content_length": "702196"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/CDSE_POAM_Final_Job_Aid.pdf": {
+      "inferred_filename": "CDSE_POAM_Final_Job_Aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 04 Jun 2026 14:38:36 GMT",
+      "content_length": "2338561"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/security-incident-job-aid.pdf": {
+      "inferred_filename": "security-incident-job-aid.pdf",
+      "sha256": "c060547777759531a5ad6ed5465310b688fd5df137d608a165a42051eef5bf66",
+      "etag": null,
+      "last_modified": "Fri, 26 Jun 2026 16:46:44 GMT",
+      "content_length": "1715021"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/ai-job-aid-for-industry.pdf?ver=AOjLHPD1SYg-u5tI0FEUrA%3d%3d": {
+      "inferred_filename": "ai-job-aid-for-industry.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/Social-Media-Safety-Smart-Card.pdf": {
+      "inferred_filename": "Social-Media-Safety-Smart-Card.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 30 Jul 2025 13:51:03 GMT",
+      "content_length": "199754"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/CDSE_CIP__Job_Aid.pdf": {
+      "inferred_filename": "CDSE_CIP__Job_Aid.pdf",
+      "sha256": "c119b528f8d7a4a35d30749fc54fb0682e232c71c9481aec4ad14c6df3ba9437",
+      "etag": null,
+      "last_modified": "Mon, 05 Dec 2022 18:04:38 GMT",
+      "content_length": "415727"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/foreign-collection-methods.pdf": {
+      "inferred_filename": "foreign-collection-methods.pdf",
+      "sha256": "60d40037b0f4cb9f32147e38c59c0252ce57c11feb7286c080093b5ac72e73dc",
+      "etag": null,
+      "last_modified": "Fri, 28 Feb 2025 11:23:44 GMT",
+      "content_length": "2248884"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/FSO_brochure.pdf": {
+      "inferred_filename": "FSO_brochure.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 23 Sep 2022 11:59:01 GMT",
+      "content_length": "315287"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/glossary/Industrial-glossary.pdf": {
+      "inferred_filename": "Industrial-glossary.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 11 Mar 2024 13:54:24 GMT",
+      "content_length": "882985"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/Industrial-Security-Program-Annual-Planner.pdf": {
+      "inferred_filename": "Industrial-Security-Program-Annual-Planner.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 18 Dec 2026 15:28:10 GMT",
+      "content_length": "888558"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/NISP_Acronyms.pdf": {
+      "inferred_filename": "NISP_Acronyms.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 11 Feb 2025 23:41:24 GMT",
+      "content_length": "302337"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/dd254relatedcontractclauses.pdf": {
+      "inferred_filename": "dd254relatedcontractclauses.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 16 Aug 2021 12:06:31 GMT",
+      "content_length": "16794"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/business-structures-job-aid.pdf": {
+      "inferred_filename": "business-structures-job-aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 20 Oct 2023 16:19:44 GMT",
+      "content_length": "542230"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Receive_and_Maint_Sct_Clnc.pdf": {
+      "inferred_filename": "Receive_and_Maint_Sct_Clnc.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 16 Jun 2023 14:22:52 GMT",
+      "content_length": "1780244"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/DerivativeClassification.pdf": {
+      "inferred_filename": "DerivativeClassification.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 30 Jul 2024 14:33:55 GMT",
+      "content_length": "861048"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/Marking_National_Security_Information.pdf": {
+      "inferred_filename": "Marking_National_Security_Information.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 24 Jan 2025 12:52:53 GMT",
+      "content_length": "3056087"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/DOD%20Unauthorized%20Disclosure%20Desk%20Reference.pdf?ver=EtArnIMwPJiJSvJTLazMPQ%3d%3d": {
+      "inferred_filename": "DOD Unauthorized Disclosure Desk Reference.pdf",
+      "sha256": "1467e0e980b58af0170d1478e79af516687ad4fb6d11d9f03b907aaac4877dcf",
+      "etag": null,
+      "last_modified": "Mon, 30 Jun 2025 11:09:05 GMT",
+      "content_length": "1134726"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/general/proced_guide_conduct_class_conferences.pdf": {
+      "inferred_filename": "proced_guide_conduct_class_conferences.pdf",
+      "sha256": "6862cb437d7476c92050767faa9d32b54a1dd313d812428cd643c2c8777ef469",
+      "etag": null,
+      "last_modified": "Wed, 02 Aug 2023 13:22:29 GMT",
+      "content_length": "1872882"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/PYS0099-JobAid.pdf": {
+      "inferred_filename": "PYS0099-JobAid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 04 Oct 2021 17:21:22 GMT",
+      "content_length": "311433"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/CDSE_RR_JobAid.pdf": {
+      "inferred_filename": "CDSE_RR_JobAid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 07 Oct 2026 21:17:44 GMT",
+      "content_length": "216853"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-threat-reporting-procedures.pdf": {
+      "inferred_filename": "insider-threat-reporting-procedures.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 15 Jun 2023 19:28:19 GMT",
+      "content_length": "790464"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/CDSE_MARS_Job_Aid.pdf": {
+      "inferred_filename": "CDSE_MARS_Job_Aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 28 Mar 2024 16:51:27 GMT",
+      "content_length": "926287"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/ISJ0184-Security-Guide-to-NCP.pdf": {
+      "inferred_filename": "ISJ0184-Security-Guide-to-NCP.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 26 May 2022 11:02:02 GMT",
+      "content_length": "300857"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/designated-gov-rep.pdf": {
+      "inferred_filename": "designated-gov-rep.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:09:07 GMT",
+      "content_length": "225328"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/asset-identification-guide-tool.pdf": {
+      "inferred_filename": "asset-identification-guide-tool.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:09:17 GMT",
+      "content_length": "193151"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/asset-identification-guide.pdf": {
+      "inferred_filename": "asset-identification-guide.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:09:20 GMT",
+      "content_length": "578381"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/ciintegrationplan.pdf": {
+      "inferred_filename": "ciintegrationplan.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 19 Mar 2025 14:40:02 GMT",
+      "content_length": "1325377"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/Industrial_Base_Tech_List.pdf": {
+      "inferred_filename": "Industrial_Base_Tech_List.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 19 Mar 2025 14:39:51 GMT",
+      "content_length": "706109"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/fishbone-diagram.pdf": {
+      "inferred_filename": "fishbone-diagram.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 16 Aug 2021 13:56:01 GMT",
+      "content_length": "109825"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/OD-Primary-Responsibilities-Quick-Look.pdf": {
+      "inferred_filename": "OD-Primary-Responsibilities-Quick-Look.pdf",
+      "sha256": "92a8ed68a11449d23960d2b5eb280b7e138eec318e23805c3ac4019ca7e06d4d",
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 16:51:56 GMT",
+      "content_length": "392980"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-1-Job-Aid-Mit-Instru-Flow-Chart.pdf": {
+      "inferred_filename": "Mod-1-Job-Aid-Mit-Instru-Flow-Chart.pdf",
+      "sha256": "4de991edd1688866d4ef56154951c583bd146131124de4f2f6cd2d6d10167ef0",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 13:38:32 GMT",
+      "content_length": "536982"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-1-Job-Aid-Majority-Ownership.pdf": {
+      "inferred_filename": "Mod-1-Job-Aid-Majority-Ownership.pdf",
+      "sha256": "a24661c118c08848cbca4fe01cab2eb206f60a5a3eb5f984f3f034b70e283492",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 13:38:35 GMT",
+      "content_length": "416550"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-2-Job-Aid-Provision-of-FOCI-Agreement.pdf": {
+      "inferred_filename": "Mod-2-Job-Aid-Provision-of-FOCI-Agreement.pdf",
+      "sha256": "839f5a5a4bdfacb9251ceeb4e26a398064db6e8d656dde970d5307c678052e9a",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 13:38:40 GMT",
+      "content_length": "422928"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-3-JOB-AID-Duration-of-Visits.pdf": {
+      "inferred_filename": "Mod-3-JOB-AID-Duration-of-Visits.pdf",
+      "sha256": "02dbd027984a7d85c675e7e293e4fc52a9928c94fc793f4497e0e0938e74c8b4",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 13:38:47 GMT",
+      "content_length": "510310"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-6-Job-Aid-Annual-Compliance-Quick-Look.pdf": {
+      "inferred_filename": "Mod-6-Job-Aid-Annual-Compliance-Quick-Look.pdf",
+      "sha256": "54571c9550157ef0c95556ceaabb2e9371142cef97b43e713a010652f88d40f0",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 13:39:25 GMT",
+      "content_length": "459121"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-6-Job-Aid-Annual-Compliance-Cklist.pdf": {
+      "inferred_filename": "Mod-6-Job-Aid-Annual-Compliance-Cklist.pdf",
+      "sha256": "a94c47df8c6bdd9c3d091c2b8709caf101bfd4fc61b3123e65f301c994730d70",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 13:39:25 GMT",
+      "content_length": "521962"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-5-Job-Aid-Initial-Annual-Compliance-Mtg-Checklist.pdf": {
+      "inferred_filename": "Mod-5-Job-Aid-Initial-Annual-Compliance-Mtg-Checklist.pdf",
+      "sha256": "d816a9c013ed2cc3d7aa374f8881905d8899f4c69363455299727f79c96536be",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 13:39:06 GMT",
+      "content_length": "515093"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-5-Job%20Aid-PA-Compliance-Report-Checklist.pdf": {
+      "inferred_filename": "Mod-5-Job Aid-PA-Compliance-Report-Checklist.pdf",
+      "sha256": "dc05eab618ca4615601334c34b6ef52ec25e0a9399ca81b2adf191339be1fef5",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 13:39:07 GMT",
+      "content_length": "628964"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-5-Job-Aid-Sample-Inspection-Questions-for-Cleared-Subsidiary-Under-FOCI.pdf": {
+      "inferred_filename": "Mod-5-Job-Aid-Sample-Inspection-Questions-for-Cleared-Subsidiary-Under-FOCI.pdf",
+      "sha256": "1f4666df2c7e41067660d97ed01b81dfff6ebbbe79705291deb04c19aaf8c529",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 13:39:06 GMT",
+      "content_length": "405899"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-5-Job-Aid-SCA-Compliance-Report-Checklist.pdf": {
+      "inferred_filename": "Mod-5-Job-Aid-SCA-Compliance-Report-Checklist.pdf",
+      "sha256": "5a3a5e227b4137f550b6da65149ca48cac8090395f4d94881421ff0ca446c6a7",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 13:39:03 GMT",
+      "content_length": "571734"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-5-Job-Aid-SSA-Compliance-Report-Checklist.pdf": {
+      "inferred_filename": "Mod-5-Job-Aid-SSA-Compliance-Report-Checklist.pdf",
+      "sha256": "0aaa7d57747d78f6bad0b89f3f7517a93f6c3c9409ea78beb11dfc7b5d3a502a",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 13:39:03 GMT",
+      "content_length": "603243"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-5-Job-Aid-VTA-Compliance-Report-Checklist.pdf": {
+      "inferred_filename": "Mod-5-Job-Aid-VTA-Compliance-Report-Checklist.pdf",
+      "sha256": "c22efc82e4c1942730edb198b6a285fd8a0744fe5ad27232362e1842a865daab",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 13:39:03 GMT",
+      "content_length": "500892"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-2-Job-Aid-Basic-Business-Structure.pdf": {
+      "inferred_filename": "Mod-2-Job-Aid-Basic-Business-Structure.pdf",
+      "sha256": "ae6e7816e2a60517e904ade1b9cab3eb7e7b1ed649a8c0f5f44fb151561d5d45",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 13:38:40 GMT",
+      "content_length": "612687"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-2-Job-Aid-CAGE-Codes.pdf": {
+      "inferred_filename": "Mod-2-Job-Aid-CAGE-Codes.pdf",
+      "sha256": "c32396bc593a70e519eb77b6452511ff551f078d2f19dd6fa607829ba49a2895",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 13:38:40 GMT",
+      "content_length": "418832"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-3-Job-Aid-Routine-Visits.pdf": {
+      "inferred_filename": "Mod-3-Job-Aid-Routine-Visits.pdf",
+      "sha256": "04a21ca5c097a926669790f6c4ecd2bed85a10afdc142c31ef9ec793a584a5f3",
+      "etag": null,
+      "last_modified": "Tue, 17 Aug 2021 13:38:47 GMT",
+      "content_length": "567982"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/glossary/IS175-glossary.pdf": {
+      "inferred_filename": "IS175-glossary.pdf",
+      "sha256": "08c7a3ed3573d56bd14dd19290de00fbd73b6410f5b57e7640fb20daca985f19",
+      "etag": null,
+      "last_modified": "Thu, 12 Aug 2021 20:43:59 GMT",
+      "content_length": "315794"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/usd-i-memo-derivative-classification-training.pdf": {
+      "inferred_filename": "usd-i-memo-derivative-classification-training.pdf",
+      "sha256": "5a4b3c96179636e08031397d0f663ea0358b3e0bfceaacf8f2fc91c00bf3bb73",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:15:56 GMT",
+      "content_length": "858912"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/CI-JobAidSeries-IBTL.pdf": {
+      "inferred_filename": "CI-JobAidSeries-IBTL.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/DerivativeClassification.pdf?ver=rYVt2TlqYOyWijUDgD78TA%3d%3d": {
+      "inferred_filename": "DerivativeClassification.pdf",
+      "sha256": "f98736d1dcdabe5ff87a4386de7875e0f660e7421598790017cb3a44ba11b5a6",
+      "etag": null,
+      "last_modified": "Tue, 30 Jul 2024 14:33:55 GMT",
+      "content_length": "861048"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/SAP_Briefings.pdf?ver=ogDd3eW4QTNxWKIPbUR4tw%3d%3d": {
+      "inferred_filename": "SAP_Briefings.pdf",
+      "sha256": "5fe5fefde5c5e60b8e9bf9e9d096ec68951b2c834623c6d4bdb7ce17532d7340",
+      "etag": null,
+      "last_modified": "Mon, 28 Mar 2022 18:24:18 GMT",
+      "content_length": "366981"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/NATOSecurityAwarenessBriefing.pdf": {
+      "inferred_filename": "NATOSecurityAwarenessBriefing.pdf",
+      "sha256": "896500e726c00e2c15438300788965aa353fa2043d250f96b9704e1508016bd3",
+      "etag": null,
+      "last_modified": "Wed, 27 Sep 2023 18:14:02 GMT",
+      "content_length": "142183"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/CDSE_SCAP_Job-Aid.pdf": {
+      "inferred_filename": "CDSE_SCAP_Job-Aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 09 Jun 2025 10:39:50 GMT",
+      "content_length": "1852371"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/adverse-info-booklet.pdf": {
+      "inferred_filename": "adverse-info-booklet.pdf",
+      "sha256": "1ea287f14f0f3fa6a51e061f2a3d77b751d46c2d1189c84b1b28313a0d8fd3d1",
+      "etag": null,
+      "last_modified": "Wed, 18 Aug 2021 18:24:18 GMT",
+      "content_length": "977334"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-threat-job-aid-for-industry.pdf": {
+      "inferred_filename": "insider-threat-job-aid-for-industry.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 08 Jun 2022 18:16:18 GMT",
+      "content_length": "1162828"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/OnlineTargetingUSGEmployees.pdf": {
+      "inferred_filename": "OnlineTargetingUSGEmployees.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 17 Apr 2025 10:32:41 GMT",
+      "content_length": "772307"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INTJ0243-Technical_Surveillance_for_Insiders.pdf": {
+      "inferred_filename": "INTJ0243-Technical_Surveillance_for_Insiders.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 15 Oct 2024 16:46:10 GMT",
+      "content_length": "17423460"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insiders-digital-footprint.pdf": {
+      "inferred_filename": "insiders-digital-footprint.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 19 Aug 2026 18:07:22 GMT",
+      "content_length": "1637633"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/AIRE-Professionalization-Catalog.pdf": {
+      "inferred_filename": "AIRE-Professionalization-Catalog.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 22 May 2024 12:49:00 GMT",
+      "content_length": "269735"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Artifical-Intelligence-and-the-Insider-Threat.pdf": {
+      "inferred_filename": "Artifical-Intelligence-and-the-Insider-Threat.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 16 Apr 2025 19:54:59 GMT",
+      "content_length": "1089215"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INT_Employment_JobAid.pdf": {
+      "inferred_filename": "INT_Employment_JobAid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 30 Jun 2025 11:15:30 GMT",
+      "content_length": "5697902"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Insider-Risk-and-Online-Gaming.pdf": {
+      "inferred_filename": "Insider-Risk-and-Online-Gaming.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 24 Feb 2025 21:51:57 GMT",
+      "content_length": "4580049"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Insider-Threat-and-Extremist-Activity-DOD.pdf": {
+      "inferred_filename": "Insider-Threat-and-Extremist-Activity-DOD.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 30 Jun 2025 22:19:41 GMT",
+      "content_length": "1361355"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/potential_risk_indicators_foreign_considerations.pdf": {
+      "inferred_filename": "potential_risk_indicators_foreign_considerations.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 30 Jun 2025 11:40:44 GMT",
+      "content_length": "6285111"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/processes-getting-started-best-practice.pdf": {
+      "inferred_filename": "processes-getting-started-best-practice.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:21:46 GMT",
+      "content_length": "727877"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/OUSDI-Personnel.pdf": {
+      "inferred_filename": "OUSDI-Personnel.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:21:55 GMT",
+      "content_length": "728496"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/OUSDI-Training.pdf": {
+      "inferred_filename": "OUSDI-Training.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:21:50 GMT",
+      "content_length": "1341377"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/OUSDI-Communications.pdf": {
+      "inferred_filename": "OUSDI-Communications.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:21:56 GMT",
+      "content_length": "938928"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-threat-gao-jun-2015_1.pdf": {
+      "inferred_filename": "insider-threat-gao-jun-2015_1.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 14:23:51 GMT",
+      "content_length": "1276027"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INT_CIAuth_JobAid.pdf": {
+      "inferred_filename": "INT_CIAuth_JobAid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 Jul 2024 17:13:27 GMT",
+      "content_length": "927834"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/section-811-job-aid.pdf": {
+      "inferred_filename": "section-811-job-aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 15 Jun 2023 19:08:14 GMT",
+      "content_length": "983949"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/sample-insider-threat-program-plan-for-industry.pdf": {
+      "inferred_filename": "sample-insider-threat-program-plan-for-industry.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 14 Dec 2022 19:24:08 GMT",
+      "content_length": "373438"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/BI-INT-Job-Aid.pdf": {
+      "inferred_filename": "BI-INT-Job-Aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 31 May 2024 12:52:06 GMT",
+      "content_length": "3747572"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-threat-program-for-senior-officials.pdf": {
+      "inferred_filename": "insider-threat-program-for-senior-officials.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 27 Apr 2023 15:22:33 GMT",
+      "content_length": "1591861"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-threat-implem-guide-critical-man-job-aid.pdf": {
+      "inferred_filename": "insider-threat-implem-guide-critical-man-job-aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/case-law.pdf": {
+      "inferred_filename": "case-law.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 24 Feb 2025 21:51:41 GMT",
+      "content_length": "107689"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/principles-confidentiality.pdf": {
+      "inferred_filename": "principles-confidentiality.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 07 Nov 2023 12:09:17 GMT",
+      "content_length": "588562"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/whistleblower-protections.pdf": {
+      "inferred_filename": "whistleblower-protections.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 16:10:39 GMT",
+      "content_length": "237137"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INT_FOIA_Exemptions.pdf": {
+      "inferred_filename": "INT_FOIA_Exemptions.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 27 Nov 2023 17:20:52 GMT",
+      "content_length": "1520007"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/privacy-act-exceptions.pdf": {
+      "inferred_filename": "privacy-act-exceptions.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 29 Nov 2023 12:51:21 GMT",
+      "content_length": "326624"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/org-justice.pdf": {
+      "inferred_filename": "org-justice.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 30 May 2023 13:31:37 GMT",
+      "content_length": "1235493"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/threats-violence.pdf": {
+      "inferred_filename": "threats-violence.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 02 Jan 2024 13:13:54 GMT",
+      "content_length": "516845"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INT250-critical-thinking-tools.pdf": {
+      "inferred_filename": "INT250-critical-thinking-tools.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 16:35:10 GMT",
+      "content_length": "707804"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INT250-critical-thinking-techniques.pdf": {
+      "inferred_filename": "INT250-critical-thinking-techniques.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 23 Apr 2024 19:04:34 GMT",
+      "content_length": "917593"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Insider-Threat-to-Supply-Chains.pdf": {
+      "inferred_filename": "Insider-Threat-to-Supply-Chains.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 06 Dec 2024 18:50:29 GMT",
+      "content_length": "1536344"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INTJ0242_CyberEsp_JobAid.pdf": {
+      "inferred_filename": "INTJ0242_CyberEsp_JobAid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 30 Jun 2025 11:15:43 GMT",
+      "content_length": "2937867"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Insider-Threat-Indicators-in-UAM.pdf": {
+      "inferred_filename": "Insider-Threat-Indicators-in-UAM.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 12 Jul 2023 17:07:50 GMT",
+      "content_length": "1784546"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/dangerous-disclosure.pdf": {
+      "inferred_filename": "dangerous-disclosure.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/vigilance-campaign-guidance.pdf": {
+      "inferred_filename": "vigilance-campaign-guidance.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 15:59:16 GMT",
+      "content_length": "7056332"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/vigilance-campaign.pdf?ver=N5pIGly9dxmFhAzH7pQiRQ%3d%3d": {
+      "inferred_filename": "vigilance-campaign.pdf",
+      "sha256": "0b9341308f777e8ebbfca61ed1b6631eeb7e67a8d31a402ea140b0aa13e6831f",
+      "etag": null,
+      "last_modified": "Wed, 16 Apr 2025 19:41:05 GMT",
+      "content_length": "1638683"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/engineering-a-traitor-graphic-novella.pdf": {
+      "inferred_filename": "engineering-a-traitor-graphic-novella.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 18:39:17 GMT",
+      "content_length": "2682464"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Honor-in-Hindsight-facilitated-discussion-guide.pdf": {
+      "inferred_filename": "Honor-in-Hindsight-facilitated-discussion-guide.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 20 Apr 2023 17:34:02 GMT",
+      "content_length": "2378658"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/TheInsider.pdf": {
+      "inferred_filename": "TheInsider.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-threat-graphic-novella.pdf": {
+      "inferred_filename": "insider-threat-graphic-novella.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 18:42:01 GMT",
+      "content_length": "10300267"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INTJ0170-Virtual-InT-Forum-Guidance.pdf": {
+      "inferred_filename": "INTJ0170-Virtual-InT-Forum-Guidance.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 07 Aug 2025 10:46:13 GMT",
+      "content_length": "290508"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INTJ0181-insider-threat-indicators-job-aid.pdf": {
+      "inferred_filename": "INTJ0181-insider-threat-indicators-job-aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 30 Jun 2025 11:15:28 GMT",
+      "content_length": "1967631"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/potential-risk-indicators-kinetic-violence-jobaid.pdf": {
+      "inferred_filename": "potential-risk-indicators-kinetic-violence-jobaid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 30 Jun 2025 11:15:45 GMT",
+      "content_length": "6874651"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/tales-from-the-inside-vol-1-jobaid.pdf": {
+      "inferred_filename": "tales-from-the-inside-vol-1-jobaid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 07 Aug 2025 10:46:13 GMT",
+      "content_length": "151217"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/tales-from-the-inside-vol-2-jobaid.pdf": {
+      "inferred_filename": "tales-from-the-inside-vol-2-jobaid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 07 Aug 2025 13:43:05 GMT",
+      "content_length": "403001"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/tales-from-the-inside-vol-3-jobaid.pdf": {
+      "inferred_filename": "tales-from-the-inside-vol-3-jobaid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 07 Aug 2025 13:43:04 GMT",
+      "content_length": "410752"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/tales-from-the-inside-vol-4-jobaid.pdf": {
+      "inferred_filename": "tales-from-the-inside-vol-4-jobaid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 07 Aug 2025 13:43:05 GMT",
+      "content_length": "416712"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/S1-TurningThemAroundNotTurningThemIn-FacilitationGuide.pdf": {
+      "inferred_filename": "S1-TurningThemAroundNotTurningThemIn-FacilitationGuide.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 13 Mar 2024 11:36:41 GMT",
+      "content_length": "4665079"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/S2-TheCriticalPathway-FacilitationGuide.pdf": {
+      "inferred_filename": "S2-TheCriticalPathway-FacilitationGuide.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 13 Mar 2024 11:36:41 GMT",
+      "content_length": "4942231"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/doj-us-active-shooter-incidents-2018.pdf": {
+      "inferred_filename": "doj-us-active-shooter-incidents-2018.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 15:48:14 GMT",
+      "content_length": "1544454"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/active-shooter-incidents-us-2016-2017.pdf": {
+      "inferred_filename": "active-shooter-incidents-us-2016-2017.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:20:51 GMT",
+      "content_length": "1094045"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Lessons-Learned-from-School-Safety-Programs.pdf": {
+      "inferred_filename": "Lessons-Learned-from-School-Safety-Programs.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 16:06:30 GMT",
+      "content_length": "625608"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Behavioral-Science-and-Insider-Threat.pdf": {
+      "inferred_filename": "Behavioral-Science-and-Insider-Threat.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 16:08:00 GMT",
+      "content_length": "582718"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Instruction_Manual.pdf": {
+      "inferred_filename": "Instruction_Manual.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:21:26 GMT",
+      "content_length": "928997"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Instruction_Cards.pdf": {
+      "inferred_filename": "Instruction_Cards.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:21:21 GMT",
+      "content_length": "139053"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/CardTokenPrintout.pdf": {
+      "inferred_filename": "CardTokenPrintout.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 16:00:06 GMT",
+      "content_length": "1107814"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Deadlines_and_Deliverables_Game.pdf": {
+      "inferred_filename": "Deadlines_and_Deliverables_Game.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 16:00:27 GMT",
+      "content_length": "898234"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/InsiderThreatDataAnalysisWorkbook.pdf": {
+      "inferred_filename": "InsiderThreatDataAnalysisWorkbook.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 19 Jan 2024 14:12:31 GMT",
+      "content_length": "912636"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/InsiderThreatDataAnalysisWorkbookResearchNote.pdf": {
+      "inferred_filename": "InsiderThreatDataAnalysisWorkbookResearchNote.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 19 Jan 2024 14:12:30 GMT",
+      "content_length": "413759"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/EnsuringFairness_EnhancingPrivacy_StudyGuide.pdf": {
+      "inferred_filename": "EnsuringFairness_EnhancingPrivacy_StudyGuide.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 30 Jan 2023 13:09:37 GMT",
+      "content_length": "1403108"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Insider-Threat-Inquiry.pdf": {
+      "inferred_filename": "Insider-Threat-Inquiry.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 06 Feb 2025 13:15:22 GMT",
+      "content_length": "1512951"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Maybe-It's-Me.pdf": {
+      "inferred_filename": "Maybe-It's-Me.pdf",
+      "sha256": "55f41134c11f3aede1ffc0ff18d39a2564b792e4863107cc9d3e5be5a6620014",
+      "etag": null,
+      "last_modified": "Fri, 12 Nov 2021 17:26:57 GMT",
+      "content_length": "1261957"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/worker-on-worker-violence-prevention.pdf": {
+      "inferred_filename": "worker-on-worker-violence-prevention.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:21:55 GMT",
+      "content_length": "369170"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Evaluation_Plan.pdf": {
+      "inferred_filename": "Evaluation_Plan.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 25 Apr 2024 13:53:55 GMT",
+      "content_length": "1781399"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Bystander-Intervention-Brochure.pdf": {
+      "inferred_filename": "Bystander-Intervention-Brochure.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 05 Jun 2023 11:07:20 GMT",
+      "content_length": "906685"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Bystander-Intervention-Brochure-Trifold.pdf": {
+      "inferred_filename": "Bystander-Intervention-Brochure-Trifold.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 05 Jun 2023 11:07:21 GMT",
+      "content_length": "881495"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/SPJ-Reference-Guide.pdf": {
+      "inferred_filename": "SPJ-Reference-Guide.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 02 Nov 2022 18:41:12 GMT",
+      "content_length": "2162431"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Threat-Lab-PDU-Guide-September-2022.pdf": {
+      "inferred_filename": "Threat-Lab-PDU-Guide-September-2022.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Oct 2023 14:13:02 GMT",
+      "content_length": "672798"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/developing-resilience-playbook.pdf": {
+      "inferred_filename": "developing-resilience-playbook.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 01 Jul 2022 13:29:10 GMT",
+      "content_length": "1938121"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/critical-thinking-playbook.pdf": {
+      "inferred_filename": "critical-thinking-playbook.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 01 Jul 2022 13:29:10 GMT",
+      "content_length": "1767129"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/toxic-workplaces-playbook.pdf": {
+      "inferred_filename": "toxic-workplaces-playbook.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 01 Jul 2022 13:29:10 GMT",
+      "content_length": "1917495"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/PERSEREC-Speaking-up-and-being-heard.pdf": {
+      "inferred_filename": "PERSEREC-Speaking-up-and-being-heard.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:21:47 GMT",
+      "content_length": "1025685"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Facilitator-Guide.pdf": {
+      "inferred_filename": "Facilitator-Guide.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 18 Oct 2022 12:25:42 GMT",
+      "content_length": "1247335"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Participant-Guide.pdf": {
+      "inferred_filename": "Participant-Guide.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 18 Oct 2022 12:25:35 GMT",
+      "content_length": "2602347"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Research-Note.pdf": {
+      "inferred_filename": "Research-Note.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 18 Oct 2022 12:25:07 GMT",
+      "content_length": "916459"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-risk-jobaid.pdf": {
+      "inferred_filename": "insider-risk-jobaid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 30 Jun 2025 11:02:28 GMT",
+      "content_length": "1471466"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Insider-threats-to-Food-and-Agriculture.pdf": {
+      "inferred_filename": "Insider-threats-to-Food-and-Agriculture.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 16 Mar 2026 13:32:40 GMT",
+      "content_length": "3613571"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/understanding-insider-risk-for-ims.pdf": {
+      "inferred_filename": "understanding-insider-risk-for-ims.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:21:55 GMT",
+      "content_length": "173441"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-risk-report-for-ims.pdf": {
+      "inferred_filename": "insider-risk-report-for-ims.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 17:28:37 GMT",
+      "content_length": "200687"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/casestudies/robert-gilbeau.pdf": {
+      "inferred_filename": "robert-gilbeau.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 13 Nov 2025 18:19:07 GMT",
+      "content_length": "346126"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INT_Fraud_JobAid.pdf": {
+      "inferred_filename": "INT_Fraud_JobAid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 22 Mar 2023 11:46:01 GMT",
+      "content_length": "1833480"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/CDSE-Insider-Threat-Definitions.pdf": {
+      "inferred_filename": "CDSE-Insider-Threat-Definitions.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 22 Oct 2024 15:15:07 GMT",
+      "content_length": "2510343"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ows/OWS-Webinar-Agenda.pdf": {
+      "inferred_filename": "OWS-Webinar-Agenda.pdf",
+      "sha256": "782db12e24b78374c32bed5d6a4b864b4e84effa5a28abd58399b09f6546508b",
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 11:57:03 GMT",
+      "content_length": "113769"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/ci-jobaidseries-understandingespionage.pdf": {
+      "inferred_filename": "ci-jobaidseries-understandingespionage.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 03 Apr 2025 14:33:31 GMT",
+      "content_length": "913048"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/foreign-intelligence-entity-targeting-recruitment-methodology.pdf": {
+      "inferred_filename": "foreign-intelligence-entity-targeting-recruitment-methodology.pdf",
+      "sha256": "cd192672809940e2db81ded7c311778bbc011f2f409ed87e3983cf78e9e72e7b",
+      "etag": null,
+      "last_modified": "Wed, 06 Aug 2025 16:19:17 GMT",
+      "content_length": "551663"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ows/PRC-Targeting-of-COVID-19-Research-Organizations.pdf": {
+      "inferred_filename": "PRC-Targeting-of-COVID-19-Research-Organizations.pdf",
+      "sha256": "a0bc665356a6c229c7095756cf7b19d7cbf995a3d67e9bc9f9dceffda0f2d40f",
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 11:57:06 GMT",
+      "content_length": "295893"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ows/COVID-19-vaccine-development.pdf": {
+      "inferred_filename": "COVID-19-vaccine-development.pdf",
+      "sha256": "e1841977f8ef424e45c68b8747ee899f2128b85ca42e47a872315b24836def25",
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 11:57:06 GMT",
+      "content_length": "426622"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ows/Top-10-Routinely-Exploited-Vulnerabilities.pdf": {
+      "inferred_filename": "Top-10-Routinely-Exploited-Vulnerabilities.pdf",
+      "sha256": "cc720ce29733f834c5d3df15ef3270493304e81617ed6bdb46fb8f1c43a9afcb",
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 11:57:13 GMT",
+      "content_length": "645498"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ows/CISA-Regional-Offices.pdf": {
+      "inferred_filename": "CISA-Regional-Offices.pdf",
+      "sha256": "af145f91b6614421b75532290e68c596151293a8f6da1c337eb300467263ee46",
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 11:57:02 GMT",
+      "content_length": "127284"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/cyb-facebook-smartcard.pdf": {
+      "inferred_filename": "cyb-facebook-smartcard.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/Facebook_Social_Networking_Site_Configuration_Guide.pdf": {
+      "inferred_filename": "Facebook_Social_Networking_Site_Configuration_Guide.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/LinkedIn_Smartcard_Trifold.pdf": {
+      "inferred_filename": "LinkedIn_Smartcard_Trifold.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/cyb-twitter-smartcard.pdf": {
+      "inferred_filename": "cyb-twitter-smartcard.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/Twitter_Social_Networking_Site_Configuration_Guide.pdf": {
+      "inferred_filename": "Twitter_Social_Networking_Site_Configuration_Guide.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Adherence-to-Federal-Laws-Prohibiting-Marijuana-Use.pdf": {
+      "inferred_filename": "Adherence-to-Federal-Laws-Prohibiting-Marijuana-Use.pdf",
+      "sha256": "93ff1936b4cea4c0d4325b896443cae821deb532ffd6c4261199a80743f8823e",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:41:01 GMT",
+      "content_length": "2083973"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Notification-Required-Upon-the-Receipt-or-Development-of-Unresolved-Criminal-Conduct.pdf?ver=DT1Sm6V3Dqs3ZVC45DEW-g%3d%3d": {
+      "inferred_filename": "Notification-Required-Upon-the-Receipt-or-Development-of-Unresolved-Criminal-Conduct.pdf",
+      "sha256": "4a7a4dc1c0ff43890f96fae5e4bc424b65b56cef30df1e59c4ece4b8c572d76e",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:40:25 GMT",
+      "content_length": "198809"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Notification-Required-Upon-the-Receipt-or-Development-of-Unresolved-Criminal-Conduct.pdf": {
+      "inferred_filename": "Notification-Required-Upon-the-Receipt-or-Development-of-Unresolved-Criminal-Conduct.pdf",
+      "sha256": "4a7a4dc1c0ff43890f96fae5e4bc424b65b56cef30df1e59c4ece4b8c572d76e",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:40:25 GMT",
+      "content_length": "198809"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Reciprocal-Recognition-of-Existing-Personnel-Security-Clearances.pdf": {
+      "inferred_filename": "Reciprocal-Recognition-of-Existing-Personnel-Security-Clearances.pdf",
+      "sha256": "c045852d057608e41d0f21735c4b35aedf3091a0b8df3ed4ab66c9ae7cc0a065",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:40:14 GMT",
+      "content_length": "765308"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/FinConMil.pdf": {
+      "inferred_filename": "FinConMil.pdf",
+      "sha256": "44890a89aef97c4fdaa2c282c988085530a59d8b80dd2a99606a11cccbebf91f",
+      "etag": null,
+      "last_modified": "Tue, 05 Aug 2025 14:13:07 GMT",
+      "content_length": "3626230"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/PS127-JobAid.pdf": {
+      "inferred_filename": "PS127-JobAid.pdf",
+      "sha256": "4caa4cc390741ec26362225a3d25ab6035414e0e8e0d9869da3f668d86bfde01",
+      "etag": null,
+      "last_modified": "Tue, 27 Jan 2026 16:10:17 GMT",
+      "content_length": "294215"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/National-Security-Adjudication.pdf": {
+      "inferred_filename": "National-Security-Adjudication.pdf",
+      "sha256": "51c1787ab46abde639c50dcf596f4f04270d84991495d4d1da9e640475a60579",
+      "etag": null,
+      "last_modified": "Tue, 22 Apr 2025 19:25:25 GMT",
+      "content_length": "950295"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Continuous-Vetting-Trifold.pdf": {
+      "inferred_filename": "Continuous-Vetting-Trifold.pdf",
+      "sha256": "132be13cf8bc6008dedeaacfcf54fd42664a52fb54c34d54ad36028443e720db",
+      "etag": null,
+      "last_modified": "Wed, 11 Mar 2026 14:59:24 GMT",
+      "content_length": "2155292"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Initial-Vetting-Trifold.pdf": {
+      "inferred_filename": "Initial-Vetting-Trifold.pdf",
+      "sha256": "57c52dca3f18fe4093ea7671ba82b47a64d909414167e2f962d3ffb390849df8",
+      "etag": null,
+      "last_modified": "Wed, 08 Apr 2026 13:59:43 GMT",
+      "content_length": "1710467"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Reestablishment-of-Trust-Trifold.pdf": {
+      "inferred_filename": "Reestablishment-of-Trust-Trifold.pdf",
+      "sha256": "3884623b712e7179e777c84fb597863fe1d35c698538d0531481b95a59c3eaad",
+      "etag": null,
+      "last_modified": "Wed, 11 Mar 2026 15:39:17 GMT",
+      "content_length": "818040"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/webinars/Webcast%20Episode%201_Captioning_DCSA.pdf?ver=ymEOMI9UMfc3JJXNWM9neQ%3d%3d": {
+      "inferred_filename": "Webcast Episode 1_Captioning_DCSA.pdf",
+      "sha256": "a7457a54f3284a00c2d1b9499ec1c331e9e157985b192b2f1ea12db447916061",
+      "etag": null,
+      "last_modified": "Mon, 12 Aug 2024 17:22:43 GMT",
+      "content_length": "213004"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/webinars/PV_Webcast_Episode_2_Investigation.pdf": {
+      "inferred_filename": "PV_Webcast_Episode_2_Investigation.pdf",
+      "sha256": "77e1226b60cfd7f836031519ed774e9b93ffdf278b382c9687aa86732134f7f8",
+      "etag": null,
+      "last_modified": "Fri, 06 Dec 2024 20:11:29 GMT",
+      "content_length": "218877"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/webinars/Episode-3-Transcript.pdf?ver=ABjvtjivI3UKE_n4cmNfxw%3d%3d": {
+      "inferred_filename": "Episode-3-Transcript.pdf",
+      "sha256": "d49d7f1a37cecf672160ea145a644dc4e1e2232103c8cee9fb0f59ce1e99bbd0",
+      "etag": null,
+      "last_modified": "Wed, 27 May 2026 10:37:13 GMT",
+      "content_length": "246212"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/webinars/PV-Episode-4-Transcript.pdf": {
+      "inferred_filename": "PV-Episode-4-Transcript.pdf",
+      "sha256": "fd690462cebf6b2d40308f3d52679ef88c3aaf026cc964277fd0a73159931383",
+      "etag": null,
+      "last_modified": "Wed, 20 May 2026 14:08:29 GMT",
+      "content_length": "124432"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/PYJ0191-AAE.pdf": {
+      "inferred_filename": "PYJ0191-AAE.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:49:35 GMT",
+      "content_length": "703107"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/ato-ready-reference.pdf": {
+      "inferred_filename": "ato-ready-reference.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 18 Aug 2021 13:19:51 GMT",
+      "content_length": "692669"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/isc-planning-response-active-shooter-guide-non-fouo-nov-2015-508.pdf": {
+      "inferred_filename": "isc-planning-response-active-shooter-guide-non-fouo-nov-2015-508.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 18 Aug 2021 13:22:56 GMT",
+      "content_length": "2148139"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/suspicious-behavior-awareness-card.pdf": {
+      "inferred_filename": "suspicious-behavior-awareness-card.pdf",
+      "sha256": "2dc6625bcddab7c373eacd97c1c6b5b5883b6ecb9e5dcdd241d3d577d023494f",
+      "etag": null,
+      "last_modified": "Wed, 18 Aug 2021 13:23:55 GMT",
+      "content_length": "205937"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/PYJ0186-SID.pdf": {
+      "inferred_filename": "PYJ0186-SID.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 17:54:26 GMT",
+      "content_length": "1052497"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/Implementing-Effective-Physical-Security-Countermeasures-Job-Aid.pdf": {
+      "inferred_filename": "Implementing-Effective-Physical-Security-Countermeasures-Job-Aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Mon, 28 Feb 2022 16:13:43 GMT",
+      "content_length": "1534865"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/ChangingX10-jobaid.pdf": {
+      "inferred_filename": "ChangingX10-jobaid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 17:58:05 GMT",
+      "content_length": "1911533"
+    },
+    "https://www.cdse.edu/multimedia/changingX10/ChangingX10-jobaid.pdf": {
+      "inferred_filename": "ChangingX10-jobaid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/DialingSG2740B-jobaid.pdf": {
+      "inferred_filename": "DialingSG2740B-jobaid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 17:58:15 GMT",
+      "content_length": "971448"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/Changing2740B-jobaid.pdf": {
+      "inferred_filename": "Changing2740B-jobaid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 17:57:26 GMT",
+      "content_length": "2194396"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/SG2740.pdf": {
+      "inferred_filename": "SG2740.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 18:03:23 GMT",
+      "content_length": "333661"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/NATO_Brief.pdf": {
+      "inferred_filename": "NATO_Brief.pdf",
+      "sha256": "540204531ce883940ee375470d97595fc6665f958bd4ba9d2a453c8b29fd33ea",
+      "etag": null,
+      "last_modified": "Fri, 12 Apr 2024 14:15:04 GMT",
+      "content_length": "177349"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/extension.pdf": {
+      "inferred_filename": "extension.pdf",
+      "sha256": "5312fa4e0a6192b3e8ba9d80559364a37ad7e224d543ef7ba087746828a49bfd",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:40:18 GMT",
+      "content_length": "473291"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/federal-investigative-standards-crosswalk-guide.pdf": {
+      "inferred_filename": "federal-investigative-standards-crosswalk-guide.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/guidelines-for-classified-meetings.pdf": {
+      "inferred_filename": "guidelines-for-classified-meetings.pdf",
+      "sha256": "557166888a42f0ebf51dd2298529ef50b6be0ab6bc92a2e9cd2b0668ee16c49d",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:08:51 GMT",
+      "content_length": "42049"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/FT_Vulnerability.pdf": {
+      "inferred_filename": "FT_Vulnerability.pdf",
+      "sha256": "ececdcb0f1db63d8afa474ab3cb2d3eeea5d07558aab83246e20a1e35df852d3",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:09:02 GMT",
+      "content_length": "934216"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/Sample-SCI-nomination-form.pdf": {
+      "inferred_filename": "Sample-SCI-nomination-form.pdf",
+      "sha256": "7ade64ad4e8a950f76e5c98b973866b67121166372bd245b936d6795a28fe88b",
+      "etag": null,
+      "last_modified": "Wed, 18 Aug 2021 04:29:03 GMT",
+      "content_length": "33090"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/520001_vol3-encl5.pdf": {
+      "inferred_filename": "520001_vol3-encl5.pdf",
+      "sha256": "1a9d4398e05dfea3531eba9080a8aaac033d09d757ff64da833a1aba4b2c1610",
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 17:25:51 GMT",
+      "content_length": "52334"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/defensive-security-briefing.pdf": {
+      "inferred_filename": "defensive-security-briefing.pdf",
+      "sha256": "7c35068790777e16d1e45dfec18920a08842d669e263622a25de3cf2a5eefcfb",
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 17:28:16 GMT",
+      "content_length": "87031"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/working-with-ppt.pdf": {
+      "inferred_filename": "working-with-ppt.pdf",
+      "sha256": "edcf775b2d03e61aa6f8e70545ec350a9d88f0261f4f2b96d504b8c42beb9651",
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 17:39:58 GMT",
+      "content_length": "857000"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/TSCO_trifold.pdf": {
+      "inferred_filename": "TSCO_trifold.pdf",
+      "sha256": "005e8f20955bd8f55b0eb0990e2b0abc7884fa74a55fc3eae7429a6a94a70d2e",
+      "etag": null,
+      "last_modified": "Mon, 28 Mar 2022 18:24:16 GMT",
+      "content_length": "224347"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/SAP_Briefings.pdf": {
+      "inferred_filename": "SAP_Briefings.pdf",
+      "sha256": "5fe5fefde5c5e60b8e9bf9e9d096ec68951b2c834623c6d4bdb7ce17532d7340",
+      "etag": null,
+      "last_modified": "Mon, 28 Mar 2022 18:24:18 GMT",
+      "content_length": "366981"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/sap-security-incidents-trifold.pdf": {
+      "inferred_filename": "sap-security-incidents-trifold.pdf",
+      "sha256": "c0dc774a9fe09480764976aeee2a7de885c105eb053af4e0d1d784dec0ad17a7",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 14:41:47 GMT",
+      "content_length": "2039299"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/SAJ0115-jobaid.pdf": {
+      "inferred_filename": "SAJ0115-jobaid.pdf",
+      "sha256": "ea586dd6b2d34772da58722bc1e37d76076ff39ec0204c58a2da039d20de64a3",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 14:44:50 GMT",
+      "content_length": "245639"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/X-08_Handout.pdf": {
+      "inferred_filename": "X-08_Handout.pdf",
+      "sha256": "4de3e01f7aa3be92fcb74435badcc957ef56e1f84a9ef0da7d6f0060be940f27",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 18:04:13 GMT",
+      "content_length": "703500"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/SAJ0247__CDSE_SAP_Prohibited_Items.pdf": {
+      "inferred_filename": "SAJ0247__CDSE_SAP_Prohibited_Items.pdf",
+      "sha256": "7253f6237658e516e4f758ff84fc592aaa145b009724e0fe06bb79e4ef0f67a6",
+      "etag": null,
+      "last_modified": "Thu, 14 Nov 2024 14:14:38 GMT",
+      "content_length": "399941"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/sf701-form-example.pdf?ver=ThL96g5L3fgGB23duwA8LQ%3D%3D": {
+      "inferred_filename": "sf701-form-example.pdf",
+      "sha256": "5034a46ed09f2291a5260ec9f59af27fbce115d598e70c8ed39bf3eb8caa68a6",
+      "etag": null,
+      "last_modified": "Mon, 16 Aug 2021 17:24:22 GMT",
+      "content_length": "19163"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/appendix-i-inspection-data-call-letter.pdf": {
+      "inferred_filename": "appendix-i-inspection-data-call-letter.pdf",
+      "sha256": "467909b806b3b2ed31441cc3190b40ac8b933f51115b8075ca9fd989eba18458",
+      "etag": null,
+      "last_modified": "Wed, 18 Aug 2021 12:40:52 GMT",
+      "content_length": "67679"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/SAP-Security-Compliance-Inspection-Checklist.pdf": {
+      "inferred_filename": "SAP-Security-Compliance-Inspection-Checklist.pdf",
+      "sha256": "09fa06187f7586d3cd886b935b6df768d064b906ae5ab7818d0445595027cd86",
+      "etag": null,
+      "last_modified": "Thu, 17 Sep 2026 10:51:16 GMT",
+      "content_length": "251165"
+    },
+    "https://www.cdse.edu/documents/toolkits-sap/ce-implementation-guidance.pdf": {
+      "inferred_filename": "ce-implementation-guidance.pdf",
+      "sha256": "339b3ca3b32bf6bcdb11f52a56c9b6d84e4eafac2a07ec67087abd853bd820a6",
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.cdse.edu/documents/toolkits-personnel/SEAD-6.pdf": {
+      "inferred_filename": "SEAD-6.pdf",
+      "sha256": "5f3fb1c9a17f3b720545480fc497e212fdad1195bc37c396ab932f99162f340a",
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.cdse.edu/documents/toolkits-sap/SAP_Briefings.pdf": {
+      "inferred_filename": "SAP_Briefings.pdf",
+      "sha256": "5f3fb1c9a17f3b720545480fc497e212fdad1195bc37c396ab932f99162f340a",
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.cdse.edu/documents/toolkits-sap/sapnp-quick-ref-aid.pdf": {
+      "inferred_filename": "sapnp-quick-ref-aid.pdf",
+      "sha256": "5f3fb1c9a17f3b720545480fc497e212fdad1195bc37c396ab932f99162f340a",
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.cdse.edu/documents/toolkits-fsos/verbal-elicitation.pdf": {
+      "inferred_filename": "verbal-elicitation.pdf",
+      "sha256": "5f3fb1c9a17f3b720545480fc497e212fdad1195bc37c396ab932f99162f340a",
+      "etag": null,
+      "last_modified": null,
+      "content_length": null
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/DOD%20Unauthorized%20Disclosure%20Desk%20Reference.pdf": {
+      "inferred_filename": "DOD Unauthorized Disclosure Desk Reference.pdf",
+      "sha256": "1467e0e980b58af0170d1478e79af516687ad4fb6d11d9f03b907aaac4877dcf",
+      "etag": null,
+      "last_modified": "Mon, 30 Jun 2025 11:09:05 GMT",
+      "content_length": "1134726"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/DOPSR_Mandates_and_Authority.pdf": {
+      "inferred_filename": "DOPSR_Mandates_and_Authority.pdf",
+      "sha256": "874262a8136df9dd4ee6f70e7a251cf0593f55b4ab8ce5c1256131261b78813a",
+      "etag": null,
+      "last_modified": "Thu, 19 Aug 2021 11:50:28 GMT",
+      "content_length": "741887"
+    }
+  },
+  "document_urls": [
+    "https://www.cdse.edu/Portals/124/Documents/casestudies/case-study-yuksel.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/casestudies/robert-gilbeau.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/glossary/CI-glossary.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/glossary/IS175-glossary.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/glossary/Industrial-glossary.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/CUI-Quick-Marking-Tips.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/Sample-SCI-nomination-form.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/CDSE_CIP__Job_Aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/ICPG-107_1.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/Industrial_Base_Tech_List.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/MReTT-Guidelines-for-CCs.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/SAR_Indicators.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/ci-jobaidseries-understandingespionage.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/ciintegrationplan.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/deliver-uncom-supply-chain-risk-management-job-aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/foreign-collection-methods.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/CDSE_POAM_Final_Job_Aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/CDSE_SCAP_Job-Aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/Facebook_Social_Networking_Site_Configuration_Guide.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/LinkedIn_Smartcard_Trifold.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/Social-Media-Safety-Smart-Card.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/Twitter_Social_Networking_Site_Configuration_Guide.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/cyb-facebook-smartcard.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/cyb-twitter-smartcard.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/usd_strat_cio_cyber_traditional_FE_security.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/federal-investigative-standards-crosswalk-guide.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/foreign-intelligence-entity-targeting-recruitment-methodology.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/general/proced_guide_conduct_class_conferences.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/CDSE_MARS_Job_Aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/CDSE_RR_JobAid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/CI-JobAidSeries-IBTL.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/FSO_brochure.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/FT_Vulnerability.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/ISJ0184-Security-Guide-to-NCP.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/Industrial-Security-Program-Annual-Planner.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/NATOSecurityAwarenessBriefing.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/NATO_Brief.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/NISP_Acronyms.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/ai-job-aid-for-industry.pdf?ver=AOjLHPD1SYg-u5tI0FEUrA%3d%3d",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/asset-identification-guide-tool.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/asset-identification-guide.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/business-structures-job-aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/cyber-threat-case-examples.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/dd254relatedcontractclauses.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/designated-gov-rep.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/fishbone-diagram.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-1-Job-Aid-Majority-Ownership.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-1-Job-Aid-Mit-Instru-Flow-Chart.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-2-Job-Aid-Basic-Business-Structure.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-2-Job-Aid-CAGE-Codes.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-2-Job-Aid-Provision-of-FOCI-Agreement.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-3-JOB-AID-Duration-of-Visits.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-3-Job-Aid-Routine-Visits.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-5-Job%20Aid-PA-Compliance-Report-Checklist.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-5-Job-Aid-Initial-Annual-Compliance-Mtg-Checklist.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-5-Job-Aid-SCA-Compliance-Report-Checklist.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-5-Job-Aid-SSA-Compliance-Report-Checklist.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-5-Job-Aid-Sample-Inspection-Questions-for-Cleared-Subsidiary-Under-FOCI.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-5-Job-Aid-VTA-Compliance-Report-Checklist.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-6-Job-Aid-Annual-Compliance-Cklist.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/Mod-6-Job-Aid-Annual-Compliance-Quick-Look.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/foci/OD-Primary-Responsibilities-Quick-Look.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/guidelines-for-classified-meetings.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/security-incident-job-aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/the-internet.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/industrial/traveling-and-espionage.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/520001_vol3-encl5.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/DOD%20Unauthorized%20Disclosure%20Desk%20Reference.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/DOD%20Unauthorized%20Disclosure%20Desk%20Reference.pdf?ver=EtArnIMwPJiJSvJTLazMPQ%3d%3d",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/DOPSR_Mandates_and_Authority.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/DerivativeClassification.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/DerivativeClassification.pdf?ver=rYVt2TlqYOyWijUDgD78TA%3d%3d",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/Marking_National_Security_Information.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/Reporting-UD-Job-Aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/adverse-info-booklet.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/defensive-security-briefing.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/one-page-ud-desk-reference.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/sf701-form-example.pdf?ver=ThL96g5L3fgGB23duwA8LQ%3D%3D",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/usd-i-memo-derivative-classification-training.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/AIRE-Professionalization-Catalog.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Artifical-Intelligence-and-the-Insider-Threat.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/BI-INT-Job-Aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Behavioral-Science-and-Insider-Threat.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Bystander-Intervention-Brochure-Trifold.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Bystander-Intervention-Brochure.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/CDSE-Insider-Threat-Definitions.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/CardTokenPrintout.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Deadlines_and_Deliverables_Game.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/EnsuringFairness_EnhancingPrivacy_StudyGuide.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Evaluation_Plan.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Facilitator-Guide.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Honor-in-Hindsight-facilitated-discussion-guide.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INT250-critical-thinking-techniques.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INT250-critical-thinking-tools.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INTJ0170-Virtual-InT-Forum-Guidance.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INTJ0181-insider-threat-indicators-job-aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INTJ0242_CyberEsp_JobAid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INTJ0243-Technical_Surveillance_for_Insiders.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INT_CIAuth_JobAid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INT_Employment_JobAid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INT_FOIA_Exemptions.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/INT_Fraud_JobAid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Insider-Risk-and-Online-Gaming.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Insider-Threat-Indicators-in-UAM.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Insider-Threat-Inquiry.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Insider-Threat-and-Extremist-Activity-DOD.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Insider-Threat-to-Supply-Chains.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Insider-threats-to-Food-and-Agriculture.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/InsiderThreatDataAnalysisWorkbook.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/InsiderThreatDataAnalysisWorkbookResearchNote.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Instruction_Cards.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Instruction_Manual.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Lessons-Learned-from-School-Safety-Programs.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Maybe-It's-Me.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/OUSDI-Communications.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/OUSDI-Personnel.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/OUSDI-Training.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/OnlineTargetingUSGEmployees.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/PERSEREC-Speaking-up-and-being-heard.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Participant-Guide.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Research-Note.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/S1-TurningThemAroundNotTurningThemIn-FacilitationGuide.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/S2-TheCriticalPathway-FacilitationGuide.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/SPJ-Reference-Guide.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/TheInsider.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/Threat-Lab-PDU-Guide-September-2022.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/active-shooter-incidents-us-2016-2017.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/adverse-information-reporting-march-2014.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/case-law.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/critical-thinking-playbook.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/dangerous-disclosure.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/developing-resilience-playbook.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/doj-us-active-shooter-incidents-2018.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/engineering-a-traitor-graphic-novella.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-risk-jobaid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-risk-report-for-ims.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-threat-gao-jun-2015.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-threat-gao-jun-2015_1.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-threat-graphic-novella.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-threat-implem-guide-critical-man-job-aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-threat-job-aid-for-industry.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-threat-program-for-senior-officials.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insider-threat-reporting-procedures.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insiders-digital-footprint.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/org-justice.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/potential-risk-indicators-kinetic-violence-jobaid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/potential_risk_indicators_foreign_considerations.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/principles-confidentiality.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/privacy-act-exceptions.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/processes-getting-started-best-practice.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/sample-insider-threat-program-plan-for-industry.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/section-811-job-aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/tales-from-the-inside-vol-1-jobaid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/tales-from-the-inside-vol-2-jobaid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/tales-from-the-inside-vol-3-jobaid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/tales-from-the-inside-vol-4-jobaid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/threats-violence.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/toxic-workplaces-playbook.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/understanding-insider-risk-for-ims.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/vigilance-campaign-guidance.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/vigilance-campaign.pdf?ver=N5pIGly9dxmFhAzH7pQiRQ%3d%3d",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/whistleblower-protections.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/worker-on-worker-violence-prevention.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ows/CISA-Regional-Offices.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ows/COVID-19-vaccine-development.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ows/OWS-Webinar-Agenda.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ows/PRC-Targeting-of-COVID-19-Research-Organizations.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ows/Top-10-Routinely-Exploited-Vulnerabilities.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/2012-FIS-Crosswalk-Job-Aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Adherence-to-Federal-Laws-Prohibiting-Marijuana-Use.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Continuous-Vetting-Trifold.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Customer-Service-Requests-AVS.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/DSDmemo160210.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/FPV-Investigative-Standards-2022-Crosswalk.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/FinConMil.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Initial-Vetting-Trifold.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/National-Security-Adjudication.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Notification-Required-Upon-the-Receipt-or-Development-of-Unresolved-Criminal-Conduct.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Notification-Required-Upon-the-Receipt-or-Development-of-Unresolved-Criminal-Conduct.pdf?ver=DT1Sm6V3Dqs3ZVC45DEW-g%3d%3d",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/PS127-JobAid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Receive_and_Maint_Sct_Clnc.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Reciprocal-Recognition-of-Existing-Personnel-Security-Clearances.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Reestablishment-of-Trust-Trifold.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/SEAD-5.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/SEAD-7.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/extension.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/Changing2740B-jobaid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/ChangingX10-jobaid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/DialingSG2740B-jobaid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/Implementing-Effective-Physical-Security-Countermeasures-Job-Aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/PYJ0186-SID.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/PYJ0191-AAE.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/PYS0099-JobAid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/SG2740.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/X-08_Handout.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/ato-ready-reference.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/isc-planning-response-active-shooter-guide-non-fouo-nov-2015-508.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/physical/suspicious-behavior-awareness-card.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/SAJ0115-jobaid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/SAJ0247__CDSE_SAP_Prohibited_Items.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/SAP-Security-Compliance-Inspection-Checklist.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/SAP_Briefings.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/SAP_Briefings.pdf?ver=ogDd3eW4QTNxWKIPbUR4tw%3d%3d",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/TSCO_trifold.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/appendix-i-inspection-data-call-letter.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/sap/sap-security-incidents-trifold.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/working-with-ppt.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/webinars/Episode-3-Transcript.pdf?ver=ABjvtjivI3UKE_n4cmNfxw%3d%3d",
+    "https://www.cdse.edu/Portals/124/Documents/webinars/PV-Episode-4-Transcript.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/webinars/PV_Webcast_Episode_2_Investigation.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/webinars/Webcast%20Episode%201_Captioning_DCSA.pdf?ver=ymEOMI9UMfc3JJXNWM9neQ%3d%3d",
+    "https://www.cdse.edu/documents/toolkits-fsos/verbal-elicitation.pdf",
+    "https://www.cdse.edu/documents/toolkits-personnel/SEAD-6.pdf",
+    "https://www.cdse.edu/documents/toolkits-sap/SAP_Briefings.pdf",
+    "https://www.cdse.edu/documents/toolkits-sap/ce-implementation-guidance.pdf",
+    "https://www.cdse.edu/documents/toolkits-sap/sapnp-quick-ref-aid.pdf",
+    "https://www.cdse.edu/multimedia/changingX10/ChangingX10-jobaid.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "40591",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/",
+      "redirect_chain": [],
+      "sha256": "d6d2a4f0aabaa8c861d644539bd4e50c4996d10a41d1f068043874174be0661d"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/Acquisition-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/Acquisition-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "e3fd453e0f617ca55f521df33a09c505a4fb06df6a30667b421fd5d42349bbfe"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/Adjudicator-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/Adjudicator-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "7d656076acda89489e52620a8589726898a14b535bc9314d4847bc38bddea178"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/Controlled-Unclassified-Information-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/Controlled-Unclassified-Information-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "a6e222ee366dd0d226e314d22c4ac02e5925c3e269fa2cb9c5cc03e93cadab02"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/Counterintelligence-Awareness-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/Counterintelligence-Awareness-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "e4719551b8186d02bfd3c23442effc32a7a998ce9ca3043b10d762aa1fdb4eaa"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/Cybersecurity-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/Cybersecurity-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "cf6016e74808a70c20bfb0aa5c8f557e5f8b30561c0a7d162e4e30047bdf202f"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/Deliver-Uncompromised-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/Deliver-Uncompromised-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "c33397603410e72e69804fd54fb95e6a8f27b9db5f543a11076fddb8cdc92db0"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/FSO-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/FSO-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "0ec51998a436fa7531d25250f4c217a6440920c96087753f7b2a5f2572ab65a8"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/FOCI-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/FOCI-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "2c7ef284a3267df6e90029d2717c075c6f5e11d520ded81e467ed64b87fa29a5"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/Information-Security-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/Information-Security-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "45e6d8d523ad129371a7c3e747a6acff8f30716b767df340c1fca14bd1b535da"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/Information-System-Security-Manager-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/Information-System-Security-Manager-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "4e3bfaa0a39868b32f23c9f7634c2aa88e240a2a681697f0c5d6232e1f123114"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/Insider-Threat-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/Insider-Threat-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "fddea5f9685031b02cb4e1c6f4664d974eeec2c15843565301a475103b539a12"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/Operation-Warp-Speed-and-Beyond-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/Operation-Warp-Speed-and-Beyond-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "8794b23e7b5505bdb249bc6e458c5377f48f6028fa0d6201ab9ff25671e79e76"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/Personnel-Vetting-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/Personnel-Vetting-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "a03cb1941e4c4f3768962ca2ac8f9faa8811e582c35d285af732359ac1a609cf"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/Physical-Security-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/Physical-Security-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "68d46e9aad44c9b36e6c6a7a3739cebdca483b076d03557bcec20fb014aabb14"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/Security-Assistant-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/Security-Assistant-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "4ea18157355f954ba1d52261e655f6344855db79bd24c87cd68274f3dfa52455"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/Security-Education-and-Training-Awareness-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/Security-Education-and-Training-Awareness-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "5ec9ac0d8c6b89a04df63c97216af95718fd35c2a0600c7dd81eb9d371f32831"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/Special-Access-Program-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/Special-Access-Program-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "83b3b79fdd0a8f83f56b4f6677967cfbe015d2c569e2f826812627a5e1337e5d"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/Top-Secret-Control-Officer-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/Top-Secret-Control-Officer-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "c652f19be2f5b8fa703eb2179035d666c7724e1bcfe6bcf5fcbfce218eeef09e"
+    },
+    {
+      "url": "https://www.cdse.edu/Training/Toolkits/Unauthorized-Disclosure-Toolkit/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Toolkits/Unauthorized-Disclosure-Toolkit/",
+      "redirect_chain": [],
+      "sha256": "4fa1168df922bf73bd2d9554e2a465c2fdda84f20c870e908f166e492117bec5"
+    }
+  ]
+}

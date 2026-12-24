@@ -52,6 +52,10 @@ def scope_decision(scope: dict[str, Any] | None, text: str, number: str | None =
     resolved by name in discovery.resolve_scopes) leaves to that scope every
     document it covers, so two sources reading one listing never report the same
     document twice.
+
+    ``exclude_paths`` leaves out documents whose address path starts with one of
+    those prefixes (2026-12-24: the posters CDSE's toolkit pages link beside the
+    job aids). Like ``extensions``, it needs the ``url``.
     """
     if not scope:
         return None
@@ -66,6 +70,9 @@ def scope_decision(scope: dict[str, Any] | None, text: str, number: str | None =
         suffix = "." + name.rpartition(".")[2].casefold() if "." in name else ""
         if suffix not in extensions:
             return "excluded_extension"
+    prefixes = tuple(value.casefold() for value in scope.get("exclude_paths") or [])
+    if prefixes and url is not None and urllib.parse.unquote(urllib.parse.urlsplit(url).path).casefold().startswith(prefixes):
+        return "excluded_path"
     other = scope.get("exclude_scope")
     if isinstance(other, dict) and scope_decision(other, text, number, form, url) is None:
         return "covered_by_other_scope"

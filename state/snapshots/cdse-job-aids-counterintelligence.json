@@ -1,0 +1,157 @@
+{
+  "schema_version": 2,
+  "source_id": "cdse-job-aids-counterintelligence",
+  "scanned_at": "2026-12-24T19:46:53Z",
+  "documents": {
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/Expertise-Job-Aid.pdf": {
+      "inferred_filename": "Expertise-Job-Aid.pdf",
+      "sha256": "9f0423e3fe15b30c9ebf9de4020bb56feb600c9380cdd24de40a7de1f0fb48ed",
+      "etag": null,
+      "last_modified": "Wed, 12 Aug 2026 12:30:18 GMT",
+      "content_length": "1857776"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/Behavioral_Indicators.pdf": {
+      "inferred_filename": "Behavioral_Indicators.pdf",
+      "sha256": "0fb13ba498a0ae425e564bdbe6d3b29121a238d52cc6f920fa23564a2ec619f4",
+      "etag": null,
+      "last_modified": "Tue, 07 Apr 2026 04:16:50 GMT",
+      "content_length": "723389"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/CT_QuantumThreat_JobAid.pdf": {
+      "inferred_filename": "CT_QuantumThreat_JobAid.pdf",
+      "sha256": "12187dc518f56aa82c77dc883db3033b29ee601e25059688b3d469a242ec3374",
+      "etag": null,
+      "last_modified": "Thu, 02 Apr 2026 17:40:31 GMT",
+      "content_length": "1922641"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/Organizational-Leverage-Points.pdf": {
+      "inferred_filename": "Organizational-Leverage-Points.pdf",
+      "sha256": "04051f715bad1756d4290641605bdd4a44302a6d403f6cb0d592d5855d605616",
+      "etag": null,
+      "last_modified": "Wed, 11 Mar 2026 15:44:21 GMT",
+      "content_length": "1271850"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/Quantum-Computing-Job-Aid.pdf": {
+      "inferred_filename": "Quantum-Computing-Job-Aid.pdf",
+      "sha256": "a08217c5d2530b3b200d5c17609af514f47d5601d29af84a9751866944a47183",
+      "etag": null,
+      "last_modified": "Fri, 20 Feb 2026 12:09:42 GMT",
+      "content_length": "1689719"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/Accidental-Conversations.pdf": {
+      "inferred_filename": "Accidental-Conversations.pdf",
+      "sha256": "4bf311f8273c502c7751da089f2e992aad98e1d1f8eb6e51ff66943e89fb2779",
+      "etag": null,
+      "last_modified": "Fri, 25 Jul 2025 17:45:57 GMT",
+      "content_length": "1656560"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/AI_and_CI_Considerations.pdf": {
+      "inferred_filename": "AI_and_CI_Considerations.pdf",
+      "sha256": "037b77aeed810c5727e12cd081549daea1e61854943cf51255ae88b96103a92a",
+      "etag": null,
+      "last_modified": "Tue, 06 May 2025 20:37:35 GMT",
+      "content_length": "3329121"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/Critical-Assets.pdf": {
+      "inferred_filename": "Critical-Assets.pdf",
+      "sha256": "0c0323e702101d865e94f25871b0692caa8e8ef2c799fd75dc36da9ff4658816",
+      "etag": null,
+      "last_modified": "Wed, 09 Apr 2025 19:20:09 GMT",
+      "content_length": "1859721"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/ci-jobaidseries-understandingespionage.pdf": {
+      "inferred_filename": "ci-jobaidseries-understandingespionage.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Thu, 03 Apr 2025 14:33:31 GMT",
+      "content_length": "913048"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/CI-Vigilance-Campaign.pdf": {
+      "inferred_filename": "CI-Vigilance-Campaign.pdf",
+      "sha256": "0ee9e5542c667c79c91b5279740e8ff70a3c879203c6cd05d2a4f7fe7e06f4f3",
+      "etag": null,
+      "last_modified": "Wed, 19 Mar 2025 14:39:51 GMT",
+      "content_length": "628758"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/ciintegrationplan.pdf": {
+      "inferred_filename": "ciintegrationplan.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 19 Mar 2025 14:40:02 GMT",
+      "content_length": "1325377"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/foreign-collection-methods.pdf": {
+      "inferred_filename": "foreign-collection-methods.pdf",
+      "sha256": "60d40037b0f4cb9f32147e38c59c0252ce57c11feb7286c080093b5ac72e73dc",
+      "etag": null,
+      "last_modified": "Fri, 28 Feb 2025 11:23:44 GMT",
+      "content_length": "2248884"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/Industrial_Base_Tech_List.pdf": {
+      "inferred_filename": "Industrial_Base_Tech_List.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 19 Mar 2025 14:39:51 GMT",
+      "content_length": "706109"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/glossary/CI-glossary.pdf": {
+      "inferred_filename": "CI-glossary.pdf",
+      "sha256": "02bf5acfa9da4ba8d4a9e6d4603cfd7ad0daf83fd98cbc1b9fae5966683dd6b3",
+      "etag": null,
+      "last_modified": "Wed, 20 Mar 2024 13:55:38 GMT",
+      "content_length": "943473"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/deliver-uncom-supply-chain-risk-management-job-aid.pdf": {
+      "inferred_filename": "deliver-uncom-supply-chain-risk-management-job-aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 15 Apr 2022 12:12:51 GMT",
+      "content_length": "1654619"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/CDSE_CIP__Job_Aid.pdf": {
+      "inferred_filename": "CDSE_CIP__Job_Aid.pdf",
+      "sha256": "c119b528f8d7a4a35d30749fc54fb0682e232c71c9481aec4ad14c6df3ba9437",
+      "etag": null,
+      "last_modified": "Mon, 05 Dec 2022 18:04:38 GMT",
+      "content_length": "415727"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/foreign-intelligence-entity-targeting-recruitment-methodology.pdf": {
+      "inferred_filename": "foreign-intelligence-entity-targeting-recruitment-methodology.pdf",
+      "sha256": "cd192672809940e2db81ded7c311778bbc011f2f409ed87e3983cf78e9e72e7b",
+      "etag": null,
+      "last_modified": "Wed, 06 Aug 2025 16:19:17 GMT",
+      "content_length": "551663"
+    }
+  },
+  "document_urls": [
+    "https://www.cdse.edu/Portals/124/Documents/glossary/CI-glossary.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/AI_and_CI_Considerations.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/Accidental-Conversations.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/Behavioral_Indicators.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/CDSE_CIP__Job_Aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/CI-Vigilance-Campaign.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/CT_QuantumThreat_JobAid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/Critical-Assets.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/Expertise-Job-Aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/Industrial_Base_Tech_List.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/Organizational-Leverage-Points.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/Quantum-Computing-Job-Aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/ci-jobaidseries-understandingespionage.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/ciintegrationplan.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/deliver-uncom-supply-chain-risk-management-job-aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/ci/foreign-collection-methods.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/foreign-intelligence-entity-targeting-recruitment-methodology.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.cdse.edu/Training/Job-Aids/Counterintelligence-Job-Aids/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "",
+      "final_url": "https://www.cdse.edu/Training/Job-Aids/Counterintelligence-Job-Aids/",
+      "redirect_chain": [],
+      "sha256": "b7db78ec70eabb3eeef3adf8a46feabd89153a52d346e5f9e794a8caeab0b0a3"
+    }
+  ]
+}

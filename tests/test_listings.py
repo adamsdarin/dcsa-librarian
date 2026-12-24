@@ -566,6 +566,16 @@ class RegistryAndScheduleTests(unittest.TestCase):
         owners = {"DD 254", "DD 441", "DD 441-1", "DD 2345", "DD 2501", "SF 312", "SF 328", "SF 700", "SF 701", "SF 702", "SF 714", "SF 86"}
         self.assertLessEqual(owners, watched)
 
+    def test_the_cdse_toolkits_leave_out_posters_and_office_files(self) -> None:
+        registry = json.loads((PROJECT / "config" / "source_registry.json").read_text(encoding="utf-8-sig"))
+        scope = next(s for s in registry["sources"] if s["id"] == "cdse-toolkits")["scope"]
+        base = "https://www.cdse.edu/Portals/124/Documents/"
+        self.assertIsNone(scope_decision(scope, "Verbal Elicitation", url=base + "jobaids/ci/SAR_Indicators.pdf"))
+        self.assertEqual(scope_decision(scope, "Supply Chain", url=base + "posters/small/SupplyChain.pdf"), "excluded_path")
+        self.assertEqual(scope_decision(scope, "Supply Chain", url=base + "Posters/large/Infamous%20Spies.pdf"), "excluded_path")
+        self.assertEqual(scope_decision(scope, "CNWDI Briefing", url=base + "jobaids/CNWDI-Brief.doc"), "excluded_extension")
+        self.assertIsNone(scope_decision({"exclude_paths": ["/a/"]}, "no address given"))
+
     def test_the_cdse_insider_threat_job_aids_are_pdfs_only(self) -> None:
         registry = json.loads((PROJECT / "config" / "source_registry.json").read_text(encoding="utf-8-sig"))
         source = next(s for s in registry["sources"] if s["id"] == "cdse-job-aids-insider-threat")

@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "source_id": "cdse-job-aids-information",
+  "scanned_at": "2026-12-24T19:46:53Z",
+  "documents": {
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/IFJ2081_Security_Awareness-JobAid.pdf": {
+      "inferred_filename": "IFJ2081_Security_Awareness-JobAid.pdf",
+      "sha256": "d902331bfcfece30b783830e3e2249d22e7a4e58e152334e641805d5947372ac",
+      "etag": null,
+      "last_modified": "Thu, 28 May 2026 18:31:05 GMT",
+      "content_length": "391268"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/oca-desktop-reference.pdf": {
+      "inferred_filename": "oca-desktop-reference.pdf",
+      "sha256": "a704932c320a2f3c4502ff8b960e4a350326135770f2d36755a036d7923f3e16",
+      "etag": null,
+      "last_modified": "Tue, 16 Sep 2025 16:29:05 GMT",
+      "content_length": "632326"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/CDSE_NOFORN_RELTO.pdf": {
+      "inferred_filename": "CDSE_NOFORN_RELTO.pdf",
+      "sha256": "9224b32942fd825351167ac9d6087bfa6ef68345a287c5a53dedad50491e141f",
+      "etag": null,
+      "last_modified": "Thu, 29 Oct 2026 17:33:37 GMT",
+      "content_length": "411376"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/MarkingSyntax.pdf": {
+      "inferred_filename": "MarkingSyntax.pdf",
+      "sha256": "97072b06fbde3cd7154f87058868d7215eee47e9a9a1872a4136875cbf2c2426",
+      "etag": null,
+      "last_modified": "Thu, 07 Aug 2025 15:14:06 GMT",
+      "content_length": "727541"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/NATO-CUSR-Overview.pdf": {
+      "inferred_filename": "NATO-CUSR-Overview.pdf",
+      "sha256": "d31c60420967d46926f02dc725239ec628cc36d3938a19d991902c141ba327f5",
+      "etag": null,
+      "last_modified": "Thu, 13 Aug 2026 16:59:12 GMT",
+      "content_length": "135964"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/Marking_National_Security_Information.pdf": {
+      "inferred_filename": "Marking_National_Security_Information.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 24 Jan 2025 12:52:53 GMT",
+      "content_length": "3056087"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/general/proced_guide_conduct_class_conferences.pdf": {
+      "inferred_filename": "proced_guide_conduct_class_conferences.pdf",
+      "sha256": "6862cb437d7476c92050767faa9d32b54a1dd313d812428cd643c2c8777ef469",
+      "etag": null,
+      "last_modified": "Wed, 02 Aug 2023 13:22:29 GMT",
+      "content_length": "1872882"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/DOD%20Unauthorized%20Disclosure%20Desk%20Reference.pdf": {
+      "inferred_filename": "DOD Unauthorized Disclosure Desk Reference.pdf",
+      "sha256": "1467e0e980b58af0170d1478e79af516687ad4fb6d11d9f03b907aaac4877dcf",
+      "etag": null,
+      "last_modified": "Mon, 30 Jun 2025 11:09:05 GMT",
+      "content_length": "1134726"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/Reporting-UD-Job-Aid.pdf": {
+      "inferred_filename": "Reporting-UD-Job-Aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 30 Jul 2024 14:36:24 GMT",
+      "content_length": "1041055"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/DerivativeClassification.pdf": {
+      "inferred_filename": "DerivativeClassification.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Tue, 30 Jul 2024 14:33:55 GMT",
+      "content_length": "861048"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/Classification_Trifold_Final.pdf": {
+      "inferred_filename": "Classification_Trifold_Final.pdf",
+      "sha256": "a06ed9c09a142b190810ec417b2987298ee3a78b32e29736d1c2061a3f7f46d7",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 12:45:29 GMT",
+      "content_length": "427143"
+    }
+  },
+  "document_urls": [
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/general/proced_guide_conduct_class_conferences.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/CDSE_NOFORN_RELTO.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/Classification_Trifold_Final.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/DOD%20Unauthorized%20Disclosure%20Desk%20Reference.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/DerivativeClassification.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/IFJ2081_Security_Awareness-JobAid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/MarkingSyntax.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/Marking_National_Security_Information.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/NATO-CUSR-Overview.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/Reporting-UD-Job-Aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/information/oca-desktop-reference.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.cdse.edu/Training/Job-Aids/Information-Security-Job-Aids/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "45473",
+      "final_url": "https://www.cdse.edu/Training/Job-Aids/Information-Security-Job-Aids/",
+      "redirect_chain": [],
+      "sha256": "d035b16431b36395a1e74c7070894635708eeaecf2dd95865731628b196e5aee"
+    }
+  ]
+}

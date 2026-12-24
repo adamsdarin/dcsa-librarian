@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "source_id": "cdse-job-aids-personnel-vetting",
+  "scanned_at": "2026-12-24T19:46:53Z",
+  "documents": {
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Initial-Vetting-Trifold.pdf": {
+      "inferred_filename": "Initial-Vetting-Trifold.pdf",
+      "sha256": "57c52dca3f18fe4093ea7671ba82b47a64d909414167e2f962d3ffb390849df8",
+      "etag": null,
+      "last_modified": "Wed, 08 Apr 2026 13:59:43 GMT",
+      "content_length": "1710467"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/FinConMil.pdf": {
+      "inferred_filename": "FinConMil.pdf",
+      "sha256": "44890a89aef97c4fdaa2c282c988085530a59d8b80dd2a99606a11cccbebf91f",
+      "etag": null,
+      "last_modified": "Tue, 05 Aug 2025 14:13:07 GMT",
+      "content_length": "3626230"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Reestablishment-of-Trust-Trifold.pdf": {
+      "inferred_filename": "Reestablishment-of-Trust-Trifold.pdf",
+      "sha256": "3884623b712e7179e777c84fb597863fe1d35c698538d0531481b95a59c3eaad",
+      "etag": null,
+      "last_modified": "Wed, 11 Mar 2026 15:39:17 GMT",
+      "content_length": "818040"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/National-Security-Adjudication.pdf": {
+      "inferred_filename": "National-Security-Adjudication.pdf",
+      "sha256": "51c1787ab46abde639c50dcf596f4f04270d84991495d4d1da9e640475a60579",
+      "etag": null,
+      "last_modified": "Tue, 22 Apr 2025 19:25:25 GMT",
+      "content_length": "950295"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Continuous-Vetting-Trifold.pdf": {
+      "inferred_filename": "Continuous-Vetting-Trifold.pdf",
+      "sha256": "132be13cf8bc6008dedeaacfcf54fd42664a52fb54c34d54ad36028443e720db",
+      "etag": null,
+      "last_modified": "Wed, 11 Mar 2026 14:59:24 GMT",
+      "content_length": "2155292"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/FPV-Investigative-Standards-2022-Crosswalk.pdf": {
+      "inferred_filename": "FPV-Investigative-Standards-2022-Crosswalk.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Wed, 27 May 2026 14:26:54 GMT",
+      "content_length": "173320"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/2012-FIS-Crosswalk-Job-Aid.pdf": {
+      "inferred_filename": "2012-FIS-Crosswalk-Job-Aid.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 03 May 2024 14:49:39 GMT",
+      "content_length": "883424"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Receive_and_Maint_Sct_Clnc.pdf": {
+      "inferred_filename": "Receive_and_Maint_Sct_Clnc.pdf",
+      "sha256": null,
+      "etag": null,
+      "last_modified": "Fri, 16 Jun 2023 14:22:52 GMT",
+      "content_length": "1780244"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/PV-at-a-Glance-JobAid.pdf": {
+      "inferred_filename": "PV-at-a-Glance-JobAid.pdf",
+      "sha256": "4b654a038ab48f18e75a76561430b32b4d8e22d45166f8c92c3568e7a8753f66",
+      "etag": null,
+      "last_modified": "Fri, 19 Nov 2021 19:20:25 GMT",
+      "content_length": "778817"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Suitability-Factors.pdf": {
+      "inferred_filename": "Suitability-Factors.pdf",
+      "sha256": "daac0d76e409ebe0c5d37cfa2a3bb1dc727ccc62e8ed927457bb80f739ca3f7c",
+      "etag": null,
+      "last_modified": "Fri, 04 Mar 2022 18:28:42 GMT",
+      "content_length": "798217"
+    },
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/PSS0092-jobaid.pdf": {
+      "inferred_filename": "PSS0092-jobaid.pdf",
+      "sha256": "7bd8b283ef76b0e7eccd66f7a71441b238cc93a274910455d12a111ed7d76bb1",
+      "etag": null,
+      "last_modified": "Fri, 13 Aug 2021 13:43:48 GMT",
+      "content_length": "1090992"
+    }
+  },
+  "document_urls": [
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/2012-FIS-Crosswalk-Job-Aid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Continuous-Vetting-Trifold.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/FPV-Investigative-Standards-2022-Crosswalk.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/FinConMil.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Initial-Vetting-Trifold.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/National-Security-Adjudication.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/PSS0092-jobaid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/PV-at-a-Glance-JobAid.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Receive_and_Maint_Sct_Clnc.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Reestablishment-of-Trust-Trifold.pdf",
+    "https://www.cdse.edu/Portals/124/Documents/jobaids/personnel/Suitability-Factors.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://www.cdse.edu/Training/Job-Aids/Personnel-Vetting-Job-Aids/",
+      "content_type": "text/html",
+      "etag": "",
+      "last_modified": "",
+      "content_length": "45996",
+      "final_url": "https://www.cdse.edu/Training/Job-Aids/Personnel-Vetting-Job-Aids/",
+      "redirect_chain": [],
+      "sha256": "54f2e9be3ac38aafd350ebdbfb850904af1c607489fbb07d1bf5a19267e08ba8"
+    }
+  ]
+}
