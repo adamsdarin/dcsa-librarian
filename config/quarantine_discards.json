@@ -270,6 +270,15 @@
       "decided_by": "Claude, on the owner's 'use your best judgement' of 2026-12-13 (decision nisp-resources-non-isl)",
       "decided_at": "2026-12-13",
       "source_id": "dcsa-niss-isls"
+    },
+    {
+      "file": "20261218T110624Z/federal-register-api/8e1ceb08027d-2026-25557.pdf",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25557.pdf",
+      "source_sha256": "a7d6aba894a097e96b0be3284fe69e0e3d62380caf212e1b2f03c081b479b661",
+      "reason": "FR 2026-25557 govinfo PDF re-flagged as changed; byte-identical (same_bytes) to library document dcsa-federal_register-fr-2026-25557-privacy-act-of-1974-system-of-records-2026-12-16 released 2026-12-16",
+      "decided_by": "policy watch agent",
+      "decided_at": "2026-12-18",
+      "source_id": "federal-register-api"
     }
   ]
 }
