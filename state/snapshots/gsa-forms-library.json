@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "gsa-forms-library",
-  "scanned_at": "2026-12-24T10:55:55Z",
+  "scanned_at": "2026-12-25T10:50:31Z",
   "documents": {
     "https://www.gsa.gov/system/files/2024-06/SF312-23.pdf": {
       "inferred_filename": "SF312-23.pdf",
@@ -70,72 +70,72 @@
     {
       "url": "https://www.gsa.gov/forms-library",
       "content_type": "text/html",
-      "etag": "\"1798107465\"",
-      "last_modified": "Thu, 24 Dec 2026 10:17:45 GMT",
+      "etag": "\"1798193923\"",
+      "last_modified": "Fri, 25 Dec 2026 10:18:43 GMT",
       "content_length": "1068115",
       "final_url": "https://www.gsa.gov/forms-library",
       "redirect_chain": [],
-      "sha256": "b33bd1d7a7ac6857db11ee0da57ffd651efc971643a51098e69721f782bf9c18"
+      "sha256": "07e6248d35c07594c012456aeec1483815287fada1b0c3a5c226182b573a0bf9"
     },
     {
       "url": "https://www.gsa.gov/reference/forms/classified-information-nondisclosure-agreement-1",
       "content_type": "text/html",
-      "etag": "\"1798107829\"",
-      "last_modified": "Thu, 24 Dec 2026 10:23:49 GMT",
+      "etag": "\"1798192763\"",
+      "last_modified": "Fri, 25 Dec 2026 09:59:23 GMT",
       "content_length": "161455",
       "final_url": "https://www.gsa.gov/reference/forms/classified-information-nondisclosure-agreement-1",
       "redirect_chain": [],
-      "sha256": "ad4ec79d26fedf4077cd1c77a359a0370bbd825f401dda0bee2d628024ae9825"
+      "sha256": "57b665e5dc0974d868864f441c012e10541c8626ebba76a041b60c7ecd84a61d"
     },
     {
       "url": "https://www.gsa.gov/reference/forms/certificate-pertaining-to-foreign-interests",
       "content_type": "text/html",
-      "etag": "\"1798105932\"",
-      "last_modified": "Thu, 24 Dec 2026 09:52:12 GMT",
+      "etag": "\"1798194248\"",
+      "last_modified": "Fri, 25 Dec 2026 10:24:08 GMT",
       "content_length": "163571",
       "final_url": "https://www.gsa.gov/reference/forms/certificate-pertaining-to-foreign-interests",
       "redirect_chain": [],
-      "sha256": "4ba0c4eea3cd4913fdcffcad90b33295a487175956165b491ef8838313163999"
+      "sha256": "0642b7a190eb03a7c43a5ab62827d0a6d73ef4dfc1a2014f809114dbb1db4706"
     },
     {
       "url": "https://www.gsa.gov/reference/forms/security-container-information",
       "content_type": "text/html",
-      "etag": "\"1798106506\"",
-      "last_modified": "Thu, 24 Dec 2026 10:01:46 GMT",
+      "etag": "\"1798195889\"",
+      "last_modified": "Fri, 25 Dec 2026 10:51:29 GMT",
       "content_length": "162716",
       "final_url": "https://www.gsa.gov/reference/forms/security-container-information",
       "redirect_chain": [],
-      "sha256": "35dce49da8e3ccde4a866c53fbcdc61e08a3cf393848c8e75fbf54686a19ddde"
+      "sha256": "d182eb5ac5afac3b1744376cf3e2768614a795286fd76326f4eaba406bbb7ed1"
     },
     {
       "url": "https://www.gsa.gov/reference/forms/activity-security-checklist",
       "content_type": "text/html",
-      "etag": "\"1798108788\"",
-      "last_modified": "Thu, 24 Dec 2026 10:39:48 GMT",
+      "etag": "\"1798193951\"",
+      "last_modified": "Fri, 25 Dec 2026 10:19:11 GMT",
       "content_length": "161357",
       "final_url": "https://www.gsa.gov/reference/forms/activity-security-checklist",
       "redirect_chain": [],
-      "sha256": "80c225043059ab2ceede0e02fce7e9a1b3d7c8034f5865fda72961e651167630"
+      "sha256": "37bb201779d9733bf17c0cd7fb67718f2e9cad5c6497eacdcb4ec42f5d9f8093"
     },
     {
       "url": "https://www.gsa.gov/reference/forms/security-container-check-sheet",
       "content_type": "text/html",
-      "etag": "\"1798109823\"",
-      "last_modified": "Thu, 24 Dec 2026 10:57:03 GMT",
+      "etag": "\"1798192565\"",
+      "last_modified": "Fri, 25 Dec 2026 09:56:05 GMT",
       "content_length": "161328",
       "final_url": "https://www.gsa.gov/reference/forms/security-container-check-sheet",
       "redirect_chain": [],
-      "sha256": "02b93c69d295c5c7ead34368a6f550b317fa676dcb4eed711a1057adfe52c4f0"
+      "sha256": "03b48b6adab4a774c464560ea1eaaf86471195a691241d2dc220b356867a71fa"
     },
     {
       "url": "https://www.gsa.gov/reference/forms/financial-disclosure-report",
       "content_type": "text/html",
-      "etag": "\"1798109825\"",
-      "last_modified": "Thu, 24 Dec 2026 10:57:05 GMT",
+      "etag": "\"1798195893\"",
+      "last_modified": "Fri, 25 Dec 2026 10:51:33 GMT",
       "content_length": "161290",
       "final_url": "https://www.gsa.gov/reference/forms/financial-disclosure-report",
       "redirect_chain": [],
-      "sha256": "3f16114b23d164b0eaaa333edaad66e83793d0a1b165246df3695b7afac556bf"
+      "sha256": "3c3716bd4fbe01f5ff4b4b54c25eb3e28ea86f4cd7d01c516e2af57c9d4a834b"
     }
   ]
 }

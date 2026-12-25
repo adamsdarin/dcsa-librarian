@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dodcui-policy-memoranda",
-  "scanned_at": "2026-12-24T09:34:50Z",
+  "scanned_at": "2026-12-25T09:19:16Z",
   "documents": {
     "https://www.dodcui.mil/Portals/109/Documents/Policy%20Docs/20260713%20Reduction%20of%20Mandatory%20CUI%20Training%20Requirements%20to%20Restore%20Mission%20Focus.pdf?ver=9sbNzx9R86PQn8DYcNAi7A%3d%3d": {
       "inferred_filename": "20260713 Reduction of Mandatory CUI Training Requirements to Restore Mission Focus.pdf",
@@ -79,7 +79,7 @@
       "content_length": "35826",
       "final_url": "https://www.dodcui.mil/Home/CUI-Policy-Memoranda/",
       "redirect_chain": [],
-      "sha256": "553c8accc91383bd0c5e97a92ad9f96ab855e32113cf59129fce7d334be7d57c"
+      "sha256": "739462a05f5a984e7359b6cdabf070e71ea9d2b13c4ef1597dc6ae667723c46d"
     }
   ]
 }

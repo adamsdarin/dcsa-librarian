@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "nist-sp800-88",
-  "scanned_at": "2026-12-24T09:34:50Z",
+  "scanned_at": "2026-12-25T09:19:16Z",
   "documents": {
     "https://csrc.nist.gov/files/pubs/sp/800/88/r2/final/docs/sp800-88r2-faq.pdf": {
       "inferred_filename": "sp800-88r2-faq.pdf",
@@ -47,7 +47,7 @@
       "content_length": "",
       "final_url": "https://csrc.nist.gov/pubs/sp/800/88/r2/final",
       "redirect_chain": [],
-      "sha256": "949a2479c3eb3d84c173f54b620e9e1a196913cc4b83c54d7fc744ca64d3bcb8"
+      "sha256": "19687b4c4714d0344e1816f6ba0334cbfa71bc7ea0885eab7affbdbff6075dac"
     },
     {
       "url": "https://csrc.nist.gov/pubs/sp/800/88/r1/final",
@@ -57,7 +57,7 @@
       "content_length": "",
       "final_url": "https://csrc.nist.gov/pubs/sp/800/88/r1/final",
       "redirect_chain": [],
-      "sha256": "c9fd90ffbe4c91ba2e1fe49567eae9545f85c1c4063b64d90062d9e983e91eae"
+      "sha256": "9f4675640aa47a779c36aae008db58ab9b6af2233a206015babb97a9e32e1a4d"
     },
     {
       "url": "https://csrc.nist.gov/pubs/sp/800/88/r2/ipd",
@@ -67,7 +67,7 @@
       "content_length": "",
       "final_url": "https://csrc.nist.gov/pubs/sp/800/88/r2/ipd",
       "redirect_chain": [],
-      "sha256": "203b405a21c1fd7df6e75dbfd37a593f4c6402a23e36e9b741c6698f77f329b7"
+      "sha256": "398af2006cf2db5f6930652e103840b4da1d94bb029f95c99b08f3cfb3e7f0d5"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "cdse-job-aids-cybersecurity",
-  "scanned_at": "2026-12-24T09:34:50Z",
+  "scanned_at": "2026-12-25T09:19:16Z",
   "documents": {
     "https://www.cdse.edu/Portals/124/Documents/jobaids/cyber/CybersecurityFramework.pdf": {
       "inferred_filename": "CybersecurityFramework.pdf",
@@ -87,7 +87,7 @@
       "content_length": "43639",
       "final_url": "https://www.cdse.edu/Training/Job-Aids/Cybersecurity-Job-Aids/",
       "redirect_chain": [],
-      "sha256": "4cb1a6dc4c06acc36ae19b13d436b8d67da5e996f0c3c260866929915dbaad3e"
+      "sha256": "e7ea729b1bdd832961ced159bd1b4f380cb29341f12b525d4672d5546a516531"
     }
   ]
 }

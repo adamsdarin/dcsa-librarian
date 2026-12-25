@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dcsa-niss-isls",
-  "scanned_at": "2026-12-24T11:13:48Z",
+  "scanned_at": "2026-12-25T11:08:07Z",
   "documents": {
     "https://www.dcsa.mil/Portals/128/Documents/CTP/tools/ISL%20Insider%20Threat%20Final%202026-01_rev.pdf": {
       "inferred_filename": "ISL Insider Threat Final 2026-01_rev.pdf",
@@ -47,7 +47,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/NISP-Tools-Resources/NISP-Resources/",
       "redirect_chain": [],
-      "sha256": "0749691fd799de13dccb4766ee6a617e1b035e93ee9524fe63e3f25f98e14c9c"
+      "sha256": "a27beede0008e7413958aab1583455da0712e80d5a56a51bd04c41c497a18f0d"
     }
   ]
 }

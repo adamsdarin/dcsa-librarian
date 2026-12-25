@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "nist-sp800-171-family",
-  "scanned_at": "2026-12-24T09:34:50Z",
+  "scanned_at": "2026-12-25T09:19:16Z",
   "documents": {
     "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r3.pdf": {
       "inferred_filename": "NIST.SP.800-171r3.pdf",
@@ -119,7 +119,7 @@
       "content_length": "",
       "final_url": "https://csrc.nist.gov/pubs/sp/800/171/r3/final",
       "redirect_chain": [],
-      "sha256": "920fe4d18fd99082e8a9a0f137131cacc03361771062cbe1c486a9bfbaa41938"
+      "sha256": "f7bf88917df500c0fab5466f0fa6bc37114dc0e4e9b77cb5110d8ef6ad2799c0"
     },
     {
       "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final",
@@ -129,7 +129,7 @@
       "content_length": "",
       "final_url": "https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final",
       "redirect_chain": [],
-      "sha256": "2843bd00f6a19953089c1347ff4e0c094a26f5d167961b6a3eff5a9cc0e3025e"
+      "sha256": "b8d386e51dc84f8dcfd4c6b8b3ed8bb0989aad29b26b067a474ffed3741aaf42"
     },
     {
       "url": "https://csrc.nist.gov/pubs/sp/800/171/a/r3/final",
@@ -139,7 +139,7 @@
       "content_length": "",
       "final_url": "https://csrc.nist.gov/pubs/sp/800/171/a/r3/final",
       "redirect_chain": [],
-      "sha256": "a5184fb80574ecf9e99c674ff45013869605b471e3a1ae2fd564e4d9cd56b640"
+      "sha256": "3f8eb6d76aa04c1f1b4a7a1829c057f4cc582aae34568cced9c394a24fbfdc87"
     },
     {
       "url": "https://csrc.nist.gov/pubs/sp/800/172/a/r3/final",
@@ -149,7 +149,7 @@
       "content_length": "",
       "final_url": "https://csrc.nist.gov/pubs/sp/800/172/a/r3/final",
       "redirect_chain": [],
-      "sha256": "853ea4299ddd1a3b185f4d4497356527ed949e84c44cec01ac024483393b3cf0"
+      "sha256": "71a0cf9b92218be3e9099146b76347cdf9d246470a750a73961ad9f08463f5f1"
     },
     {
       "url": "https://csrc.nist.gov/pubs/sp/800/172/r3/final",
@@ -159,7 +159,7 @@
       "content_length": "",
       "final_url": "https://csrc.nist.gov/pubs/sp/800/172/r3/final",
       "redirect_chain": [],
-      "sha256": "d6ab7f69b64a98c56260d30c681cb309f51a18294caf08be5d6c54a9b917d7fb"
+      "sha256": "40ec6d010aaad91aaf0c40684617538d268f3735e77cddfeed93d2d9849fa99b"
     },
     {
       "url": "https://csrc.nist.gov/pubs/sp/800/171/r3/iprd",
@@ -169,7 +169,7 @@
       "content_length": "",
       "final_url": "https://csrc.nist.gov/pubs/sp/800/171/r3/iprd",
       "redirect_chain": [],
-      "sha256": "c874ada91fb481287b0f67f567a6ec82ee3abf44f77383bc9dff5071947959a8"
+      "sha256": "2383f3d824c43fa7f1f8ac8ee9d232c3eb822c613bf995b1e3f041e835374889"
     },
     {
       "url": "https://csrc.nist.gov/pubs/sp/800/171/r3/ipd",
@@ -179,7 +179,7 @@
       "content_length": "",
       "final_url": "https://csrc.nist.gov/pubs/sp/800/171/r3/ipd",
       "redirect_chain": [],
-      "sha256": "44cdbd215670c2e1baedeb47495ffcbb2623eb794cb72beca5563300ae51dcff"
+      "sha256": "e9fad27f41f39cc5ffada435dacce32cf450b4875b954e2ebbc2d2f48217c3a8"
     },
     {
       "url": "https://csrc.nist.gov/pubs/sp/800/171/r3/fpd",
@@ -189,7 +189,7 @@
       "content_length": "",
       "final_url": "https://csrc.nist.gov/pubs/sp/800/171/r3/fpd",
       "redirect_chain": [],
-      "sha256": "eb6b919621135736761c5c0f470976e54f7e5735b1bca15b73aa5739156bfd3b"
+      "sha256": "5acec7d474146411a69b63f56ae1ce5b8f75cf2dbd43302304c9fe2b4f2e9cb3"
     }
   ]
 }

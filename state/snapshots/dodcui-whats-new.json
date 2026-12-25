@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dodcui-whats-new",
-  "scanned_at": "2026-12-24T09:34:50Z",
+  "scanned_at": "2026-12-25T09:19:16Z",
   "documents": {
     "https://www.dodcui.mil/Portals/109/Documents/Desktop%20Aid%20Docs/CUI%20Identification%20Marking%20and%20Dissemination.pdf?ver=gkrz45hbpfg-qmsjcQ-tKw%3d%3d": {
       "inferred_filename": "CUI Identification Marking and Dissemination.pdf",
@@ -103,7 +103,7 @@
       "content_length": "",
       "final_url": "https://www.dodcui.mil/Whats-New/",
       "redirect_chain": [],
-      "sha256": "15d2a5d5f648793c926f7d768dba5d148a234762a6d3e5e692cab8d1c2349ff7"
+      "sha256": "7b5b3f644a1aba8d16191d13b09841744effe316eb63e58138247643e21d748b"
     }
   ]
 }

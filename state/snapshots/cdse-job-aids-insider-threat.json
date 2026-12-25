@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "cdse-job-aids-insider-threat",
-  "scanned_at": "2026-12-24T09:34:50Z",
+  "scanned_at": "2026-12-25T09:19:16Z",
   "documents": {
     "https://www.cdse.edu/Portals/124/Documents/jobaids/insider/insiders-digital-footprint.pdf": {
       "inferred_filename": "insiders-digital-footprint.pdf",
@@ -436,10 +436,10 @@
       "content_type": "text/html",
       "etag": "",
       "last_modified": "",
-      "content_length": "",
+      "content_length": "65510",
       "final_url": "https://www.cdse.edu/Training/Job-Aids/Insider-Threat-Job-Aids/",
       "redirect_chain": [],
-      "sha256": "5d14516c185c662de4865e888236d1aafee52b4a06ae91a81a6136f1e0d06d52"
+      "sha256": "d50b7ca1e34359ba6efb5e5f4b9900ea93aa22e32c3be68c14b7d079e547367b"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dodcio-cmmc",
-  "scanned_at": "2026-12-24T09:06:27Z",
+  "scanned_at": "2026-12-25T09:03:18Z",
   "documents": {
     "https://dowcio.war.gov/Portals/0/Documents/CMMC/FAQsv6.pdf": {
       "inferred_filename": "FAQsv6.pdf",
@@ -111,17 +111,17 @@
       "content_length": "41290",
       "final_url": "https://dodcio.defense.gov/CMMC/",
       "redirect_chain": [],
-      "sha256": "48acdad15d41a4dd31bf6ed06481a64edc5515dea369a3d70d511cf7adb05062"
+      "sha256": "4ea8b8d0364ec797d41947bdca59d714588aa7776b8af6a8e5dcf9cb0811b672"
     },
     {
       "url": "https://dodcio.defense.gov/CMMC/About/",
       "content_type": "text/html",
       "etag": "",
       "last_modified": "",
-      "content_length": "46205",
+      "content_length": "46209",
       "final_url": "https://dodcio.defense.gov/CMMC/About/",
       "redirect_chain": [],
-      "sha256": "fd82fc85cf08567da1558340bf653e872e04f6057359ef94ca831353c32e571a"
+      "sha256": "bb3e575a6556024fd8b35eec5f0f865fd88251f9753426c555ad6f4f0d03521b"
     },
     {
       "url": "https://dodcio.defense.gov/CMMC/Resources-Documentation/",
@@ -131,27 +131,27 @@
       "content_length": "42630",
       "final_url": "https://dodcio.defense.gov/CMMC/Resources-Documentation/",
       "redirect_chain": [],
-      "sha256": "75b45b6d771f96ef5becda190490b3fd407642c9460b15a53960d3aa30cf99d1"
+      "sha256": "70aadeae9c6fcf184dc2cd1ab7158ec08869f36662c29392e6185d645453b0ec"
     },
     {
       "url": "https://dodcio.defense.gov/CMMC/Contact/",
       "content_type": "text/html",
       "etag": "",
       "last_modified": "",
-      "content_length": "40357",
+      "content_length": "40361",
       "final_url": "https://dodcio.defense.gov/CMMC/Contact/",
       "redirect_chain": [],
-      "sha256": "a4105ae0351478c1dac40d5eb3a6f851faf3b87651cf22d244bdde819d5ffaa0"
+      "sha256": "27bb0fcac162cc5767f8eaca4e7da898349f6d3837a05fa50c0a3f52c89975ec"
     },
     {
       "url": "https://dodcio.defense.gov/cmmc/About/",
       "content_type": "text/html",
       "etag": "",
       "last_modified": "",
-      "content_length": "46205",
+      "content_length": "46209",
       "final_url": "https://dodcio.defense.gov/cmmc/About/",
       "redirect_chain": [],
-      "sha256": "fd82fc85cf08567da1558340bf653e872e04f6057359ef94ca831353c32e571a"
+      "sha256": "bb3e575a6556024fd8b35eec5f0f865fd88251f9753426c555ad6f4f0d03521b"
     },
     {
       "url": "https://dodcio.defense.gov/cmmc/Resources-Documentation/",
@@ -161,17 +161,17 @@
       "content_length": "42630",
       "final_url": "https://dodcio.defense.gov/cmmc/Resources-Documentation/",
       "redirect_chain": [],
-      "sha256": "75b45b6d771f96ef5becda190490b3fd407642c9460b15a53960d3aa30cf99d1"
+      "sha256": "70aadeae9c6fcf184dc2cd1ab7158ec08869f36662c29392e6185d645453b0ec"
     },
     {
       "url": "https://dodcio.defense.gov/cmmc/Contact/",
       "content_type": "text/html",
       "etag": "",
       "last_modified": "",
-      "content_length": "40357",
+      "content_length": "40361",
       "final_url": "https://dodcio.defense.gov/cmmc/Contact/",
       "redirect_chain": [],
-      "sha256": "a4105ae0351478c1dac40d5eb3a6f851faf3b87651cf22d244bdde819d5ffaa0"
+      "sha256": "27bb0fcac162cc5767f8eaca4e7da898349f6d3837a05fa50c0a3f52c89975ec"
     }
   ]
 }

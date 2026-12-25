@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dpcap-rfo-deviations",
-  "scanned_at": "2026-12-24T09:34:50Z",
+  "scanned_at": "2026-12-25T09:19:16Z",
   "documents": {
     "https://www.acq.osd.mil/dpap/dars/classdev/DFARS_RFO/Part-204/2026-O0043_TAB_A_Deviation_Memo_Part_204.pdf": {
       "inferred_filename": "2026-O0043_TAB_A_Deviation_Memo_Part_204.pdf",

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "dcsa-personnel-vetting",
-  "scanned_at": "2026-12-24T11:13:48Z",
+  "scanned_at": "2026-12-25T11:08:07Z",
   "documents": {
     "https://www.dcsa.mil/Portals/128/Documents/about/err/DCSA%20Strategic%20Execution%20Plan.pdf": {
       "inferred_filename": "DCSA Strategic Execution Plan.pdf",
@@ -295,7 +295,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/",
       "redirect_chain": [],
-      "sha256": "01aa7dd589addc9aea81d178aa963fad70046f272b97d2bba7bd874f05aca6fd"
+      "sha256": "728c38d59e8f1892693263acd6dbd0ddb759f2c79c61c3927bfe595c05eb02c2"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Applicants-Employees/",
@@ -305,7 +305,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Applicants-Employees/",
       "redirect_chain": [],
-      "sha256": "57bde8a4820ec6d15ac39091c9408600cf2b4ad6216d379a40a24d2bdfb10546"
+      "sha256": "23c920a8cc80a5e072f3d1ac86b759f977aeb61a68e64a3b920d5dba242d839f"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Applicants-Employees/Investigations-Clearance-Process/",
@@ -315,7 +315,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Applicants-Employees/Investigations-Clearance-Process/",
       "redirect_chain": [],
-      "sha256": "2c873f633d9e0683ab45cd81d60c3bfca038a16dbbff9850dd65cc05a09449b9"
+      "sha256": "a3ad8af489007d47436c18893541b4ab98c5735a90de7ca82ab3dca200962b7f"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Applicants-Employees/Help-Filling-Out-Forms/",
@@ -325,7 +325,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Applicants-Employees/Help-Filling-Out-Forms/",
       "redirect_chain": [],
-      "sha256": "b04d902895080fc1433ccee1c72b6f345068961eac1267bf712647f8c35e3986"
+      "sha256": "31b2b835bba91d1206d08e75fe8de0acb60294da53dd9eef5a982ac9f3688f5d"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Applicants-Employees/Ongoing-Clearance-Checks-Continuous-Vetting-/",
@@ -335,7 +335,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Applicants-Employees/Ongoing-Clearance-Checks-Continuous-Vetting-/",
       "redirect_chain": [],
-      "sha256": "4d972fa247cfb2c9a1875ed5d4bbe2c3681335fdee9ab6e7e6f9e9d9250aee43"
+      "sha256": "b66798a98a69410ad8efa1d6f591ee79bd7af8c6d3638cab24aeef33e71a57b3"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Applicants-Employees/Check-Your-Status/",
@@ -345,7 +345,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Applicants-Employees/Check-Your-Status/",
       "redirect_chain": [],
-      "sha256": "2c6d789d6fcf628671edae2dd22d466c510d7a9a3f8d02ff4ef336d8fdb5ac8e"
+      "sha256": "9746695045663620416352d671e820c48eac15e09a8e91ea67585eb35c0855b4"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Applicants-Employees/Verify-Your-Investigator/",
@@ -355,7 +355,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Applicants-Employees/Verify-Your-Investigator/",
       "redirect_chain": [],
-      "sha256": "9ffce90e36d039fe3e766340e321025473d8afdf25ed909de51757171ebceaa4"
+      "sha256": "97f393dd93a519cd26344b52b277bbc3909ed8a799ee4be1b0d40dc0db76fb82"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Applicants-Employees/Access-Your-Records/",
@@ -365,7 +365,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Applicants-Employees/Access-Your-Records/",
       "redirect_chain": [],
-      "sha256": "3515504c6c56f9ba634c53ad9be28b564cab879fe1201f8a16c63ee5932c2503"
+      "sha256": "b103da0011d81247245515adc0b3ef0e35a6bff75801de37a04f7eef97e4cacd"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Applicants-Employees/Report-a-Security-Change-Concern-or-Threat/",
@@ -375,7 +375,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Applicants-Employees/Report-a-Security-Change-Concern-or-Threat/",
       "redirect_chain": [],
-      "sha256": "0d555897e30f78c9b7add7f2d9431edb31947e937f3172d7f2d9099d3023267a"
+      "sha256": "3ddaef43f39bea5e0f0229bbfd913079d5a38c95e55be55131636768ee626dc7"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/",
@@ -385,7 +385,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/",
       "redirect_chain": [],
-      "sha256": "9813e8f770c2b0a140a3126035636d3c042450c8b16a35908f002a184bdee85f"
+      "sha256": "23b90c01fbc4b96f5f10c8b9cce64c9852ae096b7fb9830715d6cd133043e2a3"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/",
@@ -395,7 +395,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/",
       "redirect_chain": [],
-      "sha256": "526ffee7ed252ec765cdce590f985bd053f1a6a482c236f65b6cdb3040acb29f"
+      "sha256": "316e647e0221bf9dc8272dbf42b301a1001db49156629f8b4546358d19fa1e15"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Processing-Applicants/",
@@ -405,7 +405,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Processing-Applicants/",
       "redirect_chain": [],
-      "sha256": "7496c7142e7a617a178582c9b51fad9dceeaca23127f0cdefacbe90dd9aa1ed0"
+      "sha256": "6795c0461f52fa1158d8de852f4856a78e96e80bdeccf4701175795f0fffed92"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Onboarding-Information/",
@@ -415,7 +415,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Onboarding-Information/",
       "redirect_chain": [],
-      "sha256": "e916fdcc79a4e8e771f20d6047eaeb01bb419c0ee122f7a79331a0476d3d2dad"
+      "sha256": "ccf06a82420261e7693ef1a9dde399f4d1d99a8cf8044e595c66e00f1963fc01"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Position-Designation-Validate-Need-Correction-Requests/",
@@ -425,7 +425,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Position-Designation-Validate-Need-Correction-Requests/",
       "redirect_chain": [],
-      "sha256": "59e80e59b612c89c6bbe45f7aed55b8ab31ee9342047eef2512c319b4ee73638"
+      "sha256": "0baee6743827cb2edb9d07bf10edd7db81ebea7705346c221e97f1618812e35c"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Requirements-for-Childcare/",
@@ -435,7 +435,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Requirements-for-Childcare/",
       "redirect_chain": [],
-      "sha256": "37469a4177cf2bdd9923fcecfc4921822341a975cfd84bd16068091b03cf030f"
+      "sha256": "4077df019f94764546ffa89e2e47235743f6a819b52d7468b1c4b9b288e085ef"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Upgrades-Downgrades-RSIS-Reopens/",
@@ -445,7 +445,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Upgrades-Downgrades-RSIS-Reopens/",
       "redirect_chain": [],
-      "sha256": "7f3abec2df9aed26d7bb29db735301b71dcee9628f5fff6ddcddd065617d746a"
+      "sha256": "71abd5bf41d6fcb4e1c265d243497d87caa358103e8b0515a6c193643b5bbe4d"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Agency-Use-Block-AUB/",
@@ -455,7 +455,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Agency-Use-Block-AUB/",
       "redirect_chain": [],
-      "sha256": "49a8754c991b0a719bbc442bf036617921e38e3517bbf6de3f3fb66da07ffd97"
+      "sha256": "c6943473209b05f485faf8e35ee5242789934648a534113dfecaa62f7c8afc47"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Authorized-Contacts-SON-SOI/",
@@ -465,7 +465,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Authorized-Contacts-SON-SOI/",
       "redirect_chain": [],
-      "sha256": "8e088c9710c2e77898c1fea8a3d0eacdaac88b110618c799434d732b0cda5c20"
+      "sha256": "eebed60dad473c865b0ae21c66821fa59057af94d8c49a6d2c312ffb02a2fd22"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Case-Types-Forms/",
@@ -475,7 +475,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Case-Types-Forms/",
       "redirect_chain": [],
-      "sha256": "90c40fdb9707dfafabba4b633309cd9e81f1791b907cc6677c1e4972907572ac"
+      "sha256": "6f5c08f28403e3cfe21452eb1ec35805a5848e7497315f2edfa3a0c2884419ce"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Special-Agreement-Checks-SACs/",
@@ -485,7 +485,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Special-Agreement-Checks-SACs/",
       "redirect_chain": [],
-      "sha256": "318000e763c27b8a2bc517bc57411d1be069f374aed27016b280402de5b9b606"
+      "sha256": "7ee0d163ca5140ed51bcb3a261b5d090c4f127801f6cc5d1bf4df1b994ae66aa"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Fingerprints/",
@@ -495,7 +495,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Fingerprints/",
       "redirect_chain": [],
-      "sha256": "1b001245aca5be86dee1a72cee969ad0a7e49df669d284543b07a39d95e00bfd"
+      "sha256": "c6bbe169221e507c163e32225dcf948de423d3c2a286fa6e0c8986850be204fb"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Extra-Coverage-FIPC-Codes/",
@@ -505,7 +505,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Starting-a-Background-Investigation/Extra-Coverage-FIPC-Codes/",
       "redirect_chain": [],
-      "sha256": "06b3125dc274182e2d62f1766ff868dd8b351fb3220ceae98248a9c1723c30d0"
+      "sha256": "f78952e84d05ca2fe1aa6f5458b786a51507f712d9eba000e5671833cf3b8a07"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Request-the-Status-of-an-Investigation-Adjudication-or-Clearance/",
@@ -515,7 +515,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Request-the-Status-of-an-Investigation-Adjudication-or-Clearance/",
       "redirect_chain": [],
-      "sha256": "5dc200d0ee948c2a4287df28fae318b02dfa62fe2226aec7ddec7ea999c8e2cd"
+      "sha256": "a499aa529ecff86160dabfd2048f5ec4d8edf58b08cbb44860aa6ff103437f5c"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Request-Background-Investigation-Files/",
@@ -525,7 +525,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Request-Background-Investigation-Files/",
       "redirect_chain": [],
-      "sha256": "f04cf64e814da3d6b3e954f149094e0f218ad8ffd39f563293ebb8c6c53c5596"
+      "sha256": "5eda037d8d09a264e763f21bb272686bfdcd4dc7f888303eb9fdad9fd4b41091"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Record-Use-Retention-Dissemination/",
@@ -535,7 +535,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Record-Use-Retention-Dissemination/",
       "redirect_chain": [],
-      "sha256": "080231ef2fe3787f5d10b8c80e8ff6c7bcd93054e3dee2230ee33bbf35672bf5"
+      "sha256": "699e111ed68172e6ed37cce59b6d3da8e626cf17df00e85d5f964deeb9b3ea90"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Notices-for-Policies-Systems-Processes/",
@@ -545,7 +545,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Notices-for-Policies-Systems-Processes/",
       "redirect_chain": [],
-      "sha256": "c6daa797d93324384fa4d518a0509b038e7154f9fa7a91d2530094a1b2069df7"
+      "sha256": "86d13869eeadcb13e207082e2073a7c12f64c7b054755baa79269031e3e45cb0"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Background-Investigations-for-Security-HR-Professionals-Terms-Definitions/",
@@ -555,7 +555,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Background-Investigations-for-Security-HR-Professionals/Background-Investigations-for-Security-HR-Professionals-Terms-Definitions/",
       "redirect_chain": [],
-      "sha256": "962b8f85386ef57676a1babdf7599d9bfa5b37b68be61fb7fbd68e40f98b0acb"
+      "sha256": "7856cea95c082733b29c4606e9a8b8ca32d29d9676e030a873adbbb388a571d7"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Trust-Decision-Adjudications/",
@@ -565,7 +565,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Trust-Decision-Adjudications/",
       "redirect_chain": [],
-      "sha256": "2e2a1500fbac7bad715935507c4ef3ab41957d2c7f91b0d04c5cd5213a1d756f"
+      "sha256": "f8760f63246de46b5ada8a4fb2201fdd81e04f11aaaedc32b35488204edeeed2"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Trust-Decision-Adjudications/Appeal-an-Investigation-Decision/",
@@ -575,7 +575,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Trust-Decision-Adjudications/Appeal-an-Investigation-Decision/",
       "redirect_chain": [],
-      "sha256": "493fda5cf1896c63151d9eba2f74ef1d079411965c3d9b912989e683f07a531c"
+      "sha256": "a1631f99e6b0421ab8490076298fbfaad9d66641e272da68e8b7d4df0b51d41a"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Trust-Decision-Adjudications/Interim-Clearances/",
@@ -585,7 +585,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Trust-Decision-Adjudications/Interim-Clearances/",
       "redirect_chain": [],
-      "sha256": "4d3596a9607edf4fc3ea87e43e5098db690592bd55d6cca821c80b833bdec192"
+      "sha256": "da7c50c40f59041525453a05fede294650f4b28789d1a9f05cdde97c72424139"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Trust-Decision-Adjudications/Adjudicatively-Ready-Product-Reference-Guide/",
@@ -595,7 +595,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Trust-Decision-Adjudications/Adjudicatively-Ready-Product-Reference-Guide/",
       "redirect_chain": [],
-      "sha256": "7314845f186e602a35cc96162263eedcad78137a797c760ef72af80222893864"
+      "sha256": "c74c75f2d66500bd4a0b24ead866e7f8abc48f7b9d8259cd1eae85b150a59a64"
     },
     {
       "url": "https://www.dcsa.mil/Personnel-Vetting/Billing-Rates-Resources/",
@@ -605,7 +605,7 @@
       "content_length": "",
       "final_url": "https://www.dcsa.mil/Personnel-Vetting/Billing-Rates-Resources/",
       "redirect_chain": [],
-      "sha256": "70be79cba121a28664a10dd7068acc3eae5f3b736c2c8efb363ddc15224f277c"
+      "sha256": "47ba139a830a54aa8849a2281cf2c15314c61d1a868f8d39cf7fcd4aae284dc7"
     }
   ]
 }

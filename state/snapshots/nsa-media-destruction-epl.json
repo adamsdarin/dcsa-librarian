@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_id": "nsa-media-destruction-epl",
-  "scanned_at": "2026-12-24T09:34:50Z",
+  "scanned_at": "2026-12-25T09:19:16Z",
   "documents": {
     "https://media.defense.gov/2026/Mar/10/2003897016/-1/-1/0/PM%209-12%2020260219.PDF": {
       "inferred_filename": "PM 9-12 20260219.PDF",
@@ -87,7 +87,7 @@
       "content_length": "",
       "final_url": "https://www.nsa.gov/Resources/Media-Destruction-Guidance/NSA-Evaluated-Products-Lists-EPLs/",
       "redirect_chain": [],
-      "sha256": "dbdd7b98e53298eb5945cbd19b38f51515f483d373a5487a9cb6d4f8bd1cae0e"
+      "sha256": "8e02fab574ebab6823e915e09e452c3428f5167eae26d18c18b5304ef5656f0f"
     }
   ]
 }
